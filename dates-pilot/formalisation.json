@@ -1,0 +1,41 @@
+{
+ "jurisdiction": "IT",
+ "scope": [
+  "state law in force"
+ ],
+ "as_of": "2026-12-10",
+ "as_known_on": "2026-12-13",
+ "sources": [
+  {
+   "name": "lean-italian-law, results/state/findings.csv: tier fault, results act-repealed, article-repealed, article-missing, comma-repealed, comma-missing, where the target names an article",
+   "url": "https://github.com/ls-lorenzo97/lean-italian-law",
+   "file": "results/state/findings.csv",
+   "commit": "63005e864c8ac48b4d6d16ab6b5311484af1056c",
+   "sha256": "225730cc84f00d726a86ca666d3168dc9120b5b592291c62b218825f2b9bbe1a",
+   "rows": 60,
+   "pool": 16059,
+   "sample": "60",
+   "seed": 20261213,
+   "left_out": {
+    "the reference names a whole act, no article (act-repealed)": 9724
+   },
+   "citing_article_not_served": 9
+  },
+  {
+   "name": "Normattiva, article pages by URN NIR with !vig",
+   "register": "normattiva",
+   "url": "https://www.normattiva.it",
+   "retrieved": "2026-12-13",
+   "note": "Each version is named by the first day of its Testo in vigore dal. Normattiva states no hash and no list of versions; letture.csv names every page read with its sha256."
+  }
+ ],
+ "levels": [
+  "references"
+ ],
+ "prover": "none (Normattiva page lookups)",
+ "results": "results/",
+ "licence": {
+  "code": "MIT",
+  "data": "CC-BY-4.0"
+ }
+}

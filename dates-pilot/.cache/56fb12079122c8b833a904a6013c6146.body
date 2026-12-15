@@ -1,0 +1,2256 @@
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+
+<html class="no-js" lang="it">
+
+	<head>
+        <!-- Risorse JS & CSS Header -->
+        
+
+
+<!-- Meta tag -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+<meta name="keywords" content="nomattiva, pubblica, amministrazione, legge, decreto, poligrafico, uffici Poligrafico e Zecca dello Stato">
+<meta name="author" content="Istituto Poligrafico e Zecca dello Stato" />
+
+<!-- for avoid to be blocked the adobe analytics -->
+<!--
+  <meta http-equiv="Content-Security-Policy" content="script-src https://assets.adobedtm.com" /> 
+ -->
+
+
+ 
+<!-- Bootstrap Italia CSS -->
+<link href="/css/bootstrap-italia.min.css" rel="stylesheet">
+
+<!-- Bootstrap Italia custom CSS -->
+<!-- <link href="/css/compiled/bootstrap-italia-custom.min.css" rel="stylesheet"> -->
+
+<!-- App styles -->
+<link href="/css/main.css" rel="stylesheet">
+
+<!-- App styles -->
+<link href="/css/grafico.css" rel="stylesheet">
+
+<link href="/css/ipzs.css" rel="stylesheet">
+
+<link href="/css/widget_aree_tematiche.css" rel="stylesheet">
+
+<link rel="shortcut icon" href="/svg/LogoNormattiva2.svg" type="image/x-icon" />
+
+        <meta name="description" content="Istituzione  e  modalit&amp;agrave; di funzionamento del registro nazionale dei
+soggetti  obbligati  al  finanziamento  dei  sistemi  di gestione dei
+rifiuti   di   apparecchiature  elettriche  ed  elettroniche  (RAEE),
+costituzione  e  funzionamento  di  un  centro  di  coordinamento per
+l&#039;ottimizzazione delle attivit&amp;agrave; di competenza dei sistemi collettivi
+e  istituzione  del  comitato d&#039;indirizzo sulla gestione dei RAEE, ai
+sensi  degli  articoli  13,  comma  8,  e  15,  comma  4, del decreto
+legislativo 25 luglio 2005, n. 151." />
+
+		<!-- Titolo della pagina -->
+		<title>DECRETO 25 settembre 2007, n. 185 - Normattiva</title>
+
+		
+
+
+
+
+
+
+
+
+	
+	
+	
+
+
+
+
+
+
+
+
+
+ 	        
+         
+         
+         
+         
+         
+     
+     
+    <!-- ELI legal resource -->
+	<meta about="na:id/2007/11/05/007G0201/10/12/2026" typeof="eli:LegalResource" />
+	<!-- ELI legal expression -->
+	<meta about="na:id/2007/11/05/007G0201/10/12/2026/ita" typeof="eli:LegalExpression" />
+	<!-- ELI realizes legalexpr to legalrsc -->
+	<meta about="na:id/2007/11/05/007G0201/10/12/2026/ita" property="eli:realizes" resource="na:id/2007/11/05/007G0201/10/12/2026" /> 
+	<!-- ELI title -->
+	<meta about="na:id/2007/11/05/007G0201/10/12/2026" property="eli:title" content="Istituzione  e  modalit&amp;agrave; di funzionamento del registro nazionale dei
+soggetti  obbligati  al  finanziamento  dei  sistemi  di gestione dei
+rifiuti   di   apparecchiature  elettriche  ed  elettroniche  (RAEE),
+costituzione  e  funzionamento  di  un  centro  di  coordinamento per
+l&#039;ottimizzazione delle attivit&amp;agrave; di competenza dei sistemi collettivi
+e  istituzione  del  comitato d&#039;indirizzo sulla gestione dei RAEE, ai
+sensi  degli  articoli  13,  comma  8,  e  15,  comma  4, del decreto
+legislativo 25 luglio 2005, n. 151." xml:lang="it" lang="it" datatype="xsd:string" />
+	<!-- ELI version -->
+	<meta about="na:id/2007/11/05/007G0201/10/12/2026" property="eli:version" resource="gu:tables/versions#"/>
+	<!-- ELI format -->
+	<meta about="na:id/2007/11/05/007G0201/10/12/2026/ita/html" typeof="eli:Format" />
+	<!-- ELI is_embodied_by legalexpr to format  -->
+	<meta about="na:id/2007/11/05/007G0201/10/12/2026/ita" property="eli:is_embodied_by" resource="na:id/2007/11/05/007G0201/10/12/2026/ita/html" />
+	<!-- ELI uri_schema -->
+	<meta about="na:id/2007/11/05/007G0201/10/12/2026" property="eli:uri_schema" content="http://www.normattiva.it/eli/id/{yyyy}/{mm}/{dd}/{codiceRedazionale}/{tipoVersione}"/> 
+	<!-- ELI id_local -->
+	<meta about="na:id/2007/11/05/007G0201/10/12/2026" property="eli:id_local" content="007G0201" />
+	<!-- ELI type_document -->
+	<meta about="na:id/2007/11/05/007G0201/10/12/2026" property="eli:type_document" resource="gu:tables/resource-type#DECRETO"/>
+	
+	
+	<!-- ELI passed_by (issuers) -->
+	<meta about="na:id/2007/11/05/007G0201/10/12/2026" property="eli:passed_by" resource="gu:tables/issuers#MINISTERO_AMBIENTE_E_TUTELA_TERRITORIO_E_MARE"/>
+	
+	
+	
+	<meta about="na:id/2007/11/05/007G0201/10/12/2026" property="eli:date_document" content="2007-09-25" datatype="xsd:date" />
+	
+	
+	<meta about="na:id/2007/11/05/007G0201/10/12/2026/ita" property="eli:language" resource="http://publications.europa.eu/resource/authority/language/ITA" />
+	<meta about="na:id/2007/11/05/007G0201/10/12/2026/ita" property="eli:publisher_agent" resource="http://www.ipzs.it" />
+	<meta about="na:id/2007/11/05/007G0201/10/12/2026/ita/html" property="eli:format" resource="http://www.iana.org/assignments/media-types/text/html" />
+    
+
+
+
+	</head>
+
+	<body>
+
+		
+
+
+
+
+
+      <div class="it-header-slim-wrapper d-print-none">
+      			<div class="container">
+      				<div class="row">
+      					<div class="col-12">
+      						<div class="it-header-slim-wrapper-content">
+      							<a class="navbar-brand" target="_blank" href="https://www.governo.it"> <img class="figure-img img-fluid rounded LogoImg mb-0 mr-1" alt="Logo Governo" src="/svg/logo-gov.svg" style="width:35px" > <strong>Presidenza del Consiglio dei Ministri</strong></a>
+      							<div class="header-slim-right-zone" style="z-index: 1500;">
+      								<div class="nav-item dropdown">
+      									<a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown" aria-expanded="false">
+      									
+      									
+      											
+      												<span>ITA</span>
+      											
+      											
+      										 <svg class="icon d-lg-block" style="fill:white">
+      	                    <use xlink:href="/svg/sprite.svg#it-expand" ></use>
+      	                  </svg>
+      	                </a>
+      	                <div class="dropdown-menu">
+      	                  <div class="row">
+      	                    <div class="col-12">
+      	                      <div class="link-list-wrapper">
+      	                        <ul class="link-list">
+      	                          <li>
+      	                          	<a class="list-item" href="/?language=it"><span>ITA</span></a>
+      	                          </li>
+      	                          <li>
+      	                          	<a class="list-item" href="/?language=en"><span>ENG</span></a>
+      	                          </li>
+      	                        </ul>
+      	                      </div>
+      	                    </div>
+      	                  </div>
+      	                </div>
+      	              </div>
+      	            </div>
+      	          </div>
+      	        </div>
+      	      </div>
+      	    </div>
+      	  </div>
+     <div class="it-header-navbar-wrapper sticky-top " style="background-color:#0066cc;">
+         <div class="container">
+             <div class="row">
+                 <div class="col-12 d-flex justify-content-between align-items-center">
+                     <div class="d-flex align-items-center col-lg-2">
+                         <a href="/">
+                             <figure class="figure w-100 mb-0">
+                                 <img class="figure-img img-fluid rounded mb-2 mt-3" alt="Logo Normattiva" src="/svg/Normattiva.svg">
+                             </figure>
+                             <div class="it-brand-text">
+                                 <h1 class="sr-only">Normattiva - Il portale della legge vigente</h1>
+                             </div>
+                         </a>
+                     </div>
+                     <div class="col-lg-10 pl-4">
+                     <nav class="navbar navbar-expand-lg has-megamenu d-flex justify-content-end " aria-label="Navigazione principale">
+                         <button class="custom-navbar-toggler " type="button" aria-controls="nav10" aria-expanded="false" aria-label="Toggle navigation" data-target="#nav10">
+                             <svg class="icon icon-lg" style="fill:#white">
+                                 <use xlink:href="/svg/sprite.svg#it-burger"></use>
+                             </svg>
+                         </button>
+                         <div class="navbar-collapsable pl-5" style="z-index: 1500;" id="nav10">
+                             <div class="overlay"></div>
+                             <div class="close-div sr-only">
+                                 <button class="btn close-menu" type="button"><span class="it-close"></span>close</button>
+                             </div>
+                             <div class="menu-wrapper">
+                                 <ul class="navbar-nav">
+                                     <li class="nav-item pl-2">
+                                         <a class="nav-link" href="/">
+                                             <span>Home</span><span class="sr-only">current</span>
+                                         </a>
+                                     </li>
+                                     <!-- MEGAMENU PROGETTO -->
+                                     <li class="nav-item dropdown pl-2">
+                                         <a class="nav-link btn-dropdown dropdown-toggle" href="#" data-toggle="dropdown" aria-expanded="false">
+                                             <span>Il progetto</span>
+                                             <svg class="icon-expand icon icon-sm">
+                                                 <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                             </svg>
+                                         </a>
+                                         <div class="dropdown-menu shadow border-right border-bottom border-left" id="dropdownProgetto">
+                                             <div class="link-list-wrapper">
+                                                 <ul class="link-list">
+                                                     <li><a class="list-item mb-2" href="/staticPage/progettoObiettivo"><span>L&#39;obiettivo</span></a></li>
+                                                     <li><a class="list-item" href="/staticPage/progettoCoordinamento"><span>Il coordinamento delle iniziative pubbliche</span></a></li>
+                                                     <li><a class="list-item mb-2" href="/staticPage/progettoCaratteri"><span>I caratteri qualificanti del progetto</span></a></li>
+                                                     <li><a class="list-item mb-2" href="/staticPage/progettoObiettiviRaggiunti"><span>Obiettivi Raggiunti</span></a></li>
+                                                     <li><a class="list-item mb-2" href="/staticPage/progettoObiettiviFuturi"><span>Obiettivi Futuri</span></a></li>
+                                                 </ul>
+                                             </div>
+                                         </div>
+                                     </li>
+                                     <!-- MEGAMENU PROGETTO -->
+                                     <!-- MEGAMENU RICERCA NEI DOCUMENTI -->
+                                     <li class="nav-item dropdown pl-2">
+                                         <a class="nav-link btn-dropdown dropdown-toggle" href="/staticPage/ricercaNeiDocumenti" data-toggle="dropdown" aria-expanded="false">
+                                             <span>Collegamenti veloci</span>
+                                             <svg class="icon-expand icon icon-sm">
+                                                 <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                             </svg>
+                                         </a>
+                                         <div class="dropdown-menu shadow border-right border-bottom border-left" id="dropdownUtilita">
+                                             <div class="link-list-wrapper">
+                                                 <ul class="link-list">
+                                                     <li><a class="list-item mb-2" href="/staticPage/codici"><span>Costituzione e Codici</span></a></li>
+                                                     <li><a class="list-item mb-2" href="/ricerca/elencoPerData"><span>Elenco atti per data di emanazione</span></a></li>
+                                                     <li><a class="list-item mb-2" href="/staticPage/leggi_approvate"><span>Leggi approvate in attesa di pubblicazione</span></a></li>
+                                                     <li><a class="list-item" href="/staticPage/gazzetta"><span>Gazzetta Ufficiale</span></a></li>
+                                                 </ul>
+                                             </div>
+                                         </div>
+                                     </li>
+                                     <!-- MEGAMENU RICERCA NEI DOCUMENTI -->
+                                     
+                                     
+                                     <li class="nav-item dropdown pl-2">
+                                         <a class="nav-link btn-dropdown dropdown-toggle"  data-toggle="dropdown" aria-expanded="false">
+                                             <span>Open Data</span>
+                                             <svg class="icon-expand icon icon-sm">
+                                                 <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                             </svg>
+                                         </a>
+                                         <div class="dropdown-menu shadow border-right border-bottom border-left" id="dropdownMFR">
+                                             <div class="link-list-wrapper">
+                                                 <ul class="link-list">
+                                                     <li><a class="list-item mb-2" target="_blank" href="https://dati.normattiva.it"><span class="mr-0">dati.normattiva.it</span><svg class="icon my-0"><use xlink:href="/svg/sprite.svg#it-external-link"></use></svg></a></li>
+                                                 </ul>
+                                             </div>
+                                         </div>
+                                     </li>
+                                     
+                                     
+                                     <!-- MEGAMENU MFR -->
+                                     <li class="nav-item dropdown pl-2">
+                                         <a class="nav-link btn-dropdown dropdown-toggle" href="/staticPage/ricercaNeiDocumenti" data-toggle="dropdown" aria-expanded="false">
+                                             <span>Legislazione Regionale</span>
+                                             <svg class="icon-expand icon icon-sm">
+                                                 <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                             </svg>
+                                         </a>
+                                         <div class="dropdown-menu shadow border-right border-bottom border-left" id="dropdownMFR">
+                                             <div class="link-list-wrapper">
+                                                 <ul class="link-list">
+                                                     <li><a class="list-item mb-2" target="_blank" href="https://www.normattiva.it/mfr/"><span class="mr-0">Motore federato regionale</span><svg class="icon my-0"><use xlink:href="/svg/sprite.svg#it-external-link"></use></svg></a></li>
+                                                     <li><a class="list-item" href="/legislazioneRegionale"><span>Banche dati giuridiche regionali</span></a></li>
+                                                 </ul>
+                                             </div>
+                                         </div>
+                                     </li>
+                                     
+
+                                     
+                                     <!-- MEGAMENU MFR -->
+                                     <!-- MEGAMENU GUIDA ALL USO -->
+                                     <li class="nav-item dropdown pl-2">
+                                         <a class="nav-link btn-dropdown dropdown-toggle" href="#" data-toggle="dropdown" aria-expanded="false">
+                                             <span>Guida all&#39;uso</span>
+                                             <svg class="icon-expand icon icon-sm">
+                                                 <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                             </svg>
+                                         </a>
+                                         <div class="dropdown-menu shadow border-right border-bottom border-left" id="dropdownGuida">
+                                             <div class="link-list-wrapper">
+                                                 <ul class="link-list">
+                                                     <li><a class="list-item mb-2" href="/staticPage/guidaAllUso_Normattiva"><span>Normattiva </span></a></li>
+                                                     <li><a class="list-item mb-2" href="/staticPage/guidaAllUso_Regioni"><span>Normattiva regioni</span></a></li>
+                                                     <li><a class="list-item mb-2" target="blank" href="https://form.agid.gov.it/view/a2fb2081-2963-4daf-8044-03950a7e2fd0/"><span>Dichiarazione di accessibilità</span></a></li>
+                                                     <li><a class="list-item" href="/staticPage/faq"><span>FAQ</span></a></li>
+                                                     <li><a class="list-item mb-2" href="/staticPage/utilita"><span>Utilità</span></a></li>
+                                                 </ul>
+                                             </div>
+                                         </div>
+                                     </li>
+                                     <!-- MEGAMENU GUIDA ALL USO -->
+                                     <!-- MEGAMENU UTILITA -->
+                                 </ul>
+                             </div>
+                         </div>
+                     </nav>
+                     </div>
+                 </div>
+             </div>
+         </div>
+     </div>
+
+
+   </div>
+   
+      
+      
+      
+   
+   
+      <div class="container" id="info-toast">
+         <div role="alert" aria-live="assertive" aria-atomic="true" class="toast" data-autohide="false" style="opacity:1;max-width:unset;">
+            <div class="toast-header">
+               <button type="button" class="ml-2 mb-1 close ml-auto" aria-label="Close" onclick="closeToast('info-toast')">
+               <span aria-hidden="true">&times;</span>
+               </button>
+            </div>
+            <div class="toast-body">
+               
+                  In caso di problemi di visualizzazione dell’atto clicca <a href="/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=2007-11-05&atto.codiceRedazionale=007G0201&tipoDettaglio=singolavigenza&qId=&classica=true&dataVigenza=10/12/2026&generaTabId=true&bloccoAggiornamentoBreadCrumb=true&title=lbl.dettaglioAtto&tabID=" class="list-item medium">
+                  qui
+                  </a>
+               
+               
+            </div>
+         </div>
+      </div>
+   
+   
+      
+         
+         
+            <div class="container-fluid pb-0">
+               <div class="container">
+                  <div class="row SerachSmall">
+                     <div class="col-12 col-sm-12 col-md-12 col-lg-10 col-xl-10 pt-0 mt-3 mb-2 d-print-none">
+                        <div class="w-100">
+                           <!--RICERCA FORM -->
+                           <form action="
+                           /ricerca/veloce/0
+                           " method="POST" accept-charset="UTF-8">
+                           <input type="hidden" name="tabID" />
+                           <input type="hidden" name="title" value="lbl.risultatoRicerca" />
+                           <div class="form-group mb-0">
+                              <div class="input-group bg-white">
+                                 <div class="input-group-prepend">
+                                    <div class="input-group-text">
+                                       <svg class="icon icon-sm icon-primary">
+                                          <use xlink:href="
+                                          /svg/sprite.svg#it-pencil
+                                          "></use>
+                                       </svg>
+                                    </div>
+                                 </div>
+                                 <label id="searchLabel" for="testoRicerca">
+                                    Ricerca semplice
+                                 </label>
+                                 <input type="text" class="form-control autocomplete bg-transparent" data-provide="typeahead" autocomplete="off" aria-labelledby="searchLabel" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" dir="auto" id="testoRicerca" name="testoRicerca" value="">
+                                 <div class="input-group-append">
+                                    <button class="btn btn-primary btn-xs" type="submit" id="button-3" style="z-index: 0;" >
+                                       <span class="sr-only">cerca</span>
+                                       <svg class="icon icon-white">
+                                          <use xlink:href="
+                                          /svg/sprite.svg#it-search
+                                          "></use>
+                                       </svg>
+                                    </button>
+                                 </div>
+                              </div>
+                           </div>
+                           </form>
+                           <!--RICERCA FORM -->
+                        </div>
+                     </div>
+                     <div class="col-12 col-sm-12 col-md-12 col-lg-2 col-xl-2 pt-xl-3 pt-lg-3 ml-auto d-print-none text-right">
+                        <a class="btn btn-primary" href="
+                        /ricerca/avanzata
+                        ">
+                        Ricerca avanzata
+                        </a>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         
+      
+   
+     
+
+
+
+
+
+
+
+
+   
+
+
+
+
+
+
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+<div class="it-datepicker-wrapper d-none">
+	<div class="form-group">
+		<input class="form-control it-date-datepicker" id="date10" type="text" placeholder="inserisci la data in formato gg/mm/aaaa" >
+		<label for="date1">Date label</label>
+	</div>
+</div>
+
+
+
+ 
+
+	<div class="container-fluid ToolbarDettaglio pt-2">
+		<div class="container px-4 py-3" style="background: #EEEEEE;">
+	
+			<div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12">
+				<form id="command" action="/atto/caricaDettaglioAtto" method="POST">
+				<div class="form-row">
+					<div class="col-12 py-1 m-0">
+						<p style="margin-bottom: 0px;">stai visualizzando l'atto</p>
+					</div>
+					<div class="col-12 col-sm-12 col-md-12 col-lg-8 col-xl-8">
+	
+						<div class="py-2 px-1 clearfix" style="background: #fff;border-radius: 8px;">
+	
+<!-- 							<div class="custom-control custom-radio m-0 py-2 d-inline-block"> -->
+<!-- 							  <input type="radio" id="VisualizzaRadio1" name="customRadio" class="custom-control-input focus--mouse" -->
+
+<!-- 							    > -->
+
+<!-- 							</div> -->
+							
+							
+							
+											<a href="#" 
+												style="text-decoration: none;color: #000;" class="check-custom-button"
+												onclick="clickedVigenteAl()"
+											>
+								<span class="check-ico-attivo mr-1 vigenteAl"></span>vigente al
+								</a>
+							
+							
+							
+	
+							<div class="it-datepicker-wrapper d-inline-block">
+								<div class="form-group m-0">
+									<input name="dataVigenza" id="date1" type="text" class="form-control it-date-datepicker" value="10/12/2026" required="true" placeholder = "&nbsp">
+								</div>
+							</div>
+	
+							<button type="submit" class="btn btn-primary ml-1 d-inline-block float-right" style="width: unset;height: unset;padding: 10px 40px;">
+								<svg class="icon icon-white ml-1" style="width: 26px;">
+									<use xlink:href="/svg/sprite.svg#it-search"></use>
+									<span>Cerca</span>
+								</svg>
+							</button>
+	
+						</div>
+	
+					</div>
+	
+					<input type="hidden" name="tabID" />
+					<input type="hidden" name="bloccoAggiornamentoBreadCrumb" />
+					<input type="hidden" name="atto.dataPubblicazioneGazzetta" value="2007-11-05" />
+					<input type="hidden" name="atto.codiceRedazionale" value="007G0201" />
+					<input type="hidden" name="tipoDettaglio" value="singolavigenza" />
+					<input type="hidden" name="qId" value="" />
+	
+					<div class="col-6 col-sm-6 col-md-6 col-lg-2 col-xl-2 col-auto mr-auto mt-lg-0 mt-2">
+						<div class="py-2" style="background: #fff;border-radius: 8px;">
+							<div class="custom-control custom-radio m-0 py-2 text-center">
+
+									
+										
+										
+										 <!-- TODO: rimettere label lbl.dettaglio.atto.mostraAttoOriginario -->
+											<a href="/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=2007-11-05&atto.codiceRedazionale=007G0201&tipoDettaglio=originario&qId=" style="text-decoration: none;color: #000;" class="check-custom-button">
+											 <span class="check-ico mr-1 originario"></span>originario</a>
+										
+									
+
+							</div>
+						</div>
+	
+					</div>
+	
+					<div class="col-6 col-sm-6 col-md-6 col-lg-2 col-xl-2 col-auto ml-auto mt-lg-0 mt-2">
+						<div class="py-2" style="background: #fff;border-radius: 8px;">
+							<div class="custom-control custom-radio m-0 py-2 text-center">
+
+									
+										
+										
+											<a href="/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=2007-11-05&atto.codiceRedazionale=007G0201&tipoDettaglio=multivigenza&qId=" style="text-decoration: none;color: #000;" class="check-custom-button">
+											  <span class="check-ico mr-1 multivigente"></span>multivigente</a>
+										
+									
+							</div>
+						</div>
+					</div>
+	
+	
+	
+				</div>
+				</form>
+			</div>
+	
+	
+		</div>
+	</div>
+
+
+		<div class="container DettaglioPag mb-4">
+
+			<div class="row area_dettaglio">
+
+				
+
+
+
+
+
+
+
+
+<div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 box testa_atto my-3">
+
+	
+
+  		<div class="emettitore">
+   			MINISTERO DELL'AMBIENTE E DELLA TUTELA DEL TERRITORIO E DEL MARE
+   		</div>
+
+   	
+
+	<div id="titoloAtto" class="data_info text-center my-1"> <h2 style="font-size: 20px;font-weight: 300;" >
+
+		DECRETO
+
+		
+
+		 	
+
+			25
+			settembre
+			2007, n. 185
+
+		
+
+		
+
+
+		<!-- solo preprod spostato su sidebar_tools
+		
+
+			
+				
+				
+				
+				
+				
+			
+
+			
+
+				
+
+				
+					
+						- <span>ultimo aggiornamento all'atto: <a href="/atto/caricaDettaglioAttoUltimoAgg?atto.dataPubblicazioneGazzetta=2007-11-05&amp;atto.codiceRedazionale=007G0201&amp;atto.dataVigenza=2023-04-20" target="_blank">20/04/2023</a></span>
+					
+				
+
+			
+
+		 -->
+
+		</h2 >
+	</div>
+
+    <h3 style="font-size: 18px;font-weight: 300; margin-bottom: 15px;">Istituzione  e  modalit&agrave; di funzionamento del registro nazionale dei
+soggetti  obbligati  al  finanziamento  dei  sistemi  di gestione dei
+rifiuti   di   apparecchiature  elettriche  ed  elettroniche  (RAEE),
+costituzione  e  funzionamento  di  un  centro  di  coordinamento per
+l'ottimizzazione delle attivit&agrave; di competenza dei sistemi collettivi
+e  istituzione  del  comitato d'indirizzo sulla gestione dei RAEE, ai
+sensi  degli  articoli  13,  comma  8,  e  15,  comma  4, del decreto
+legislativo 25 luglio 2005, n. 151.
+</h3>
+
+	<div class="note mb-3">
+
+		
+			<small class="text-muted">note:</small>
+			<span class="NoteEvidenza">
+				<mark>Entrata in vigore del provvedimento: 20/11/2007</mark>
+			</span>
+		
+
+		
+			
+			<em>(Ultimo aggiornamento all&#39;atto pubblicato il 20/04/2023)</em>
+		
+	</div>
+
+	<div class="riferimento my-2">
+
+		
+		
+		
+		
+		
+		
+
+		
+			
+
+				
+
+				
+
+				
+					
+					
+					
+					<span class="link_gazzetta">
+
+						
+						
+						
+						
+						
+						<a target="_blank" style="color:#0066cc; text-decoration:none;" href="https://www.gazzettaufficiale.it/eli/gu/2007/11/05/257/sg/pdf">(GU n.257 del 05-11-2007)</a>
+					</span>
+				
+
+			
+		
+
+
+ <!-- TODO: rimettere label lbl.dettaglio.atto.mostraAttoCompleto -->
+		<a href="/esporta/attoCompleto?atto.dataPubblicazioneGazzetta=2007-11-05&atto.codiceRedazionale=007G0201" class="float-right" target="blank">
+			visualizza atto intero
+		</a>
+		
+	</div>
+
+</div>
+
+
+				<div id="mySidebarLeft" class="col-12 col-sm-12 col-md-12 col-lg-3 col-xl-3 " style="width: 250px;">
+					<a href="javascript:void(0)" class="closebtn" onclick="closeNavLeft()">
+					  <svg class="icon">
+								<use xlink:href="/svg/sprite.svg#it-chevron-left"></use>
+					  </svg>nascondi
+				  	</a>
+					<div class = "box iframe_sx">
+						<?xml version="1.0" encoding="UTF-8" ?>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		
+		
+			
+
+			<div id="sx_dettaglio my-4">
+				
+					<div id="vigenti" class="mb-4">
+						<small>vigente al</small>
+						<span class="rosso">10/12/2026</span>
+					</div>
+				
+				<div id="albero">
+					
+
+					<!-- AGGIUNGERE TIPO RICERCA	 -->
+					<ul><li class="box_articoli"><span>Articoli</span></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=007G0201&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2007-11-05&art.progressivo=0&', this);" class="numero_articolo">1</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=007G0201&art.idArticolo=2&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2007-11-05&art.progressivo=0&', this);" class="numero_articolo">2</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=007G0201&art.idArticolo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2007-11-05&art.progressivo=0&', this);" class="numero_articolo">3</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=007G0201&art.idArticolo=4&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2007-11-05&art.progressivo=0&', this);" class="numero_articolo">4</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=007G0201&art.idArticolo=5&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2007-11-05&art.progressivo=0&', this);" class="numero_articolo">5</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=007G0201&art.idArticolo=6&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2007-11-05&art.progressivo=0&', this);" class="numero_articolo">6</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=007G0201&art.idArticolo=7&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2007-11-05&art.progressivo=0&', this);" class="numero_articolo">7</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=007G0201&art.idArticolo=8&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2007-11-05&art.progressivo=0&', this);" class="numero_articolo">8</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=2&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=007G0201&art.idArticolo=9&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2007-11-05&art.progressivo=0&', this);" class="numero_articolo">9</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=2&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=007G0201&art.idArticolo=10&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2007-11-05&art.progressivo=0&', this);" class="numero_articolo">10</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=007G0201&art.idArticolo=11&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2007-11-05&art.progressivo=0&', this);" class="numero_articolo">11</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=007G0201&art.idArticolo=12&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2007-11-05&art.progressivo=0&', this);" class="numero_articolo">12</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=2&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=007G0201&art.idArticolo=13&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2007-11-05&art.progressivo=0&', this);" class="numero_articolo">13</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=2&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=007G0201&art.idArticolo=14&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2007-11-05&art.progressivo=0&', this);" class="numero_articolo">14</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=007G0201&art.idArticolo=15&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2007-11-05&art.progressivo=0&', this);" class="numero_articolo">15</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=007G0201&art.idArticolo=16&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2007-11-05&art.progressivo=0&', this);" class="numero_articolo">16</a></li><li class="chiusura"><img src="/images/albero_atto/chiusura.jpg" title="Elemento grafico"/></li></ul>
+
+            		
+	            		<div class="allegati_lista">
+	            			<ul>
+	            				<li class="box_articoli">
+	            					<span>Allegati</span>
+	            				</li>
+	            			</ul>
+	            			<!-- AGGIUNGERE TIPO RICERCA -->
+	                		<ul><li class="box_allegati_small"><span>Allegato 1</span></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=2&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=007G0201&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2007-11-05&art.progressivo=0&', this);" class="numero_articolo">Allegato 1</a></li><li class="chiusura"><img src="/images/albero_atto/chiusura.jpg" title="Elemento grafico"/></li></ul>
+		            	</div>
+	            	
+	            </div>
+	        </div>
+	    
+	
+
+	<!-- Modal -->
+	<div class="modal fade" tabindex="-1" role="dialog" id="modalSearchedWords">
+		<div class="modal-dialog" role="document">
+			<div class="modal-content">
+				<div class="modal-header">
+					<h2 class="modal-title">Parole cercate:
+					</h2>
+				</div>
+				<div class="modal-body">
+					<ul>
+						
+					</ul>
+					<p>Presente nei seguenti articoli</p>
+					<ul>
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+					</ul>
+					
+						<p>Presente nei seguenti allegati</p>
+						<ul>
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+						</ul>
+					
+				</div>
+				<div class="modal-footer">
+					<button class="btn btn-primary btn-sm" data-dismiss="modal" type="button">chiudi</button>
+				</div>
+			</div>
+		</div>
+	</div>
+</html>
+
+					</div>
+				</div>
+
+				<div id = "testo" class="col-12 col-sm-12 col-md-12 col-lg-7 col-xl-7 box iframe_dx">
+					<?xml version="1.0" encoding="UTF-8" ?>
+
+
+
+
+
+
+
+
+
+
+
+<span style = "display : flow-root;">
+	<a id="openBtnLeft" class="openbtn" onclick="openNavLeft()" style="display: none;">
+		<svg class="icon">
+			<use xlink:href="/svg/sprite.svg#it-chevron-left"></use>
+		</svg>
+		Articoli
+	</a>
+	<a id="openBtnRight" class="openbtnRight" onclick="openNavRight()" style="display: none;">
+		Approfondimenti e Funzioni
+		<svg class="icon">
+			<use xlink:href="/svg/sprite.svg#it-chevron-right"></use>
+		</svg>
+	</a>
+</span>
+<div id = "containerTesto" style="overflow:auto;">
+
+	
+
+
+
+		<div id="testoNormalizzato">
+			<div class="d-flex justify-content-between px-5 my-2">
+				
+					
+					<a href="javascript:"
+						onclick="showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=007G0201&art.idArticolo=2&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2007-11-05 00:00:00.0&art.progressivo=0&riferimenti=false&qId=&art.imUpdate=false')"
+						class="btn">
+						<svg class="icon">
+							<use xlink:href="/svg/sprite.svg#it-chevron-left"></use>
+						</svg>
+						<u>articolo precedente</u>
+					</a>
+					
+					
+				
+				
+					
+						<a href="javascript:"
+						onclick="showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=007G0201&art.idArticolo=4&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2007-11-05 00:00:00.0&art.progressivo=0&riferimenti=false&qId=&art.imUpdate=false')"
+						class="btn">
+							<u>articolo successivo</u>
+							<svg class="icon">
+								<use xlink:href="/svg/sprite.svg#it-chevron-right"></use>
+							</svg>
+						</a>
+					
+					
+				
+			</div>
+			<div class="vigore my-5">
+				
+					
+						
+							
+							<span>Testo in vigore dal:</span> <span id="artInizio"
+									class="rosso">&nbsp;20-11-2007
+							</span>
+							
+						
+						
+					
+				
+			</div>
+			<div>
+				
+			</div>
+
+						<!--
+
+			<p> flagTipoArticolo: 0</p>
+			<p> descrizione: 3</p>
+			<p> descrizioneConParte: </p>
+			<p> descrizioneCommiParte: </p>
+			<p> progressivo: 0</p>
+			<p> version: 1</p>
+			<p> tipoArticolo: DEFAULT</p>
+
+			 -->
+
+			<div>
+				
+
+				
+			</div>
+
+			
+
+<!-- 	    IN ENTRAMBI I PRE, IL CONTENUTO VIENE MODIFICATO DINAMICAMENTE PER OGNI ARTICOLO TRAMITE AJAX -->
+
+
+
+				<div class="bodyTesto">
+<h2 class="preamble-title-akn"></h2>
+<h2 class="preamble-end-akn"></h2>
+<h2 class="article-num-akn" id="art_3">Art. 3</h2>
+<div class="article-heading-akn"> Iscrizione dei produttori al registro</div>
+<div class="art-commi-div-akn">
+<div class="art-comma-div-akn">
+<span class="comma-num-akn">1. </span><span class="art_text_in_comma">L'iscrizione al Registro &egrave; effettuata dal produttore presso la Camera di commercio nella cui circoscrizione si trova la sede legale dell'impresa. Nel caso in cui il produttore non sia stabilito nel territorio italiano, si iscrive al Registro attraverso un proprio rappresentante in Italia, incaricato di tutti gli adempimenti previsti dal <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-07-25;51" target="_blank">decreto legislativo 25 luglio 2005, n. l51</a>. In tale caso l'iscrizione &egrave; effettuata presso la Camera di commercio nella cui circoscrizione si trova la sede legale del rappresentante.<br>
+
+</span>
+</div>
+<div class="art-comma-div-akn">
+<span class="comma-num-akn">2. </span><span class="art_text_in_comma">L'iscrizione &egrave; effettuata entro novanta giorni dalla data di entrata in vigore del presente regolamento o comunque prima che il produttore inizi ad operare nel mercato italiano.<br>
+
+</span>
+</div>
+<div class="art-comma-div-akn">
+<span class="comma-num-akn">3. </span><span class="art_text_in_comma">L'iscrizione avviene esclusivamente per via telematica. Il modulo di iscrizione &egrave; sottoscritto mediante firma digitale apposta dal legale rappresentante o suo delegato, o dal rappresentante abilitato ai sensi del comma 1.<br>
+
+</span>
+</div>
+<div class="art-comma-div-akn">
+<span class="comma-num-akn">4. </span><span class="art_text_in_comma">I produttori di AEE destinate ai nuclei domestici tenuti al finanziamento della gestione dei RAEE mediante sistemi collettivi ai sensi degli <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-07-25;151~art10-com1" target="_blank">articoli 10, comma 1</a>, e <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-07-25;151~art20-com4" target="_blank">20, comma 4, del decreto legislativo 25 luglio 2005, n. 151</a>, si iscrivono al Registro successivamente all'adesione ad uno o pi&ugrave; sistemi collettivi, relativi alla categoria di apparecchiature elettriche ed elettroniche immesse sul mercato; a tal fine il sistema informativo del Registro garantisce, al momento dell'iscrizione, la verifica automatica dell'avvenuta adesione al sistema collettivo.<br>
+
+</span>
+</div>
+<div class="art-comma-div-akn">
+<div>
+<div class="pointedList-first-akn">
+<span class="comma-num-akn">5. </span>All'atto dell'iscrizione al Registro il produttore deve indicare:<br>
+ 
+</div>
+<div class="pointedList-rest-akn">a) l'appartenenza ad una o pi&ugrave; delle tipologie di attivit&agrave; definite all'<a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-07-25;151~art3-com1-letm" target="_blank">articolo 3, comma 1, lettera m), del decreto legislativo 25 luglio 2005, n. 151</a>;<br>
+
+</div>
+<div class="pointedList-rest-akn">b) lo specifico codice ISTAT di attivit&agrave; che lo individua come produttore di apparecchiature elettriche ed elettroniche (AEE);<br>
+
+</div>
+<div class="pointedList-rest-akn">c) per ciascuna categoria di apparecchiature di cui all'allegato 1A del <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-07-25;151" target="_blank">decreto legislativo 25 luglio 2005, n. 151</a>, come ulteriormente suddivisa nell'allegato 1B del medesimo decreto legislativo, il numero e il peso effettivo, o il solo peso effettivo, delle apparecchiature immesse sul mercato nell'anno solare precedente, suddivise tra apparecchiature domestiche e professionali. Tale ultima suddivisione non si applica alle apparecchiature di illuminazione in conformit&agrave; al disposto dell'<a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-07-25;151~art10-com4" target="_blank">articolo 10, comma 4, del decreto legislativo 25 luglio 2005, n. 151</a>;<br>
+
+</div>
+<div class="pointedList-rest-akn">d) le informazioni sui centri di raccolta organizzati e gestiti ai sensi dell'<a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-07-25;15~art6-com1-letc" target="_blank">articolo 6, comma 1, lettera c)</a> e <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-07-25;15~art6-com3" target="_blank">comma 3 del decreto legislativo 25 luglio 2005, n. 15l</a>, specificando se l'organizzazione &egrave; su base individuale o collettiva;<br>
+
+</div>
+<div class="pointedList-rest-akn">e) l'eventuale iscrizione in Registri di altri Stati membri dell'Unione europea;<br>
+
+</div>
+<div class="pointedList-rest-akn">f) le informazioni relative all'entit&agrave; e alle modalit&agrave; di presentazione delle garanzie finanziarie di cui agli <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-07-25;151~art11" target="_blank">articoli 11</a> e <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-07-25;151~art12" target="_blank">12 del decreto legislativo 25 luglio 2005, n. 151</a>;<br>
+
+</div>
+<div class="pointedList-rest-akn">g) per ogni categoria di apparecchiature elettriche ed elettroniche immessa sul mercato, il sistema o i sistemi attraverso cui intende adempiere agli obblighi di finanziamento dei RAEE. Nel caso in cui si tratti di sistema collettivo, il produttore deve indicare il nome del sistema prescelto.<br>
+
+</div>
+</div>
+</div>
+<div class="art-comma-div-akn">
+<span class="comma-num-akn">6. </span><span class="art_text_in_comma">Per peso effettivo di un'apparecchiatura elettrica ed elettronica si intende il peso del prodotto, inclusi tutti gli accessori elettrici ed elettronici, al netto di imballaggi, manuali, batterie rimovibili ed accessori non elettrici o elettronici.<br>
+
+</span>
+</div>
+<div class="art-comma-div-akn">
+<span class="comma-num-akn">7. </span><span class="art_text_in_comma">Qualora il produttore non disponga, al momento dell'iscrizione, dei dati effettivi sulla suddivisione delle AEE in domestiche e professionali, fornisce sotto la propria responsabilit&agrave; una stima di tale suddivisione.<br>
+
+</span>
+</div>
+<div class="art-comma-div-akn">
+<span class="comma-num-akn">8. </span><span class="art_text_in_comma">Una volta effettuata l'iscrizione, a ciascun produttore viene rilasciato un numero di iscrizione tramite il sistema informatico delle Camere di commercio.<br>
+
+</span>
+</div>
+<div class="art-comma-div-akn">
+<span class="comma-num-akn">9. </span><span class="art_text_in_comma">Entro trenta giorni dal suo rilascio, il numero di iscrizione deve essere indicato dal produttore in tutti i documenti commerciali.</span>
+</div>
+</div>
+<div class="note-akn"> Note all'art. 3:<br>
+ - Per il testo dell'<a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-07-25;151~art10" target="_blank">art. 10, del decreto legislativo 25 luglio 2005, n. 151</a>, si veda nelle note all'art. 1.<br>
+ - Si riporta il testo dell'<a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-07-25;151~art20" target="_blank">art. 20 del decreto legislativo 25 luglio 2005, n. 151</a>:<br>
+ &laquo;Art. 20 (Disposizioni transitorie e finali). - 1. I titolari degli impianti di stoccaggio, di trattamento e di recupero di RAEE autorizzati ai sensi degli <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1997;22~art27" target="_blank">articoli 27</a> e <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1997;22~art28" target="_blank">28 del decreto legislativo n. 22 del 1997</a>, in esercizio alla data di entrata in vigore del presente decreto, presentano, se necessario, domanda di adeguamento alle prescrizioni di cui agli allegati 2 e 3, entro tre mesi dall'entrata in vigore del presente decreto, ed adeguano gli impianti entro 12 mesi dalla presentazione della domanda. Nelle more dell'adeguamento &egrave; consentita la prosecuzione dell'attivit&agrave;.<br>
+ 2. Al fine di verificare il rispetto delle prescrizioni previste dal presente decreto, la provincia competente per territorio procede, entro tre mesi dalla data di entrata in vigore del presente decreto, all'ispezione degli impianti in esercizio alla stessa data che effettuano l'attivit&agrave; di trattamento e di recupero di RAEE ai sensi degli <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1997;22~art31" target="_blank">articoli 31</a> e <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1997;22~art33" target="_blank">33 del decreto legislativo n. 22 del 1997</a>. La provincia, se necessario, stabilisce le modalit&agrave; ed i tempi per conformarsi a dette prescrizioni, che comunque non possono essere superiori a 12 mesi, consentendo nelle more dell'adeguamento la prosecuzione dell'attivit&agrave;. In caso di mancato adeguamento nei modi e nei termini stabiliti l'attivit&agrave; &egrave; interrotta.<br>
+ 3. I produttori di apparecchiature elettriche ed elettroniche presenti sul mercato alla data di entrata in vigore del decreto di cui all'art. 13, comma 8, effettuano, entro novanta giorni dalla stessa data, l'iscrizione prevista al comma 2 dello citato art. 14.<br>
+ 4. Nelle more della definizione di un sistema europeo di identificazione dei produttori, secondo quanto indicato dall'<a href="http://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32002L0096" target="_blank">art. 11, paragrafo 2, della direttiva 2002/96/CE</a> e, comunque entro e non oltre il 31 dicembre 2007, il finanziamento delle operazioni di cui all'art. 11, comma 1, viene assolto dai produttori con le modalit&agrave; stabilite all'art. 10, comma 1.<br>
+ 5. I soggetti tenuti agli adempimenti di cui agli articoli 6, commi 1 e 3, 7, comma 18, comma 19, comma 1, 10, 11, 12 e 13 si conformano alle disposizioni dei medesimi articoli entro un anno dalla data di entrata in vigore del presente decreto.<br>
+ 6. Le disposizioni di cui agli <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1997;22~art44" target="_blank">articoli 44</a> e <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1997;22~art48" target="_blank">48 del decreto legislativo n. 22 del 1997</a> non si applicano alle apparecchiature elettriche ed elettroniche rientranti nel campo di applicazione del presente decreto.<br>
+ 4. Nelle more della definizione di un sistema europeo di identificazione dei produttori, secondo quanto indicato dall'<a href="http://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32002L0096" target="_blank">art. 11, paragrafo 2, della direttiva 2002/96/CE</a> e, comunque entro e non oltre il 31 dicembre 2007, il finanziamento delle operazioni di cui all'art. 11, comma 1, viene assolto dai produttori con le modalit&agrave; stabilite all'art. 10, comma 1.&raquo;.<br>
+ - Il comma 1, dell'art. 3, del citato <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-07-25;151" target="_blank">decreto legislativo 25 luglio 2005, n. 151</a>, &egrave; riportato nelle note all'art. 1.<br>
+ - L'allegato 1A del citato <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-07-25;151" target="_blank">decreto legislativo 25 luglio 2005, n. 151</a>, &egrave; il seguente:<br>
+ &laquo;Allegato 1A (art. 2, comma 1) Categorie di apparecchiature elettriche ed elettroniche rientranti nel campo di applicazione del presente decreto.<br>
+ 1. Grandi elettrodomestici.<br>
+ 2. Piccoli elettrodomestici.<br>
+ 3. Apparecchiature informatiche e per telecomunicazioni.<br>
+ 4. Apparecchiature di consumo.<br>
+ 5. Apparecchiature di illuminazione.<br>
+ 6. Strumenti elettrici ed elettronici (ad eccezione degli utensili industriali fissi di grandi dimensioni.<br>
+ 7. Giocattoli e apparecchiature per lo sport e per il tempo libero.<br>
+ 8. Dispositivi medici (ad eccezione di tutti i prodotti impiantati e infettati.<br>
+ 9. Strumenti di monitoraggio e di controllo.<br>
+ 10. Distributori automatici.&raquo;.<br>
+ - L'allegato 1B del citato <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-07-25;151" target="_blank">decreto legislativo 25 luglio 2005, n. 151</a>, &egrave; il seguente:<br>
+ &laquo;Allegato 1B (art. 2, comma 1) Esempi di prodotti che devono essere presi in considerazione ai fini del presente decreto e che rientrano nelle categorie dell'allegato 1A.<br>
+ L'elenco &egrave; esemplificativo e non esaustivo.<br>
+ 1. Grandi elettrodomestici (con esclusione di quelli fissi di grandi dimensioni).<br>
+ 1.1 Grandi apparecchi di refrigerazione.<br>
+ 1.2 Frigoriferi.<br>
+ 1.3 Congelatori.<br>
+ 1.4 Altri grandi elettrodomestici utilizzati per la refrigerazione, la conservazione e il deposito di alimenti. 1.5 Lavatrici.<br>
+ 1.6 Asciugatrici.<br>
+ 1.7 Lavastoviglie.<br>
+ 1.8 Apparecchi per la cottura.<br>
+ 1.9 Stufe elettriche.<br>
+ 1.10 Piastre riscaldanti elettriche.<br>
+ 1.11 Forni a microonde.<br>
+ 1.12 Altri grandi elettrodomestici utilizzati per la cottura e l'ulteriore trasformazione di alimenti.<br>
+ 1.13 Apparecchi elettrici di riscaldamento.<br>
+ 1.14 Radiatori elettrici.<br>
+ 1.15 Altri grandi elettrodomestici utilizzati per riscaldare ambienti ed eventualmente letti e divani.<br>
+ 1.16 Ventilatori elettrici.<br>
+ 1.17 Apparecchi per il condizionamento come definiti dal decreto ministeriale 2 gennaio 2003 del Ministro delle attivit&agrave; produttive.<br>
+ 1.18 Altre apparecchiature per la ventilazione e l'estrazione d'aria.<br>
+ 2. Piccoli elettrodomestici. Valutazione in peso ai fini della determinazione delle quote di mercato ai sensi dell'art. 8, comma 1.<br>
+ 2.1 Aspirapolvere.<br>
+ 2.2 Scope meccaniche.<br>
+ 2.3 Altre apparecchiature per la pulizia.<br>
+ 2.4 Macchine per cucire, macchine per maglieria, macchine tessitrici e per altre lavorazioni dei tessili.<br>
+ 2.5 Ferri da stiro e altre apparecchiature per stirare, pressare e trattare ulteriormente gli indumenti.<br>
+ 2.6 Tostapane.<br>
+ 2.7 Friggitrici.<br>
+ 2.8 Frullatori, macinacaff&egrave; elettrici, altri apparecchi per la preparazione dei cibi e delle bevande utilizzati in cucina e apparecchiature per aprire o sigillare contenitori o pacchetti.<br>
+ 2.9 Coltelli elettrici.<br>
+ 2.10 Apparecchi tagliacapelli, asciugacapelli, spazzolini da denti elettrici, rasoi elettrici, apparecchi per massaggi e altre cure del corpo.<br>
+ 2.11 Sveglie, orologi da polso o da tasca e apparecchiature per misurare, indicare e registrare il tempo.<br>
+ 2.12 Bilance.<br>
+ 3. Apparecchiature informatiche per le comunicazioni.<br>
+ Valutazione in peso ai fini della determinazione delle quote di mercato ai sensi dell'art. 8, comma 1.<br>
+ 3.1 Trattamento dati centralizzato:<br>
+ 3.1.1 mainframe;<br>
+ 3.1.2 minicomputer;<br>
+ 3.1.3 stampanti.<br>
+ 3.2 Informatica individuale:<br>
+ 3.2.1 Personal computer (unit&agrave; centrale, mouse, schermo e tastiera inclusi).<br>
+ 3.2.2 Computer portatili (unit&agrave; centrale, mouse, schermo e tastiera inclusi).<br>
+ 3.2.3 Notebook.<br>
+ 3.2.4 Agende elettroniche.<br>
+ 3.2.5 Stampanti.<br>
+ 3.2.6 Copiatrici.<br>
+ 3.2.7 Macchine da scrivere elettriche ed elettroniche. 3.2.8 Calcolatrici tascabili e da tavolo e altri prodotti e apparecchiature per raccogliere, memorizzare, elaborare, presentare o comunicare informazioni con mezzi elettronici.<br>
+ 3.2.9 Terminali e sistemi utenti.<br>
+ 3.2.10 Fax.<br>
+ 3.2.11 Telex.<br>
+ 3.2.12 Telefoni.<br>
+ 3.2.13 Telefoni pubblici a pagamento.<br>
+ 3.2.14 Telefoni senza filo.<br>
+ 3.2.15 Telefoni cellulari.<br>
+ 3.2.16 Segreterie telefoniche e altri prodotti o apparecchiature per trasmettere suoni, immagini o altre informazioni mediante la telecomunicazione.<br>
+ 4. Apparecchiature di consumo. Valutazione in peso ai fini della determinazione delle quote di mercato ai sensi dell'art. 8, comma 1.<br>
+ 4.1 Apparecchi radio.<br>
+ 4.2 Apparecchi televisivi.<br>
+ 4.3 Videocamere.<br>
+ 4.4 Videoregistratori.<br>
+ 4.5 Registratori hi-fi.<br>
+ 4.6 Amplificatori audio.<br>
+ 4.7 Strumenti musicali.<br>
+ 4.8 Altri prodotti o apparecchiature per registrare o riprodurre suoni o immagini, inclusi segnali o altre tecnologie per la distribuzione di suoni e immagini diverse dalla telecomunicazione.<br>
+ 5. Apparecchiature di illuminazione.<br>
+ 5.1 Apparecchi di illuminazione. Valutazione in peso ai fini della determinazione delle quote di mercato ai sensi dell'art. 10, comma 1.<br>
+ 5.2 Tubi fluorescenti.<br>
+ 5.3 Sorgenti luminose fluorescenti compatte.<br>
+ 5.4 Sorgenti luminose a scarica ad alta intensit&agrave;, comprese sorgenti luminose a vapori di sodio ad alta pressione e sorgenti luminose ad alogenuri metallici.<br>
+ 5.5 Sorgenti luminose a vapori di sodio a bassa pressione.<br>
+ 6. Utensili elettrici ed elettronici (ad eccezione degli utensili industriali fissi di grandi dimensioni).<br>
+ 6.1 Trapani.<br>
+ 6.2 Seghe.<br>
+ 6.3 Macchine per cucire.<br>
+ 6.4 Apparecchiature per tornire, fresare, carteggiare, smerigliare, segare, tagliare, tranciare, trapanare, perforare, punzonare, piegare, curvare o per procedimenti analoghi su legno, metallo o altri materiali.<br>
+ 6.5 Strumenti per rivettare, inchiodare o avvitare o rimuovere rivetti, chiodi e viti o impiego analogo.<br>
+ 6.6 Strumenti per saldare, brasare o impiego analogo.<br>
+ 6.7 Apparecchiature per spruzzare, spandere, disperdere o per altro trattamento di sostanze liquide o gassose con altro mezzo.<br>
+ 6.8 Attrezzi tagliaerba o per altre attivit&agrave; di giardinaggio.<br>
+ 7. Giocattoli e apparecchiature per il tempo libero e lo sport.<br>
+ 7.1 Treni elettrici e auto giocattolo.<br>
+ 7.2 Consolle di videogiochi portatili.<br>
+ 7.3 Videogiochi.<br>
+ 7.4 Computer per ciclismo, immersioni subacquee, corsa, canottaggio, ecc.<br>
+ 7.5 Apparecchiature sportive con componenti elettrici o elettronici.<br>
+ 7.6 Macchine a gettoni.<br>
+ 8. Dispositivi medici (ad eccezione di tutti i prodotti impiantati ed infettati).<br>
+ 8.1 Apparecchi di radioterapia.<br>
+ 8.2 Apparecchi di cardiologia.<br>
+ 8.3 Apparecchi di dialisi.<br>
+ 8.4 Ventilatori polmonari.<br>
+ 8.5 Apparecchi di medicina nucleare.<br>
+ 8.6 Apparecchiature di laboratorio per diagnosi in vitro.<br>
+ 8.7 Analizzatori.<br>
+ 8.8 Congelatori.<br>
+ 8.9 Altri apparecchi per diagnosticare, prevenire, monitorare, curare e alleviare malattie, ferite o disabilit&agrave;.<br>
+ 9. Strumenti di monitoraggio e di controllo.<br>
+ 9.1 Rivelatori di fumo.<br>
+ 9.2 Regolatori di calore.<br>
+ 9.3 Termostati.<br>
+ 9.4 Apparecchi di misurazione, pesatura o regolazione ad uso domestico o di laboratorio.<br>
+ 9.5 Altri strumenti di monitoraggio e controllo usati in impianti industriali, ad esempio nei banchi di manovra.<br>
+ 10. Distributori automatici.<br>
+ 10.1 Distributori automatici, incluse le macchine per la preparazione e l'erogazione automatica o semiautomatica di cibi e di bevande:<br>
+ a) di bevande calde;<br>
+ b) di bevande calde, fredde, bottiglie e lattine;<br>
+ c) di prodotti solidi.<br>
+ 10.2 Distributori automatici di denaro contante.<br>
+ 10.3 Tutti i distributori automatici di qualsiasi tipo di prodotto, ad eccezione di quelli esclusivamente meccanici.&raquo;.<br>
+ - Si riporta il testo degli <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-07-25;151~art6" target="_blank">articoli 6</a>, <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-07-25;151~art11" target="_blank">11</a> e <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-07-25;151~art12" target="_blank">12 del decreto legislativo 25 luglio 2005, n. 151</a>:<br>
+ &laquo;Art. 6 (Raccolta separata). - 1. Entro la data di cui all'art. 20, comma 5, al fine di realizzare un sistema organico di gestione dei RAEE che riduca al minimo il loro smaltimento insieme al rifiuto urbano misto e, in particolare, al fine di garantire, entro il 31 dicembre 2008, il raggiungimento di un tasso di raccolta separata dei RAEE provenienti dai nuclei domestici pari ad almeno 4 kg in media per abitante all'anno:<br>
+ a) i comuni assicurano la funzionalit&agrave;, l'accessibilit&agrave; e l'adeguatezza dei sistemi di raccolta differenziata dei RAEE provenienti dai nuclei domestici istituiti ai sensi delle disposizioni vigenti in materia di raccolta separata dei rifiuti urbani, in modo da permettere ai detentori finali ed ai distributori di conferire gratuitamente al centro di raccolta i rifiuti prodotti nel loro territorio; il conferimento di rifiuti prodotti in altri comuni &egrave; consentito solo previa sottoscrizione di apposita convenzione con il comune di destinazione;<br>
+ b) i distributori assicurano, al momento della fornitura di una nuova apparecchiatura elettrica ed elettronica destinata ad un nucleo domestico, il ritiro gratuito, in ragione di uno contro uno, della apparecchiatura usata, a condizione che la stessa sia di tipo equivalente e abbia svolto le stesse funzioni della nuova apparecchiatura fornita; provvedono, altres&igrave;, ai sensi dell'art. 1, comma 1, lettere a) e b), alla verifica del possibile reimpiego delle apparecchiature ritirate ed al trasporto presso i centri istituiti ai sensi delle lettere a) e c) di quelle valutate non suscettibili di reimpiego;<br>
+ c) fatto salvo quanto stabilito alle lettere a) e b), i produttori od i terzi che agiscono in loro nome possono organizzare e gestire, su base individuale o collettiva, sistemi di raccolta di RAEE provenienti dai nuclei domestici conformi agli obiettivi del presente decreto.<br>
+ 2. Tenuto conto delle vigenti disposizioni in materia di tutela della salute e della sicurezza dei lavoratori, il ritiro gratuito di una apparecchiatura elettrica ed elettronica previsto al comma 1, lettere a) e b), pu&ograve; essere rifiutato nel caso in cui vi sia un rischio di contaminazione del personale incaricato dello stesso ritiro o nel caso in cui risulta evidente che l'apparecchiatura in questione non contiene i suoi componenti essenziali o contiene rifiuti diversi dai RAEE. Nelle predette ipotesi lo smaltimento dei RAEE &egrave; a carico del detentore che conferisce, a proprie spese, i RAEE ad un operatore autorizzato alla gestione di detti rifiuti.<br>
+ 3. Fatto salvo quanto stabilito all'art. 12, i produttori od i terzi che agiscono in loro nome organizzano e gestiscono, su base individuale o collettiva, sostenendone i relativi costi, sistemi adeguati di raccolta separata di RAEE professionali. A tal fine possono avvalersi delle strutture di cui al comma 1, lettera a), previa convenzione con il comune interessato, i cui oneri sono a carico degli stessi produttori o terzi che agiscono in loro nome.&raquo;.<br>
+ &laquo;Art. 11 (Modalit&agrave; e garanzie di finanziamento della gestione dei RAEE derivanti da apparecchiature elettriche ed elettroniche immesse sul mercato dopo il 13 agosto 2005 provenienti dai nuclei domestici). - 1. Il finanziamento delle operazioni di trasporto dai centri istituiti ai sensi dell'art. 6, nonch&eacute; delle operazioni di trattamento, di recupero e di smaltimento ambientalmente compatibile, di cui agli articoli 8 e 9, di RAEE provenienti da nuclei domestici derivanti da apparecchiature elettriche ed elettroniche immesse sul mercato dopo il 13 agosto 2005 &egrave; a carico del produttore che ne assume l'onere per i prodotti che ha immesso sul mercato a partire dalla predetta data. Il produttore adempie al predetto obbligo individualmente ovvero attraverso l'adesione ad un sistema collettivo o misto adeguato.<br>
+ 2. Al fine di garantire il finanziamento della gestione dei RAEE di cui al comma 1, il produttore costituisce, nel momento in cui un'apparecchiatura elettrica od elettronica &egrave; immessa sul mercato, adeguata garanzia finanziaria, secondo quanto previsto dall'<a href="/uri-res/N2Ls?urn:nir:stato:legge:1982-06-10;348~art1" target="_blank">art. 1 della legge 10 giugno 1982, n. 348</a>, o secondo modalit&agrave; equivalenti, che non comportino nuovi o maggiori oneri ovvero minori entrate per la finanza pubblica, definite con decreto del Ministro dell'ambiente e della tutela del territorio, di concerto con i Ministri delle attivit&agrave; produttive e dell'economia e delle finanze, entro sei mesi dalla data di entrata in vigore del presente decreto.<br>
+ 3. Per le apparecchiature elettriche ed elettroniche di cui al comma 1, il produttore non pu&ograve; indicare separatamente all'acquirente, al momento della vendita, i relativi costi di raccolta, di trattamento e di smaltimento.<br>
+ 4. Nel caso di vendita effettuata mediante comunicazione a distanza si applicano le disposizioni di cui all'art. 10, comma 3.&raquo;.<br>
+ &laquo;Art. 12 (Modalit&agrave; e garanzie di finanziamento della gestione dei RAEE professionali). - 1. Il finanziamento delle operazioni di raccolta, di trasporto, di trattamento, di recupero e di smaltimento ambientalmente compatibile, di cui agli articoli 8 e 9, dei RAEE professionali originati da apparecchiature elettriche ed elettroniche immesse sul mercato dopo il 13 agosto 2005 &egrave; a carico del produttore che ne assume l'onere per i prodotti che ha immesso sul mercato a partire dalla predetta data.<br>
+ 2. Il finanziamento delle operazioni di raccolta, di trasporto, di trattamento, di recupero e di smaltimento ambientalmente compatibile, di cui agli articoli 8 e 9, dei RAEE professionali originati da apparecchiature elettriche ed elettroniche immesse sul mercato prima del 13 agosto 2005 &egrave; a carico del produttore nel caso di fornitura di una nuova apparecchiatura elettrica ed elettronica in sostituzione di un prodotto di tipo equivalente ed adibito alle stesse funzioni della nuova apparecchiatura fornita ovvero &egrave; a carico del detentore negli altri casi.<br>
+ 3. Le apparecchiature di cui al comma 2 non sono equivalenti nel caso in cui il peso dell'apparecchiatura ritirata sia superiore al doppio del peso dell'apparecchiatura consegnata.<br>
+ 4. Il produttore adempie all'obbligo di cui ai commi 1 e 2 individualmente ovvero attraverso l'adesione ad un sistema collettivo o misto adeguato.<br>
+ 5. Al fine di garantire il finanziamento della gestione dei RAEE professionali di cui al comma 1, il produttore costituisce, nel momento in cui un'apparecchiatura elettrica od elettronica &egrave; immessa sul mercato, adeguata garanzia finanziaria, secondo quanto previsto dall'<a href="/uri-res/N2Ls?urn:nir:stato:legge:1982-06-10;348~art1" target="_blank">art. 1 della legge 10 giugno 1982, n. 348</a>, o secondo modalit&agrave; equivalenti definite con il decreto di cui all'art. 11, comma 2.<br>
+ 6. I produttori e gli utenti diversi dai nuclei domestici possono sottoscrivere accordi volontari che prevedono modalit&agrave; alternative di finanziamento della gestione dei RAEE professionali, purch&eacute; siano rispettate le finalit&agrave; e le prescrizioni del presente decreto.&raquo;.<br>
+
+</div>
+</div>
+
+			<div class="d-flex justify-content-between px-5 my-2">
+				
+					
+					<a href="javascript:"
+						onclick="showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=007G0201&art.idArticolo=2&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2007-11-05 00:00:00.0&art.progressivo=0&riferimenti=false&qId=&art.imUpdate=false')"
+						class="btn">
+						<svg class="icon">
+							<use xlink:href="/svg/sprite.svg#it-chevron-left"></use>
+						</svg>
+						<u>articolo precedente</u>
+					</a>
+					
+					
+				
+				
+					
+						<a href="javascript:"
+						onclick="showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=007G0201&art.idArticolo=4&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2007-11-05 00:00:00.0&art.progressivo=0&riferimenti=false&qId=&art.imUpdate=false')"
+						class="btn">
+							<u>articolo successivo</u>
+							<svg class="icon">
+								<use xlink:href="/svg/sprite.svg#it-chevron-right"></use>
+							</svg>
+						</a>
+					
+					
+				
+			</div>
+		</div>
+		
+		
+		</div>
+				</div>
+
+				<div id="mySidebarRight" class="col-12 col-sm-12 col-md-12 col-lg-2 col-xl-2" style="width: 250px;">
+					<a href="javascript:void(0)" class="closebtn float-right" onclick="closeNavRight()">
+					nascondi
+						<svg class="icon">
+							<use xlink:href="/svg/sprite.svg#it-chevron-right"></use>
+						</svg>
+					</a>
+					<div class = "box SidebarTools">
+						
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+ 
+
+	
+ 
+<div class="sidebar-wrapper it-line-left-side py-1">
+	<div class="sidebar-linklist-wrapper">
+	
+	
+		<div class="link-list-wrapper">
+			<ul class="link-list">
+		        <li>
+		          <h3 class="no_toc">Approfondimenti</h3>
+		        </li>
+		        
+					
+						
+							
+							
+						
+						<li>
+							<a id="aggiornamenti_atto_button" data-href="/do/atto/vediAggiornamentiAllAtto?atto.dataPubblicazioneGazzetta=2007-11-05&amp;atto.codiceRedazionale=007G0201" data-toggle="modal" data-target="#aggiornamenti_atto" class="list-item medium">
+								aggiornamenti all&#39;atto
+							</a>
+						</li>
+					
+					
+				
+
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								atti aggiornati
+							</a>
+						</li>
+					
+				
+
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								atti correlati
+							</a>
+						</li>
+					
+				
+
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								note atto
+							</a>
+						</li>
+					
+				
+
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								lavori preparatori
+							</a>
+						</li>
+					
+				
+
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								relazioni
+							</a>
+						</li>
+					
+				
+
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								aggiornamenti al titolo
+							</a>
+						</li>
+					
+				
+
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								aggiornamenti alla struttura
+							</a>
+						</li>
+					
+				
+				
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								atti parlamentari
+							</a>
+						</li>
+					
+				
+				
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								atti attuativi
+							</a>
+						</li>
+					
+				
+				
+			</ul>
+		</div>
+	</div>
+</div>
+
+
+
+<div class="sidebar-wrapper it-line-left-side py-1">
+	<div class="sidebar-linklist-wrapper">
+		<div class="link-list-wrapper">
+			<ul class="link-list">
+		        <li>
+		          <h3 class="no_toc">Funzioni </h3>
+		        </li>
+				<!--<li>
+					
+						
+						
+						
+					
+					<a href="/atto/vediMenuHTML?atto.dataPubblicazioneGazzetta=2007-11-05&amp;atto.codiceRedazionale=007G0201&amp;currentSearch=ricerca_avanzata_aggiornamenti" target="_blank" class="list-item medium">
+						atto completo
+					</a>
+				</li> -->
+
+				<li>
+					
+						
+						
+						
+					
+					<a href="/atto/vediMenuExport?atto.dataPubblicazioneGazzetta=2007-11-05&amp;atto.codiceRedazionale=007G0201&amp;currentSearch=" target="_blank" class="list-item medium">
+						esporta
+					</a>
+				</li>
+
+
+				<!-- AKN -->
+
+				<li>
+					
+						
+							
+							
+							
+
+							
+								 <!-- not empty -->
+									
+									
+								
+								
+							
+
+							<!-- 20261210 -->
+							
+						
+						<a href="/do/atto/caricaAKN?dataGU=20071105&amp;codiceRedaz=007G0201&amp;dataVigenza=20261210" target="_blank" class="list-item medium">
+							esporta in Akoma ntoso
+							<!--esporta-->
+						</a>
+						
+						
+					
+				</li>
+
+
+				
+					
+						
+						
+					
+					<li>
+						<a data-href="/do/atto/vediPermalink?atto.dataPubblicazioneGazzetta=2007-11-05&amp;atto.codiceRedazionale=007G0201" data-toggle="modal" data-target="#collegamento_permanente" id="collegamento_permanente_button" class="list-item medium">
+							collegamento permanente
+						</a>
+					</li>
+					<!-- <li>
+						<a href="/staticPage/guidaInLinea.html"Guida in linea id="guida_linea_button" class="list-item medium">
+							guida in linea
+						</a>
+					</li> -->
+				
+				
+					
+						
+							
+							
+						
+						<li>
+							<a id="rubriche_button" data-href="/atto/vediRubriche?atto.dataPubblicazioneGazzetta=2007-11-05&amp;atto.codiceRedazionale=007G0201" data-toggle="modal" data-target="#rubriche" class="list-item medium">
+								indice dell&#39;atto
+							</a>
+						</li>
+					
+					
+				
+				<!-- 
+				
+					<li>
+					
+						
+							
+							<a href="/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=2007-11-05&atto.codiceRedazionale=007G0201&tipoDettaglio=singolavigenza&qId=&classica=true" class="list-item medium">
+								visualizzazione classica
+							</a>
+						
+						
+					
+					</li>
+				
+				 -->
+			</ul>
+		</div>
+	</div>
+</div>
+
+					</div>
+				</div>
+
+			</div>
+
+		</div>
+
+		
+
+
+
+<footer class="it-footer">
+<div class="it-footer-main">
+  <div class="container-fluid it-footer-small-prints text-white">
+    <div class="container">
+      <div class="row align-items-center py-2">
+
+        <!-- Left Side: Logo and Text -->
+        <div class="col-lg-6 col-md-12 d-flex align-items-center">
+<!--           <div class="logo-container pt-2 pr-4"> -->
+
+<!--           </div> -->
+          <div class="text-container">
+               <span>Realizzazione e gestione</span>
+               <a class="list-item" href="https://www.ipzs.it" title="vai al link ISTITUTO POLIGRAFICO E ZECCA DELLO STATO" style="text-decoration: none; border-bottom: 0;">
+                <span class="fs-3"><strong> Istituto Poligrafico e Zecca dello Stato </strong></span>
+              </a>
+              </div>
+        </div>
+
+        <!-- Right Side: Contact Link -->
+        <div class="col-lg-6 col-md-12 d-flex justify-content-end align-items-center mt-3 mt-lg-0">
+          <a href="/staticPage/contatti" title="Vai alla pagina: Contatti" class="d-flex align-items-center" style="text-decoration: none; border-bottom: 0;">
+            <svg class="icon icon-white mr-2 icon-large">
+              <use xlink:href="/svg/sprite.svg#it-mail"></use>
+            </svg>
+            <div>
+              <strong><span class="fs-4 large-text">Contattaci</span></strong>
+            </div>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+  <!-- Linea tricolore italiana -->
+  <div class="tricolore-bar"></div>
+
+  <div class="container-fluid it-footer-main pt-3">
+    <div class="container">
+      <div class="row">
+
+        <!-- Sezione Normattiva -->
+
+        <div class="col-lg-3 col-md-6">
+          <h6 class="text-white pb-2 d-none d-md-block">Normattiva</h4>
+            <div class="border-bottom border-white d-md-none pt-4 mb-2">
+            <button class="btn btn-link text-white d-md-none w-100 text-left d-flex justify-content-between p-0"  style="text-decoration:none" type="button" data-toggle="collapse" data-target="#quickLinksNormattiva" aria-expanded="false" aria-controls="quickLinks">
+              <h6 class="text-white pb-2">Normattiva</h6>
+                  <svg class="icon" style="fill:white">
+                    <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                 </svg>
+            </button>
+            </div>
+            <div class="collapse d-md-block" id="quickLinksNormattiva">
+          <ul class="footer-list list-unstyled">
+            <li><a href="/showArchivioNews">Archivio news</a></li>
+            <li><a href="/staticPage/progetto">Il progetto</a></li>
+            <li><a href="/staticPage/guidaAllUso">Guida all&#39;uso</a></li>
+            <li><a href="/staticPage/ricercaNeiDocumenti">Collegamenti veloci</a></li>
+            <li><a href="/ricerca/avanzata">Ricerca avanzata</a></li>
+          </ul>
+        </div>
+        </div>
+
+        <!-- Sezione Collegamenti veloci -->
+        <div class="col-lg-3 col-md-6">
+                    <h6 class="text-white pb-2 d-none d-md-block">Collegamenti veloci</h6>
+                    <div class="border-bottom border-white d-md-none  pt-4 mb-2">
+                    <button class="btn btn-link text-white  w-100 text-left d-flex justify-content-between p-0"  style="text-decoration:none" type="button" data-toggle="collapse" data-target="#quickLinks" aria-expanded="false" aria-controls="quickLinks">
+                         <h6 class="text-white pb-2">Collegamenti veloci</h6>
+                        <svg class="icon" style="fill:white">
+                            <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                        </svg>
+                    </button>
+                   </div>
+                    <div class="collapse d-md-block" id="quickLinks">
+                        <ul class="footer-list list-unstyled">
+                            <li><a href="/staticPage/codici">Costituzione e Codici</a></li>
+                            <li><a href="/ricerca/elencoPerData">Elenco atti per data di emanazione</a></li>
+                            <li><a href="/staticPage/gazzetta">Gazzetta Ufficiale</a></li>
+                            <li><a href="/legislazioneRegionale">Motore federato regionale</a></li>
+                            <li><a href="/staticPage/leggi_approvate">Leggi approvate in attesa di pubblicazione</a></li>
+                            <li><a href="/staticPage/utilita">Utilità</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+        <!-- Sezione Con il contributo di -->
+        <div class="col-lg-3 col-md-6">
+         <h6 class="text-white pb-2 d-none d-md-block">Con il contributo di</h6>
+        <div class="border-bottom border-white d-md-none  pt-4 mb-2">
+             <button class="btn btn-link text-white  w-100 text-left d-flex justify-content-between p-0"  style="text-decoration:none" type="button" data-toggle="collapse" data-target="#quickLinksContributo" aria-expanded="false" aria-controls="quickLinks">
+                <h6 class="text-white pb-2">Con il contributo di</h6>
+                <svg class="icon" style="fill:white">
+                                            <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                        </svg>
+             </button>
+         </div>
+         <div class="collapse d-md-block" id="quickLinksContributo">
+              <ul class="footer-list list-unstyled">
+                <li><a href="https://www.governo.it/" target="_blank" class="text-white">Presidenza del Consiglio dei Ministri</a></li>
+                <li><a href="https://www.camera.it/" target="_blank" class="text-white">Camera dei Deputati</a></li>
+                <li><a href="https://www.senato.it/home" target="_blank" class="text-white">Senato della Repubblica</a></li>
+              </ul>
+          </div>
+        </div>
+
+        <!-- Sezione In collaborazione con -->
+        <div class="col-lg-3 col-md-6">
+         <h6 class="text-white pb-2 d-none d-md-block">In collaborazione con</h6>
+        <div class="border-bottom border-white d-md-none  pt-4 mb-2">
+            <button class="btn btn-link text-white  w-100 text-left d-flex justify-content-between p-0"  style="text-decoration:none" type="button" data-toggle="collapse" data-target="#quickLinksCollaborazione" aria-expanded="false" aria-controls="quickLinks">
+                <h6 class="text-white pb-2">In collaborazione con</h6>
+                <svg class="icon" style="fill:white">
+                                            <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                        </svg>
+            </button>
+        </div>
+            <div class="collapse d-md-block" id="quickLinksCollaborazione">
+                  <ul class="footer-list list-unstyled">
+                    <li><a href="https://www.cortedicassazione.it" class="text-white">Corte Suprema di Cassazione</a></li>
+                    <li><a href="https://www.agid.gov.it/" class="text-white">Agenzia per l’Italia digitale e Presidenza del Consiglio dei Ministri</a></li>
+                  </ul>
+            </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container-fluid it-footer-small-prints  text-white pt-3">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-8 ">
+          <ul class="footer-list list-inline">
+<!--                <li class="list-inline-item d-block d-md-inline"> -->
+
+
+<!--                                       </a> -->
+<!--                                   </li> -->
+                                  <li class="list-inline-item d-block d-md-inline">
+                                      <a href="/staticPage/privacy_policy" class="text-white bold-text">
+                                          Privacy e Cookie policy
+                                      </a>
+                                  </li>
+                                  <li class="list-inline-item d-block d-md-inline">
+                                      <a href="/staticPage/legal" class="text-white bold-text">
+                                          Note legali
+                                      </a>
+                                  </li>
+                                  <li class="list-inline-item d-block d-md-inline">
+                                      <a href="/mappa" class="text-white bold-text">
+                                          Mappa del sito
+                                      </a>
+                                  </li>
+                                  <li class="list-inline-item d-block d-md-inline">
+                                      <a href="/staticPage/faq" class="text-white bold-text">
+                                          FAQ
+                                      </a>
+                                  </li>
+                                  <li class="list-inline-item d-block d-md-inline">
+                                      <a href="https://form.agid.gov.it/view/a2fb2081-2963-4daf-8044-03950a7e2fd0/" target="_blank" class="text-white bold-text">
+                                          Dichiarazione di accessibilità
+                                      </a>
+                                  </li>
+                                  <li class="list-inline-item d-block d-md-inline">
+         								<a href="https://dati.normattiva.it/" target="_blank" class="text-white bold-text">dati.normattiva.it</a>
+                                  </li>
+               </ul>
+          </ul>
+        </div>
+        <div class="col-md-4 text-right">
+          <small class="text-white">Portale Normattiva, Versione 2.4.5</small>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <div class="d-flex align-items-center">
+  	<a href="#" aria-hidden="true" data-attribute="back-to-top" class="back-to-top shadow">
+      <span class="sr-only text-white">torna su</span>
+      <svg class="icon icon-light"><use xlink:href="/svg/sprite.svg#it-arrow-up"></use></svg>
+  	</a>
+  </div>
+</footer>
+
+		
+
+
+
+
+
+
+
+
+
+
+		<div class="modal" tabindex="-1" role="dialog" id="lavori_preparatori" >
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+				
+				<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_lavoriPreparatori');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_lavoriPreparatori">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">lavori preparatori</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="aggiornamenti_atto">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+				
+				<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_aggiornamentiAtto');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_aggiornamentiAtto">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">aggiornamenti all&#39;atto</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				 </div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="atti_aggiornati">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+				
+				<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_attiAggiornati');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_attiAggiornati">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">atti aggiornati</h4>
+	     			</div>
+
+				    <div class="modal-body">
+					
+				   	</div>
+				   	
+				</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="circolari">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_circolari');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_circolari">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">atti correlati</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				</div>
+			
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="rubriche">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+			     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+						<a  target="_blank" onclick="printModal('rubrichePrint');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+								<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+						</a>
+					</div>
+					
+					<div id="rubrichePrint">
+			     		<div class="modal-header">
+			       			<h4 class="modal-title">indice dell&#39;atto</h4>
+		     			</div>
+	
+					    <div class="modal-body">
+	
+					   	</div>
+	
+					    <div class="modal-footer">
+						    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+					    </div>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="aggiornamenti_struttura">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_aggiornamentiStruttura');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_aggiornamentiStruttura">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">aggiornamenti alla struttura</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="aggiornamenti_titolo">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+				
+				<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_aggiornamentiTitolo');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_aggiornamentiTitolo">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">aggiornamenti al titolo</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				  </div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="relazioni">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_relazioni');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_relazioni">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">relazioni</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="note_atto">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_noteAtto');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_noteAtto">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">note atto</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				 </div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="collegamento_permanente">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     		<div class="modal-header">
+		       			<h4 class="modal-title">collegamento permanente</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="guida_linea">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     		<div class="modal-header">
+		       			<h2 class="modal-title">guida in linea</h2>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="aggiornamenti_articolo">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     		<div class="modal-header">
+		       			<h4 class="modal-title">Aggiornamenti all'articolo</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+		
+		<div class="modal" tabindex="-1" role="dialog" id="atti_parlamentari">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_attiParlamentari');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_attiParlamentari">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">atti parlamentari</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+		
+
+		<div class="modal" tabindex="-1" role="dialog" id="decreti_legislativi">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_decretiLegislativi');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_decretiLegislativi">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">atti attuativi</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+		
+
+
+		
+
+
+ 	<form action="#" id="formConTabID" method="GET"><input type="hidden" name="tabID" id="tabID" /><input type="hidden" name="title" /></form>
+	
+
+<script src="/js/init.js" ></script>
+<script src="/js/bootstrap-italia.bundle.min.js" ></script>
+<script src="/js/bootstrap3-typeahead.min.js"></script>
+
+<script src="/js/properties.js"></script>
+
+<script  src="/js/printThis.js"></script>
+
+<script  src="/js/normattiva_v20.js"></script>
+<script  src="/tempJs/functions.js"></script>
+<script  src="/tempJs/main.js"></script>
+
+
+<script  src="/js/d3.v7.min.js"></script>
+<script  src="/js/widget_aree_tematiche.js"></script>
+
+<!-- MappaItalia -->
+<script  src="/js/plugins/raphael/raphael-min.js"></script>
+
+<!-- Adobe Analytics -->
+<!-- https://assets.adobedtm.com/1aaba0661858/5a4e0f1d65ae/launch-5b3caf828063.min.js -->
+<!-- <script src="https://assets.adobedtm.com/1aaba0661858/5a4e0f1d65ae/launch-5b3caf828063.min.js" async></script> -->
+<script src="/js/breadcrumb.js" ></script>
+
+<script>
+  // Configurazione GA4 con Modalità Debug
+  window.GA4_CONFIG = {
+    'www.collaudo7.beta.normattiva.it': {
+      enabled: true,
+      trackingId: 'G-6WN36CFJ0Z'
+    },
+    'www2.collaudo7.beta.normattiva.it': {
+      enabled: true,
+      trackingId: 'G-6WN36CFJ0Z'
+    },
+    'www.normattiva.it': {
+        enabled: true,
+        trackingId: 'G-4B9PBGH0DJ'
+     },
+     debug: true // Impostare a true per abilitare i messaggi di debug
+  };
+  
+  // Caricamento differito di GA4
+  window.addEventListener('load', function() {
+    const domain = window.location.hostname;
+    const config = window.GA4_CONFIG[domain];
+    const debug = window.GA4_CONFIG.debug;
+    
+    if (config && config.enabled) {
+      if (debug) {
+        console.log('GA4 inizializzato per il dominio: '+ domain +' con ID di tracciamento: '+ config.trackingId);
+      }
+      
+      // Crea script GTM
+      const gtagScript = document.createElement('script');
+      gtagScript.async = true;
+	  gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=' + config.trackingId;
+      
+      // Crea script di configurazione
+      const configScript = document.createElement('script');
+		configScript.text = '' + 
+			'window.dataLayer = window.dataLayer || [];' +
+			'function gtag(){dataLayer.push(arguments);}' +
+			'gtag("js", new Date());' +
+			'gtag("config", "' + config.trackingId + '");';
+      
+      // Aggiunge gli script all'head del documento
+      document.head.appendChild(gtagScript);
+      document.head.appendChild(configScript);
+    } else {
+      // Mostra sempre un messaggio se non viene trovato un dominio corrispondente
+      console.warn('GA4 non inizializzato: Nessuna configurazione trovata per il dominio: ' + domain);
+    }
+  });
+</script>
+
+
+	</body>
+
+</html>

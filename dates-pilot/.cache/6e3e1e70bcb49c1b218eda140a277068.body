@@ -1,0 +1,2337 @@
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+
+<html class="no-js" lang="it">
+
+	<head>
+        <!-- Risorse JS & CSS Header -->
+        
+
+
+<!-- Meta tag -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+<meta name="keywords" content="nomattiva, pubblica, amministrazione, legge, decreto, poligrafico, uffici Poligrafico e Zecca dello Stato">
+<meta name="author" content="Istituto Poligrafico e Zecca dello Stato" />
+
+<!-- for avoid to be blocked the adobe analytics -->
+<!--
+  <meta http-equiv="Content-Security-Policy" content="script-src https://assets.adobedtm.com" /> 
+ -->
+
+
+ 
+<!-- Bootstrap Italia CSS -->
+<link href="/css/bootstrap-italia.min.css" rel="stylesheet">
+
+<!-- Bootstrap Italia custom CSS -->
+<!-- <link href="/css/compiled/bootstrap-italia-custom.min.css" rel="stylesheet"> -->
+
+<!-- App styles -->
+<link href="/css/main.css" rel="stylesheet">
+
+<!-- App styles -->
+<link href="/css/grafico.css" rel="stylesheet">
+
+<link href="/css/ipzs.css" rel="stylesheet">
+
+<link href="/css/widget_aree_tematiche.css" rel="stylesheet">
+
+<link rel="shortcut icon" href="/svg/LogoNormattiva2.svg" type="image/x-icon" />
+
+        <meta name="description" content="Attuazione  delle  direttive  2002/95/CE,  2002/96/CE  e 2003/108/CE,
+relative   alla  riduzione  dell&#039;uso  di  sostanze  pericolose  nelle
+apparecchiature  elettriche ed elettroniche, nonch&amp;egrave; allo smaltimento
+dei rifiuti." />
+
+		<!-- Titolo della pagina -->
+		<title>DECRETO LEGISLATIVO 25 luglio 2005, n. 151 - Normattiva</title>
+
+		
+
+
+
+
+
+
+
+
+	
+	
+	
+
+
+
+
+
+
+
+
+
+ 	        
+         
+         
+         
+         
+         
+     
+     
+    <!-- ELI legal resource -->
+	<meta about="na:id/2005/07/29/005G0178/20/11/2007" typeof="eli:LegalResource" />
+	<!-- ELI legal expression -->
+	<meta about="na:id/2005/07/29/005G0178/20/11/2007/ita" typeof="eli:LegalExpression" />
+	<!-- ELI realizes legalexpr to legalrsc -->
+	<meta about="na:id/2005/07/29/005G0178/20/11/2007/ita" property="eli:realizes" resource="na:id/2005/07/29/005G0178/20/11/2007" /> 
+	<!-- ELI title -->
+	<meta about="na:id/2005/07/29/005G0178/20/11/2007" property="eli:title" content="Attuazione  delle  direttive  2002/95/CE,  2002/96/CE  e 2003/108/CE,
+relative   alla  riduzione  dell&#039;uso  di  sostanze  pericolose  nelle
+apparecchiature  elettriche ed elettroniche, nonch&amp;egrave; allo smaltimento
+dei rifiuti." xml:lang="it" lang="it" datatype="xsd:string" />
+	<!-- ELI version -->
+	<meta about="na:id/2005/07/29/005G0178/20/11/2007" property="eli:version" resource="gu:tables/versions#"/>
+	<!-- ELI format -->
+	<meta about="na:id/2005/07/29/005G0178/20/11/2007/ita/html" typeof="eli:Format" />
+	<!-- ELI is_embodied_by legalexpr to format  -->
+	<meta about="na:id/2005/07/29/005G0178/20/11/2007/ita" property="eli:is_embodied_by" resource="na:id/2005/07/29/005G0178/20/11/2007/ita/html" />
+	<!-- ELI uri_schema -->
+	<meta about="na:id/2005/07/29/005G0178/20/11/2007" property="eli:uri_schema" content="http://www.normattiva.it/eli/id/{yyyy}/{mm}/{dd}/{codiceRedazionale}/{tipoVersione}"/> 
+	<!-- ELI id_local -->
+	<meta about="na:id/2005/07/29/005G0178/20/11/2007" property="eli:id_local" content="005G0178" />
+	<!-- ELI type_document -->
+	<meta about="na:id/2005/07/29/005G0178/20/11/2007" property="eli:type_document" resource="gu:tables/resource-type#DECRETO_LEGISLATIVO"/>
+	
+	
+	
+	
+	<meta about="na:id/2005/07/29/005G0178/20/11/2007" property="eli:date_document" content="2005-07-25" datatype="xsd:date" />
+	
+	
+	<meta about="na:id/2005/07/29/005G0178/20/11/2007/ita" property="eli:language" resource="http://publications.europa.eu/resource/authority/language/ITA" />
+	<meta about="na:id/2005/07/29/005G0178/20/11/2007/ita" property="eli:publisher_agent" resource="http://www.ipzs.it" />
+	<meta about="na:id/2005/07/29/005G0178/20/11/2007/ita/html" property="eli:format" resource="http://www.iana.org/assignments/media-types/text/html" />
+    
+
+
+
+	</head>
+
+	<body>
+
+		
+
+
+
+
+
+      <div class="it-header-slim-wrapper d-print-none">
+      			<div class="container">
+      				<div class="row">
+      					<div class="col-12">
+      						<div class="it-header-slim-wrapper-content">
+      							<a class="navbar-brand" target="_blank" href="https://www.governo.it"> <img class="figure-img img-fluid rounded LogoImg mb-0 mr-1" alt="Logo Governo" src="/svg/logo-gov.svg" style="width:35px" > <strong>Presidenza del Consiglio dei Ministri</strong></a>
+      							<div class="header-slim-right-zone" style="z-index: 1500;">
+      								<div class="nav-item dropdown">
+      									<a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown" aria-expanded="false">
+      									
+      									
+      											
+      												<span>ITA</span>
+      											
+      											
+      										 <svg class="icon d-lg-block" style="fill:white">
+      	                    <use xlink:href="/svg/sprite.svg#it-expand" ></use>
+      	                  </svg>
+      	                </a>
+      	                <div class="dropdown-menu">
+      	                  <div class="row">
+      	                    <div class="col-12">
+      	                      <div class="link-list-wrapper">
+      	                        <ul class="link-list">
+      	                          <li>
+      	                          	<a class="list-item" href="/?language=it"><span>ITA</span></a>
+      	                          </li>
+      	                          <li>
+      	                          	<a class="list-item" href="/?language=en"><span>ENG</span></a>
+      	                          </li>
+      	                        </ul>
+      	                      </div>
+      	                    </div>
+      	                  </div>
+      	                </div>
+      	              </div>
+      	            </div>
+      	          </div>
+      	        </div>
+      	      </div>
+      	    </div>
+      	  </div>
+     <div class="it-header-navbar-wrapper sticky-top " style="background-color:#0066cc;">
+         <div class="container">
+             <div class="row">
+                 <div class="col-12 d-flex justify-content-between align-items-center">
+                     <div class="d-flex align-items-center col-lg-2">
+                         <a href="/">
+                             <figure class="figure w-100 mb-0">
+                                 <img class="figure-img img-fluid rounded mb-2 mt-3" alt="Logo Normattiva" src="/svg/Normattiva.svg">
+                             </figure>
+                             <div class="it-brand-text">
+                                 <h1 class="sr-only">Normattiva - Il portale della legge vigente</h1>
+                             </div>
+                         </a>
+                     </div>
+                     <div class="col-lg-10 pl-4">
+                     <nav class="navbar navbar-expand-lg has-megamenu d-flex justify-content-end " aria-label="Navigazione principale">
+                         <button class="custom-navbar-toggler " type="button" aria-controls="nav10" aria-expanded="false" aria-label="Toggle navigation" data-target="#nav10">
+                             <svg class="icon icon-lg" style="fill:#white">
+                                 <use xlink:href="/svg/sprite.svg#it-burger"></use>
+                             </svg>
+                         </button>
+                         <div class="navbar-collapsable pl-5" style="z-index: 1500;" id="nav10">
+                             <div class="overlay"></div>
+                             <div class="close-div sr-only">
+                                 <button class="btn close-menu" type="button"><span class="it-close"></span>close</button>
+                             </div>
+                             <div class="menu-wrapper">
+                                 <ul class="navbar-nav">
+                                     <li class="nav-item pl-2">
+                                         <a class="nav-link" href="/">
+                                             <span>Home</span><span class="sr-only">current</span>
+                                         </a>
+                                     </li>
+                                     <!-- MEGAMENU PROGETTO -->
+                                     <li class="nav-item dropdown pl-2">
+                                         <a class="nav-link btn-dropdown dropdown-toggle" href="#" data-toggle="dropdown" aria-expanded="false">
+                                             <span>Il progetto</span>
+                                             <svg class="icon-expand icon icon-sm">
+                                                 <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                             </svg>
+                                         </a>
+                                         <div class="dropdown-menu shadow border-right border-bottom border-left" id="dropdownProgetto">
+                                             <div class="link-list-wrapper">
+                                                 <ul class="link-list">
+                                                     <li><a class="list-item mb-2" href="/staticPage/progettoObiettivo"><span>L&#39;obiettivo</span></a></li>
+                                                     <li><a class="list-item" href="/staticPage/progettoCoordinamento"><span>Il coordinamento delle iniziative pubbliche</span></a></li>
+                                                     <li><a class="list-item mb-2" href="/staticPage/progettoCaratteri"><span>I caratteri qualificanti del progetto</span></a></li>
+                                                     <li><a class="list-item mb-2" href="/staticPage/progettoObiettiviRaggiunti"><span>Obiettivi Raggiunti</span></a></li>
+                                                     <li><a class="list-item mb-2" href="/staticPage/progettoObiettiviFuturi"><span>Obiettivi Futuri</span></a></li>
+                                                 </ul>
+                                             </div>
+                                         </div>
+                                     </li>
+                                     <!-- MEGAMENU PROGETTO -->
+                                     <!-- MEGAMENU RICERCA NEI DOCUMENTI -->
+                                     <li class="nav-item dropdown pl-2">
+                                         <a class="nav-link btn-dropdown dropdown-toggle" href="/staticPage/ricercaNeiDocumenti" data-toggle="dropdown" aria-expanded="false">
+                                             <span>Collegamenti veloci</span>
+                                             <svg class="icon-expand icon icon-sm">
+                                                 <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                             </svg>
+                                         </a>
+                                         <div class="dropdown-menu shadow border-right border-bottom border-left" id="dropdownUtilita">
+                                             <div class="link-list-wrapper">
+                                                 <ul class="link-list">
+                                                     <li><a class="list-item mb-2" href="/staticPage/codici"><span>Costituzione e Codici</span></a></li>
+                                                     <li><a class="list-item mb-2" href="/ricerca/elencoPerData"><span>Elenco atti per data di emanazione</span></a></li>
+                                                     <li><a class="list-item mb-2" href="/staticPage/leggi_approvate"><span>Leggi approvate in attesa di pubblicazione</span></a></li>
+                                                     <li><a class="list-item" href="/staticPage/gazzetta"><span>Gazzetta Ufficiale</span></a></li>
+                                                 </ul>
+                                             </div>
+                                         </div>
+                                     </li>
+                                     <!-- MEGAMENU RICERCA NEI DOCUMENTI -->
+                                     
+                                     
+                                     <li class="nav-item dropdown pl-2">
+                                         <a class="nav-link btn-dropdown dropdown-toggle"  data-toggle="dropdown" aria-expanded="false">
+                                             <span>Open Data</span>
+                                             <svg class="icon-expand icon icon-sm">
+                                                 <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                             </svg>
+                                         </a>
+                                         <div class="dropdown-menu shadow border-right border-bottom border-left" id="dropdownMFR">
+                                             <div class="link-list-wrapper">
+                                                 <ul class="link-list">
+                                                     <li><a class="list-item mb-2" target="_blank" href="https://dati.normattiva.it"><span class="mr-0">dati.normattiva.it</span><svg class="icon my-0"><use xlink:href="/svg/sprite.svg#it-external-link"></use></svg></a></li>
+                                                 </ul>
+                                             </div>
+                                         </div>
+                                     </li>
+                                     
+                                     
+                                     <!-- MEGAMENU MFR -->
+                                     <li class="nav-item dropdown pl-2">
+                                         <a class="nav-link btn-dropdown dropdown-toggle" href="/staticPage/ricercaNeiDocumenti" data-toggle="dropdown" aria-expanded="false">
+                                             <span>Legislazione Regionale</span>
+                                             <svg class="icon-expand icon icon-sm">
+                                                 <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                             </svg>
+                                         </a>
+                                         <div class="dropdown-menu shadow border-right border-bottom border-left" id="dropdownMFR">
+                                             <div class="link-list-wrapper">
+                                                 <ul class="link-list">
+                                                     <li><a class="list-item mb-2" target="_blank" href="https://www.normattiva.it/mfr/"><span class="mr-0">Motore federato regionale</span><svg class="icon my-0"><use xlink:href="/svg/sprite.svg#it-external-link"></use></svg></a></li>
+                                                     <li><a class="list-item" href="/legislazioneRegionale"><span>Banche dati giuridiche regionali</span></a></li>
+                                                 </ul>
+                                             </div>
+                                         </div>
+                                     </li>
+                                     
+
+                                     
+                                     <!-- MEGAMENU MFR -->
+                                     <!-- MEGAMENU GUIDA ALL USO -->
+                                     <li class="nav-item dropdown pl-2">
+                                         <a class="nav-link btn-dropdown dropdown-toggle" href="#" data-toggle="dropdown" aria-expanded="false">
+                                             <span>Guida all&#39;uso</span>
+                                             <svg class="icon-expand icon icon-sm">
+                                                 <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                             </svg>
+                                         </a>
+                                         <div class="dropdown-menu shadow border-right border-bottom border-left" id="dropdownGuida">
+                                             <div class="link-list-wrapper">
+                                                 <ul class="link-list">
+                                                     <li><a class="list-item mb-2" href="/staticPage/guidaAllUso_Normattiva"><span>Normattiva </span></a></li>
+                                                     <li><a class="list-item mb-2" href="/staticPage/guidaAllUso_Regioni"><span>Normattiva regioni</span></a></li>
+                                                     <li><a class="list-item mb-2" target="blank" href="https://form.agid.gov.it/view/a2fb2081-2963-4daf-8044-03950a7e2fd0/"><span>Dichiarazione di accessibilità</span></a></li>
+                                                     <li><a class="list-item" href="/staticPage/faq"><span>FAQ</span></a></li>
+                                                     <li><a class="list-item mb-2" href="/staticPage/utilita"><span>Utilità</span></a></li>
+                                                 </ul>
+                                             </div>
+                                         </div>
+                                     </li>
+                                     <!-- MEGAMENU GUIDA ALL USO -->
+                                     <!-- MEGAMENU UTILITA -->
+                                 </ul>
+                             </div>
+                         </div>
+                     </nav>
+                     </div>
+                 </div>
+             </div>
+         </div>
+     </div>
+
+
+   </div>
+   
+      
+      
+      
+   
+   
+      <div class="container" id="info-toast">
+         <div role="alert" aria-live="assertive" aria-atomic="true" class="toast" data-autohide="false" style="opacity:1;max-width:unset;">
+            <div class="toast-header">
+               <button type="button" class="ml-2 mb-1 close ml-auto" aria-label="Close" onclick="closeToast('info-toast')">
+               <span aria-hidden="true">&times;</span>
+               </button>
+            </div>
+            <div class="toast-body">
+               
+                  In caso di problemi di visualizzazione dell’atto clicca <a href="/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=2005-07-29&atto.codiceRedazionale=005G0178&tipoDettaglio=singolavigenza&qId=&classica=true&dataVigenza=20/11/2007&generaTabId=true&bloccoAggiornamentoBreadCrumb=true&title=lbl.dettaglioAtto&tabID=" class="list-item medium">
+                  qui
+                  </a>
+               
+               
+            </div>
+         </div>
+      </div>
+   
+   
+      
+         
+         
+            <div class="container-fluid pb-0">
+               <div class="container">
+                  <div class="row SerachSmall">
+                     <div class="col-12 col-sm-12 col-md-12 col-lg-10 col-xl-10 pt-0 mt-3 mb-2 d-print-none">
+                        <div class="w-100">
+                           <!--RICERCA FORM -->
+                           <form action="
+                           /ricerca/veloce/0
+                           " method="POST" accept-charset="UTF-8">
+                           <input type="hidden" name="tabID" />
+                           <input type="hidden" name="title" value="lbl.risultatoRicerca" />
+                           <div class="form-group mb-0">
+                              <div class="input-group bg-white">
+                                 <div class="input-group-prepend">
+                                    <div class="input-group-text">
+                                       <svg class="icon icon-sm icon-primary">
+                                          <use xlink:href="
+                                          /svg/sprite.svg#it-pencil
+                                          "></use>
+                                       </svg>
+                                    </div>
+                                 </div>
+                                 <label id="searchLabel" for="testoRicerca">
+                                    Ricerca semplice
+                                 </label>
+                                 <input type="text" class="form-control autocomplete bg-transparent" data-provide="typeahead" autocomplete="off" aria-labelledby="searchLabel" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" dir="auto" id="testoRicerca" name="testoRicerca" value="">
+                                 <div class="input-group-append">
+                                    <button class="btn btn-primary btn-xs" type="submit" id="button-3" style="z-index: 0;" >
+                                       <span class="sr-only">cerca</span>
+                                       <svg class="icon icon-white">
+                                          <use xlink:href="
+                                          /svg/sprite.svg#it-search
+                                          "></use>
+                                       </svg>
+                                    </button>
+                                 </div>
+                              </div>
+                           </div>
+                           </form>
+                           <!--RICERCA FORM -->
+                        </div>
+                     </div>
+                     <div class="col-12 col-sm-12 col-md-12 col-lg-2 col-xl-2 pt-xl-3 pt-lg-3 ml-auto d-print-none text-right">
+                        <a class="btn btn-primary" href="
+                        /ricerca/avanzata
+                        ">
+                        Ricerca avanzata
+                        </a>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         
+      
+   
+     
+
+
+
+
+
+
+
+
+   
+
+
+
+
+
+
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+<div class="it-datepicker-wrapper d-none">
+	<div class="form-group">
+		<input class="form-control it-date-datepicker" id="date10" type="text" placeholder="inserisci la data in formato gg/mm/aaaa" >
+		<label for="date1">Date label</label>
+	</div>
+</div>
+
+
+
+ 
+
+	<div class="container-fluid ToolbarDettaglio pt-2">
+		<div class="container px-4 py-3" style="background: #EEEEEE;">
+	
+			<div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12">
+				<form id="command" action="/atto/caricaDettaglioAtto" method="POST">
+				<div class="form-row">
+					<div class="col-12 py-1 m-0">
+						<p style="margin-bottom: 0px;">stai visualizzando l'atto</p>
+					</div>
+					<div class="col-12 col-sm-12 col-md-12 col-lg-8 col-xl-8">
+	
+						<div class="py-2 px-1 clearfix" style="background: #fff;border-radius: 8px;">
+	
+<!-- 							<div class="custom-control custom-radio m-0 py-2 d-inline-block"> -->
+<!-- 							  <input type="radio" id="VisualizzaRadio1" name="customRadio" class="custom-control-input focus--mouse" -->
+
+<!-- 							    > -->
+
+<!-- 							</div> -->
+							
+							
+							
+											<a href="#" 
+												style="text-decoration: none;color: #000;" class="check-custom-button"
+												onclick="clickedVigenteAl()"
+											>
+								<span class="check-ico-attivo mr-1 vigenteAl"></span>vigente al
+								</a>
+							
+							
+							
+	
+							<div class="it-datepicker-wrapper d-inline-block">
+								<div class="form-group m-0">
+									<input name="dataVigenza" id="date1" type="text" class="form-control it-date-datepicker" value="20/11/2007" required="true" placeholder = "&nbsp">
+								</div>
+							</div>
+	
+							<button type="submit" class="btn btn-primary ml-1 d-inline-block float-right" style="width: unset;height: unset;padding: 10px 40px;">
+								<svg class="icon icon-white ml-1" style="width: 26px;">
+									<use xlink:href="/svg/sprite.svg#it-search"></use>
+									<span>Cerca</span>
+								</svg>
+							</button>
+	
+						</div>
+	
+					</div>
+	
+					<input type="hidden" name="tabID" />
+					<input type="hidden" name="bloccoAggiornamentoBreadCrumb" />
+					<input type="hidden" name="atto.dataPubblicazioneGazzetta" value="2005-07-29" />
+					<input type="hidden" name="atto.codiceRedazionale" value="005G0178" />
+					<input type="hidden" name="tipoDettaglio" value="singolavigenza" />
+					<input type="hidden" name="qId" value="" />
+	
+					<div class="col-6 col-sm-6 col-md-6 col-lg-2 col-xl-2 col-auto mr-auto mt-lg-0 mt-2">
+						<div class="py-2" style="background: #fff;border-radius: 8px;">
+							<div class="custom-control custom-radio m-0 py-2 text-center">
+
+									
+										
+										
+										 <!-- TODO: rimettere label lbl.dettaglio.atto.mostraAttoOriginario -->
+											<a href="/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=2005-07-29&atto.codiceRedazionale=005G0178&tipoDettaglio=originario&qId=" style="text-decoration: none;color: #000;" class="check-custom-button">
+											 <span class="check-ico mr-1 originario"></span>originario</a>
+										
+									
+
+							</div>
+						</div>
+	
+					</div>
+	
+					<div class="col-6 col-sm-6 col-md-6 col-lg-2 col-xl-2 col-auto ml-auto mt-lg-0 mt-2">
+						<div class="py-2" style="background: #fff;border-radius: 8px;">
+							<div class="custom-control custom-radio m-0 py-2 text-center">
+
+									
+										
+										
+											<a href="/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=2005-07-29&atto.codiceRedazionale=005G0178&tipoDettaglio=multivigenza&qId=" style="text-decoration: none;color: #000;" class="check-custom-button">
+											  <span class="check-ico mr-1 multivigente"></span>multivigente</a>
+										
+									
+							</div>
+						</div>
+					</div>
+	
+	
+	
+				</div>
+				</form>
+			</div>
+	
+	
+		</div>
+	</div>
+
+
+		<div class="container DettaglioPag mb-4">
+
+			<div class="row area_dettaglio">
+
+				
+
+
+
+
+
+
+
+
+<div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 box testa_atto my-3">
+
+	
+
+	<div id="titoloAtto" class="data_info text-center my-1"> <h2 style="font-size: 20px;font-weight: 300;" >
+
+		DECRETO LEGISLATIVO
+
+		
+
+		 	
+
+			25
+			luglio
+			2005, n. 151
+
+		
+
+		
+
+
+		<!-- solo preprod spostato su sidebar_tools
+		
+
+			
+				
+				
+				
+				
+				
+			
+
+			
+
+				
+
+				
+					
+						- <span>ultimo aggiornamento all'atto: <a href="/atto/caricaDettaglioAttoUltimoAgg?atto.dataPubblicazioneGazzetta=2005-07-29&amp;atto.codiceRedazionale=005G0178&amp;atto.dataVigenza=2026-03-06" target="_blank">06/03/2026</a></span>
+					
+				
+
+			
+
+		 -->
+
+		</h2 >
+	</div>
+
+    <h3 style="font-size: 18px;font-weight: 300; margin-bottom: 15px;">Attuazione  delle  direttive  2002/95/CE,  2002/96/CE  e 2003/108/CE,
+relative   alla  riduzione  dell'uso  di  sostanze  pericolose  nelle
+apparecchiature  elettriche ed elettroniche, nonch&egrave; allo smaltimento
+dei rifiuti.
+</h3>
+
+	<div class="note mb-3">
+
+		
+			<small class="text-muted">note:</small>
+			<span class="NoteEvidenza">
+				<mark>Entrata in vigore del decreto: 13-8-2005</mark>
+			</span>
+		
+
+		
+			
+			<em>(Ultimo aggiornamento all&#39;atto pubblicato il 06/03/2026)</em>
+		
+	</div>
+
+	<div class="riferimento my-2">
+
+		
+		
+		
+		
+		
+		
+
+		
+			
+
+				
+
+				
+
+				
+					
+					
+					
+						
+						
+					
+					<span class="link_gazzetta">
+
+						
+						
+						
+							
+						
+						
+							
+						
+						
+						<a target="_blank" style="color:#0066cc; text-decoration:none;" href="https://www.gazzettaufficiale.it/eli/gu/2005/07/29/175/so/135/sg/pdf">(GU n.175 del 29-07-2005 - Suppl. Ordinario n. 135)</a>
+					</span>
+				
+
+			
+		
+
+
+ <!-- TODO: rimettere label lbl.dettaglio.atto.mostraAttoCompleto -->
+		<a href="/esporta/attoCompleto?atto.dataPubblicazioneGazzetta=2005-07-29&atto.codiceRedazionale=005G0178" class="float-right" target="blank">
+			visualizza atto intero
+		</a>
+		
+	</div>
+
+</div>
+
+
+				<div id="mySidebarLeft" class="col-12 col-sm-12 col-md-12 col-lg-3 col-xl-3 " style="width: 250px;">
+					<a href="javascript:void(0)" class="closebtn" onclick="closeNavLeft()">
+					  <svg class="icon">
+								<use xlink:href="/svg/sprite.svg#it-chevron-left"></use>
+					  </svg>nascondi
+				  	</a>
+					<div class = "box iframe_sx">
+						<?xml version="1.0" encoding="UTF-8" ?>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		
+		
+			
+
+			<div id="sx_dettaglio my-4">
+				
+					<div id="vigenti" class="mb-4">
+						<small>vigente al</small>
+						<span class="rosso">20/11/2007</span>
+					</div>
+				
+				<div id="albero">
+					
+
+					<!-- AGGIUNGERE TIPO RICERCA	 -->
+					<ul><li class="box_articoli"><span>Articoli</span></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=005G0178&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2005-07-29&art.progressivo=0&', this);" class="numero_articolo">1</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=005G0178&art.idArticolo=2&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2005-07-29&art.progressivo=0&', this);" class="numero_articolo">2</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=005G0178&art.idArticolo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2005-07-29&art.progressivo=0&', this);" class="numero_articolo">3</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=005G0178&art.idArticolo=4&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2005-07-29&art.progressivo=0&', this);" class="numero_articolo">4</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=005G0178&art.idArticolo=5&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2005-07-29&art.progressivo=0&', this);" class="numero_articolo">5</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=005G0178&art.idArticolo=6&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2005-07-29&art.progressivo=0&', this);" class="numero_articolo">6</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=005G0178&art.idArticolo=7&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2005-07-29&art.progressivo=0&', this);" class="numero_articolo">7</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=005G0178&art.idArticolo=8&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2005-07-29&art.progressivo=0&', this);" class="numero_articolo">8</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=005G0178&art.idArticolo=9&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2005-07-29&art.progressivo=0&', this);" class="numero_articolo">9</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=005G0178&art.idArticolo=10&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2005-07-29&art.progressivo=0&', this);" class="numero_articolo">10</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=005G0178&art.idArticolo=11&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2005-07-29&art.progressivo=0&', this);" class="numero_articolo">11</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=005G0178&art.idArticolo=12&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2005-07-29&art.progressivo=0&', this);" class="numero_articolo">12</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=005G0178&art.idArticolo=13&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2005-07-29&art.progressivo=0&', this);" class="numero_articolo">13</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=005G0178&art.idArticolo=14&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2005-07-29&art.progressivo=0&', this);" class="numero_articolo">14</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=005G0178&art.idArticolo=15&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2005-07-29&art.progressivo=0&', this);" class="numero_articolo">15</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=005G0178&art.idArticolo=16&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2005-07-29&art.progressivo=0&', this);" class="numero_articolo">16</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=005G0178&art.idArticolo=17&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2005-07-29&art.progressivo=0&', this);" class="numero_articolo">17</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=005G0178&art.idArticolo=18&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2005-07-29&art.progressivo=0&', this);" class="numero_articolo">18</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=005G0178&art.idArticolo=19&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2005-07-29&art.progressivo=0&', this);" class="numero_articolo">19</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=4&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=005G0178&art.idArticolo=20&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2005-07-29&art.progressivo=0&', this);" class="numero_articolo">20</a></li><li class="chiusura"><img src="/images/albero_atto/chiusura.jpg" title="Elemento grafico"/></li></ul>
+
+            		
+	            		<div class="allegati_lista">
+	            			<ul>
+	            				<li class="box_articoli">
+	            					<span>Allegati</span>
+	            				</li>
+	            			</ul>
+	            			<!-- AGGIUNGERE TIPO RICERCA -->
+	                		<ul><li class="box_allegati_small"><span>Allegato 1 A</span></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=005G0178&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2005-07-29&art.progressivo=0&', this);" class="numero_articolo">Allegato 1 A</a></li><li class="chiusura"><img src="/images/albero_atto/chiusura.jpg" title="Elemento grafico"/></li><li class="box_allegati_small"><span>Allegato 1 B</span></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=2&art.codiceRedazionale=005G0178&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2005-07-29&art.progressivo=0&', this);" class="numero_articolo">Allegato 1 B</a></li><li class="chiusura"><img src="/images/albero_atto/chiusura.jpg" title="Elemento grafico"/></li><li class="box_allegati_small"><span>Allegato 2</span></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=3&art.codiceRedazionale=005G0178&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2005-07-29&art.progressivo=0&', this);" class="numero_articolo">Allegato 2</a></li><li class="chiusura"><img src="/images/albero_atto/chiusura.jpg" title="Elemento grafico"/></li><li class="box_allegati_small"><span>Allegato 3</span></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=4&art.codiceRedazionale=005G0178&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2005-07-29&art.progressivo=0&', this);" class="numero_articolo">Allegato 3</a></li><li class="chiusura"><img src="/images/albero_atto/chiusura.jpg" title="Elemento grafico"/></li><li class="box_allegati_small"><span>Allegato 4</span></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=5&art.codiceRedazionale=005G0178&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2005-07-29&art.progressivo=0&', this);" class="numero_articolo">Allegato 4</a></li><li class="chiusura"><img src="/images/albero_atto/chiusura.jpg" title="Elemento grafico"/></li><li class="box_allegati_small"><span>Allegato 5</span></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=6&art.codiceRedazionale=005G0178&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2005-07-29&art.progressivo=0&', this);" class="numero_articolo">Allegato 5</a></li><li class="chiusura"><img src="/images/albero_atto/chiusura.jpg" title="Elemento grafico"/></li></ul>
+		            	</div>
+	            	
+	            </div>
+	        </div>
+	    
+	
+
+	<!-- Modal -->
+	<div class="modal fade" tabindex="-1" role="dialog" id="modalSearchedWords">
+		<div class="modal-dialog" role="document">
+			<div class="modal-content">
+				<div class="modal-header">
+					<h2 class="modal-title">Parole cercate:
+					</h2>
+				</div>
+				<div class="modal-body">
+					<ul>
+						
+					</ul>
+					<p>Presente nei seguenti articoli</p>
+					<ul>
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+					</ul>
+					
+						<p>Presente nei seguenti allegati</p>
+						<ul>
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+						</ul>
+					
+				</div>
+				<div class="modal-footer">
+					<button class="btn btn-primary btn-sm" data-dismiss="modal" type="button">chiudi</button>
+				</div>
+			</div>
+		</div>
+	</div>
+</html>
+
+					</div>
+				</div>
+
+				<div id = "testo" class="col-12 col-sm-12 col-md-12 col-lg-7 col-xl-7 box iframe_dx">
+					<?xml version="1.0" encoding="UTF-8" ?>
+
+
+
+
+
+
+
+
+
+
+
+<span style = "display : flow-root;">
+	<a id="openBtnLeft" class="openbtn" onclick="openNavLeft()" style="display: none;">
+		<svg class="icon">
+			<use xlink:href="/svg/sprite.svg#it-chevron-left"></use>
+		</svg>
+		Articoli
+	</a>
+	<a id="openBtnRight" class="openbtnRight" onclick="openNavRight()" style="display: none;">
+		Approfondimenti e Funzioni
+		<svg class="icon">
+			<use xlink:href="/svg/sprite.svg#it-chevron-right"></use>
+		</svg>
+	</a>
+</span>
+<div id = "containerTesto" style="overflow:auto;">
+
+	
+
+
+
+		<div id="testoNormalizzato">
+			<div class="d-flex justify-content-between px-5 my-2">
+				
+					
+					<a href="javascript:"
+						onclick="showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=005G0178&art.idArticolo=2&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2005-07-29 00:00:00.0&art.progressivo=0&riferimenti=false&qId=&art.imUpdate=false')"
+						class="btn">
+						<svg class="icon">
+							<use xlink:href="/svg/sprite.svg#it-chevron-left"></use>
+						</svg>
+						<u>articolo precedente</u>
+					</a>
+					
+					
+				
+				
+					
+						<a href="javascript:"
+						onclick="showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=005G0178&art.idArticolo=4&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2005-07-29 00:00:00.0&art.progressivo=0&riferimenti=false&qId=&art.imUpdate=false')"
+						class="btn">
+							<u>articolo successivo</u>
+							<svg class="icon">
+								<use xlink:href="/svg/sprite.svg#it-chevron-right"></use>
+							</svg>
+						</a>
+					
+					
+				
+			</div>
+			<div class="vigore my-5">
+				
+					
+						
+							
+							<span>Testo in vigore dal:</span> <span id="artInizio"
+									class="rosso">&nbsp;13-8-2005
+							</span>
+							
+								
+								<span>
+									<span class="indent">al: <span id="artFine"
+										class="rosso">8-4-2008</span></span>
+								</span>
+							
+						
+						
+					
+				
+			</div>
+			<div>
+				
+			</div>
+
+						<!--
+
+			<p> flagTipoArticolo: 0</p>
+			<p> descrizione: 3</p>
+			<p> descrizioneConParte: </p>
+			<p> descrizioneCommiParte: </p>
+			<p> progressivo: 0</p>
+			<p> version: 1</p>
+			<p> tipoArticolo: DEFAULT</p>
+
+			 -->
+
+			<div>
+				
+
+				
+			</div>
+
+			
+
+				
+					
+					
+					
+					
+					
+					
+					
+				
+
+				<a href="#" class="btn btn-outline-primary mb-3" target="_parent"
+					data-href="/do/atto/vediAggiornamentiAllArticolo?art.dataPubblicazioneGazzetta=2005-07-29%2000:00:00.0&amp;art.codiceRedazionale=005G0178&amp;art.flagTipoArticolo=0&amp;art.idArticolo=3&amp;art.idSottoArticolo=1&amp;art.idSottoArticolo1=10&amp;art.versione=1" data-toggle="modal"
+					data-target="#aggiornamenti_articolo"
+					id="aggiornamenti_articolo_button">aggiornamenti all'articolo</a>
+
+			
+
+<!-- 	    IN ENTRAMBI I PRE, IL CONTENUTO VIENE MODIFICATO DINAMICAMENTE PER OGNI ARTICOLO TRAMITE AJAX -->
+
+
+
+				<div class="bodyTesto">
+<h2 class="preamble-title-akn"></h2>
+<h2 class="preamble-end-akn"></h2>
+<h2 class="article-num-akn" id="art_3">Art. 3</h2>
+<div class="article-heading-akn">(Definizioni)</div>
+<div class="art-commi-div-akn">
+<div class="art-comma-div-akn">
+<div>
+<div class="pointedList-first-akn">
+<span class="comma-num-akn">1. </span>Ai fini del presente decreto si intende per: <br>
+ 
+</div>
+<div class="pointedList-rest-akn">a) 'apparecchiature elettriche ed elettronich&egrave; o 'AE&Egrave;: le apparecchiature che dipendono, per un corretto funzionamento, da correnti elettriche o da campi elettromagnetici e le apparecchiature di generazione, di trasferimento e di misura di questi campi e correnti, appartenenti alle categorie di cui all'allegato I A e progettate per essere usate con una tensione non superiore a 1 000 volt per la corrente alternata e a 1 500 volt per la corrente continua; <br>
+
+</div>
+<div class="pointedList-rest-akn">b) 'rifiuti di apparecchiature elettriche ed elettronich&egrave; o 'RAE&Egrave;: le apparecchiature elettriche ed elettroniche che sono considerate rifiuti ai sensi dell'<a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1997-02-05;22~art6-com1-leta" target="_blank">articolo 6, comma 1, lettera a), del decreto legislativo 5 febbraio 1997, n. 22</a>, e successive modificazioni, di seguito denominato:"<a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1999;22" target="_blank">decreto legislativo n. 22 del 1999</a>", inclusi tutti i componenti, i sottoinsiemi ed i materiali di consumo che sono parte integrante del prodotto nel momento in cui si assume la decisione di disfarsene; <br>
+
+</div>
+<div class="pointedList-rest-akn">c) 'apparecchiature elettriche ed elettroniche usat&egrave;: le apparecchiature di cui alla lettera a) che il detentore consegna al distributore al momento della fornitura di una nuova apparecchiatura di tipo equivalente, affinch&egrave; quest'ultimo possa valutare, prima di disfarsene, il possibile reimpiego ai sensi dell'articolo 1, comma 1, lettere a) e b); <br>
+
+</div>
+<div class="pointedList-rest-akn">d) 'prevenzion&eacute;: le misure volte a ridurre la quantit&agrave; e la nocivit&agrave; per l'ambiente dei RAEE e dei materiali e delle sostanze che li compongono; <br>
+
+</div>
+<div class="pointedList-rest-akn">e) 'reimpieg&ograve;: le operazioni per le quali i RAEE o i loro componenti sono utilizzati allo stesso scopo per il quale le apparecchiature erano state originariamente concepite, compresa l'utilizzazione di dette apparecchiature o di loro componenti successivamente alla loro consegna presso i centri di raccolta, ai distributori, ai riciclatori o ai fabbricanti; <br>
+
+</div>
+<div class="pointedList-rest-akn">f) 'riciclaggi&ograve;: il ritrattamento in un processo produttivo dei materiali di rifiuto per la loro funzione originaria o per altri fini, escluso il recupero di energia; <br>
+
+</div>
+<div class="pointedList-rest-akn">g) 'recupero di energi&agrave; : l'utilizzo di rifiuti combustibili quale mezzo per produrre energia mediante incenerimento diretto con o senza altri rifiuti, ma con recupero del calore; <br>
+
+</div>
+<div class="pointedList-rest-akn">h) 'recuper&ograve;: le operazioni indicate all'allegato C del <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1997;22" target="_blank">decreto legislativo n. 22 del 1997</a>; <br>
+
+</div>
+<div class="pointedList-rest-akn">i) 'smaltiment&ograve;: le operazioni indicate all'allegato B del <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1997;22" target="_blank">decreto legislativo n. 22 del 1997</a>; <br>
+
+</div>
+<div class="pointedList-rest-akn">l) 'trattament&ograve;: le attivit&agrave; eseguite dopo la consegna del RAEE ad un impianto, autorizzato ai sensi degli <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1997;22~art27" target="_blank">articoli 27</a> e <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1997;22~art28" target="_blank">28 del decreto legislativo n. 22 del 1997</a> o che ha effettuato la comunicazione di cui agli articoli 31 e 33 del medesimo decreto, in cui si eseguono tutte o alcune delle seguenti attivit&agrave;: eliminazione degli inquinanti, disinquinamento, smontaggio, frantumazione, recupero o preparazione per lo smaltimento e tutte le altre operazioni eseguite ai fini del recupero o dello smaltimento del RAEE; <br>
+
+</div>
+<div class="pointedList-rest-akn">m) 'produttor&egrave;: chiunque, a prescindere dalla tecnica di vendita utilizzata, compresi i mezzi di comunicazione a distanza di cui al <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1999-05-22;185" target="_blank">decreto legislativo 22 maggio 1999, n. 185</a>, e successive modificazioni: <br>
+ 1) fabbrica e vende apparecchiature elettriche ed elettroniche recanti il suo marchio; <br>
+ 2) rivende con il proprio marchio apparecchiature prodotte  da altri fornitori; il rivenditore non &egrave; considerato "produttore" se <br>
+l'apparecchiatura reca il marchio del produttore a norma del punto 1; <br>
+3) importa o immette per primo, nel territorio nazionale, <br>
+apparecchiature elettriche ed elettroniche nell'ambito di un'attivit&agrave; professionale e ne opera la commercializzazione, anche mediante vendita a distanza; <br>
+ 4) chi produce apparecchiature elettriche ed elettroniche destinate esclusivamente all'esportazione &egrave; produttore solo ai fini degli articoli 4, 13 e 14. Ai fini del presente decreto non &egrave; considerato produttore chi fornisce finanziamenti esclusivamente sulla base o a norma di un accordo finanziario, a meno che non agisca in qualit&agrave; d&igrave; produttore ai sensi dei punti 1), 2) e 3); <br>
+
+</div>
+<div class="pointedList-rest-akn">n) 'distributor&egrave;: soggetto iscritto nel registro delle imprese d&igrave; cui alla <a href="/uri-res/N2Ls?urn:nir:stato:legge:1993-12-29;580" target="_blank">legge 29 dicembre 1993, n. 580</a>, e successive modificazioni, che, nell'ambito di un'attivit&agrave; commerciale, fornisce un'apparecchiatura elettrica od elettronica ad un utilizzatore ed adempie agli obblighi di cui all'articolo 6, comma 1, lettera b); <br>
+
+</div>
+<div class="pointedList-rest-akn">o) 'RAEE provenienti dai nuclei domestic&igrave;: i RAEE originati dai nuclei domestici e i RAEE di origine commerciale, industriale, istituzionale e di altro tipo analoghi, per natura e per quantit&agrave;, a quelli originati dai nuclei domestici; <br>
+
+</div>
+<div class="pointedList-rest-akn">p) 'RAEE professional&igrave;: i RAEE prodotti dalle attivit&agrave; amministrative ed economiche, diversi da quelli di cui alla lettera o); <br>
+
+</div>
+<div class="pointedList-rest-akn">q) 'RAEE storic&igrave;: i RAEE derivanti da apparecchiature elettriche ed elettroniche immesse sul mercato prima del 13 agosto 2005; <br>
+
+</div>
+<div class="pointedList-rest-akn">r) 'sostanze o preparati pericolos&igrave;: le sostanze o i preparati considerati pericolosi ai sensi della normativa vigente; <br>
+
+</div>
+<div class="pointedList-rest-akn">s) 'accordo finanziari&ograve;: qualsiasi contratto o accordo di prestito, di noleggio, di affitto o di vendita dilazionata relativo a qualsiasi apparecchiatura, indipendentemente dal fatto che i termini di tale contratto o accordo o di un contratto o accordo accessori prevedano il trasferimento o la possibilit&agrave; di trasferimento della propriet&agrave; di tale apparecchiatura; <br>
+
+</div>
+<div class="pointedList-rest-akn">t) 'centri di raccolta di RAE&Egrave;: spazi, locali e strutture per la raccolta separata ed il deposito temporaneo di RAEE predisposti dalla pubblica amministrazione o, su base volontaria, da privati; <br>
+
+</div>
+<div class="pointedList-rest-akn">u) 'raccolta separat&agrave;: le operazioni di conferimento e di raggruppamento in frazioni merceologicamente omogenee dei RAEE presso i centri di raccolta. <br>
+
+</div>
+</div>
+</div>
+</div>
+<div class="note-akn"> Note all'art. 3:<br>
+ - Gli articoli 6, comma 1, lettera a), 27, 28, 31, 33, e gli allegati C e B, del <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1997-02-05;22" target="_blank">decreto legislativo 5 febbraio 1997, n. 22</a>, citato nelle premesse, cos&igrave; recitano:<br>
+ "Art. 6 (Definizioni). - 1. Ai fini del presente decreto si intende per:<br>
+ a) rifiuto: qualsiasi sostanza od oggetto che rientra nelle categorie riportate nell'allegato A e di cui il detentore si disfi o abbia deciso o abbia l'obbligo di disfarsi;<br>
+ omissis.".<br>
+ Allegato C [Previsto dall'art. 6, comma 1, lettera h] Operazioni di recupero<br>
+N.B. Il presente allegato intende elencare le operazioni di recupero come avvengono nella pratica. Ai sensi dell'art. 2, i rifiuti devono essere recuperati senza pericolo per la salute dell'uomo e senza usare procedimenti o metodi che possano recare pregiudizio all'ambiente.<br>
+
+<br>
+ |Utilizzazione principale come combustibile o come altro mezzo<br>
+R 1|per produrre energia</div>
+<div class="table-akn">
+<table class="table-formatted-akn">
+<tr class="table-formatted-akn">
+<td class="table-formatted-akn">R  2 </td><td class="table-formatted-akn">Rigenerazione/recupero di solventi </td>
+</tr>
+<tr class="table-formatted-akn">
+<td class="table-formatted-akn">  R  3 </td><td class="table-formatted-akn">Riciclo/recupero delle sostanze organiche non utilizzate come solventi (comprese le operazioni di compostaggio e altre trasformazioni biologiche) </td>
+</tr>
+<tr class="table-formatted-akn">
+<td class="table-formatted-akn">R  4 </td><td class="table-formatted-akn">Riciclo/recupero dei metalli o dei composti metallici </td>
+</tr>
+<tr class="table-formatted-akn">
+<td class="table-formatted-akn">R  5 </td><td class="table-formatted-akn">Riciclo/recupero di altre Sostanze inorganiche </td>
+</tr>
+<tr class="table-formatted-akn">
+<td class="table-formatted-akn">R  6 </td><td class="table-formatted-akn">Rigenerazione degli acidi o delle basi </td>
+</tr>
+<tr class="table-formatted-akn">
+<td class="table-formatted-akn">R  7 </td><td class="table-formatted-akn">Recupero dei prodotti che servono a captare gli inquinanti </td>
+</tr>
+<tr class="table-formatted-akn">
+<td class="table-formatted-akn">R  8 </td><td class="table-formatted-akn">Recupero dei prodotti provenienti dai catalizzatori </td>
+</tr>
+<tr class="table-formatted-akn">
+<td class="table-formatted-akn">R  9 </td><td class="table-formatted-akn">Rigenerazione o altri reimpieghi degli oli </td>
+</tr>
+<tr class="table-formatted-akn">
+<td class="table-formatted-akn"> R 10 </td><td class="table-formatted-akn">Spandimento sul suolo a beneficio dell'agricoltura o dell'ecologia </td>
+</tr>
+<tr class="table-formatted-akn">
+<td class="table-formatted-akn"> R 11 </td><td class="table-formatted-akn">Utilizzazione di rifiuti ottenuti da una delle operazioni indicate da R 1 a R 10 </td>
+</tr>
+<tr class="table-formatted-akn">
+<td class="table-formatted-akn"> R 12 </td><td class="table-formatted-akn">Scambio di rifiuti per sottoporli ad una delle operazioni indicate da R 1 a R 11 </td>
+</tr>
+</table>
+</div>
+<div class="note-akn">
+<br>
+                                                           Allegato B (Previsto dall'art. 5, comma 6) Operazioni di smaltimento<br>
+N.B. Il presente allegato intende elencare le operazioni di smaltimento come avvengono nella pratica. Ai sensi dell'art. 2, i rifiuti devono essere smaltiti senza pericolo per la salute dell'uomo e senza usare procedimenti o metodi che possano recare pregiudizio all'ambiente.<br>
+
+<br>
+D 1|Deposito sul o nel suolo (ad es. discarica)</div>
+<div class="table-akn">
+<table class="table-formatted-akn">
+<tr class="table-formatted-akn">
+<td class="table-formatted-akn"> D  2 </td><td class="table-formatted-akn">Trattamento in ambiente terrestre (ad es. biodegradazione di rifiuti liquidi o fanghi nei suoli) </td>
+</tr>
+<tr class="table-formatted-akn">
+<td class="table-formatted-akn"> D  3 </td><td class="table-formatted-akn">Iniezioni in profondit&agrave; (ad es. iniezioni dei rifiuti pompabili in pozzi, in cupole saline o faglie geologiche naturali) </td>
+</tr>
+<tr class="table-formatted-akn">
+<td class="table-formatted-akn"> D  4 </td><td class="table-formatted-akn">Lagunaggio (ad es. scarico di rifiuti liquidi o di fanghi in pozzi, stagni o lagune, ecc.) </td>
+</tr>
+<tr class="table-formatted-akn">
+<td class="table-formatted-akn">  D  5 </td><td class="table-formatted-akn">Messa in discarica specialmente allestita (ad es. sistematizzazione in alveoli stagni separati, ricoperti o isolati gli uni dagli altri e dall'ambiente) </td>
+</tr>
+<tr class="table-formatted-akn">
+<td class="table-formatted-akn"> D  6 </td><td class="table-formatted-akn">Scarico dei rifiuti solidi nell'ambiente idrico eccetto l'immersione </td>
+</tr>
+<tr class="table-formatted-akn">
+<td class="table-formatted-akn">D  7 </td><td class="table-formatted-akn">Immersione, compreso il seppellimento nel sottosuolo marino </td>
+</tr>
+<tr class="table-formatted-akn">
+<td class="table-formatted-akn">   D  8 </td><td class="table-formatted-akn">Trattamento biologico non specificato altrove nel presente allegato, che dia origine a composti o a miscugli che vengono eliminati secondo uno dei procedimenti elencati nei punti da D1 a D12 </td>
+</tr>
+<tr class="table-formatted-akn">
+<td class="table-formatted-akn">   D  9 </td><td class="table-formatted-akn">Trattamento fisico-chimico non specificato altrove nel presente allegato che dia origine a composti o a miscugli eliminati secondo uno dei procedimenti elencati nei punti da D1 a Dl2 (ad es. evaporazione, essiccazione, calcinazione, ecc.) </td>
+</tr>
+<tr class="table-formatted-akn">
+<td class="table-formatted-akn">D 10 </td><td class="table-formatted-akn">Incenerimento a terra </td>
+</tr>
+<tr class="table-formatted-akn">
+<td class="table-formatted-akn">D 11 </td><td class="table-formatted-akn">lncenerimento in mare </td>
+</tr>
+<tr class="table-formatted-akn">
+<td class="table-formatted-akn"> D 12 </td><td class="table-formatted-akn">Deposito permanente (ad es. sistemazione di contenitori in una miniera, ecc.) </td>
+</tr>
+<tr class="table-formatted-akn">
+<td class="table-formatted-akn"> D 13 </td><td class="table-formatted-akn">Raggruppamento preliminare prima di una delle operazioni di cui ai punti da D1 a Dl2 </td>
+</tr>
+<tr class="table-formatted-akn">
+<td class="table-formatted-akn"> D 14 </td><td class="table-formatted-akn">Ricondizionamento preliminare prima di una delle operazioni di cui ai punti da D1 a Dl3 </td>
+</tr>
+</table>
+</div>
+<div class="note-akn">
+<br>
+
+<br>
+ "Art. 27 (Approvazione del progetto e autorizzazione alla realizzazione degli impianti di smaltimento e di recupero dei rifiuti). - 1. I soggetti che intendono realizzare nuovi impianti di smaltimento o di recupero di rifiuti, anche pericolosi, devono presentare apposita domanda alla regione competente per territorio, allegando il progetto definitivo dell'impianto e la documentazione tecnica prevista per la realizzazione del progetto stesso dalle disposizioni vigenti in materia urbanistica, di tutela ambientale, di salute e di sicurezza sul lavoro, e di igiene pubblica. Ove l'impianto debba essere sottoposto alla procedura di valutazione di impatto ambientale statale ai sensi della normativa vigente, alla domanda &egrave; altres&igrave; allegata la comunicazione del progetto all'autorit&agrave; competente ai predetti fini ed il termine di cui al comma 3 resta sospeso fino all'acquisizione della pronuncia sulla compatibilit&agrave; ambientale ai sensi dell'<a href="/uri-res/N2Ls?urn:nir:stato:legge:1986-07-08;349~art6-com4" target="_blank">art. 6, comma 4, della legge 8 luglio 1986, n. 349</a>, e successive modifiche ed integrazioni.<br>
+ 2. Entro trenta giorni dal ricevimento della domanda di cui al comma 1, la regione nomina un responsabile del procedimento e convoca una apposita conferenza cui partecipano i responsabili degli uffici regionali competenti, e i rappresentanti degli enti locali interessati. Alla conferenza &egrave; invitato a partecipare anche il richiedente l'autorizzazione o un suo rappresentante al fine di acquisire informazioni e chiarimenti.<br>
+ 3. Entro novanta giorni dalla sua convocazione, la conferenza:<br>
+ a) procede alla valutazione dei progetti;<br>
+ b) acquisisce e valuta tutti gli elementi relativi alla compatibilit&agrave; del progetto con le esigenze ambientali e territoriali;<br>
+ c) acquisisce, ove previsto dalla normativa vigente, la valutazione di compatibilit&agrave; ambientale;<br>
+ d) trasmette le proprie conclusioni con i relativi atti alla giunta regionale.<br>
+ 4. Per l'istruttoria tecnica della domanda la regione pu&ograve; avvalersi degli organismi individuati ai sensi del <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legge:1993-12-04;496" target="_blank">decreto-legge 4 dicembre 1993, n. 496</a>, convertito, con modificazioni, dalla <a href="/uri-res/N2Ls?urn:nir:stato:legge:1994-01-21;61" target="_blank">legge 21 gennaio 1994, n. 61</a>.<br>
+ 5. Entro trenta giorni dal ricevimento delle conclusioni della conferenza, e sulla base delle risultanze della stessa, la Giunta regionale approva il progetto e autorizza la realizzazione dell'impianto. L'approvazione sostituisce ad ogni effetto visti, pareri, autorizzazioni e concessioni di organi regionali, provinciali e comunali.<br>
+ L'approvazione stessa costituisce, ove occorra, variante allo strumento urbanistico comunale, e comporta la dichiarazione di pubblica utilit&agrave;, urgenza ed indifferibilit&agrave; dei lavori.<br>
+ 6. Nel caso in cui il progetto approvato riguardi aree vincolate ai sensi della <a href="/uri-res/N2Ls?urn:nir:stato:legge:1939-06-29;1497" target="_blank">legge 29 giugno 1939, n. 1497</a>, e del <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legge:1985-06-27;312" target="_blank">decreto-legge 27 giugno 1985, n. 312</a>, convertito, con modificazioni, dalla <a href="/uri-res/N2Ls?urn:nir:stato:legge:1985-08-08;431" target="_blank">legge 8 agosto 1985, n. 431</a>, si applicano le disposizioni di cui al <a href="/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1977-07-24;616~art82-com9" target="_blank">comma 9 dell'art. 82 del decreto del Presidente della Repubblica 24 luglio 1977, n. 616</a>, come modificato dal <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legge:1985-06-27;312" target="_blank">decreto-legge 27 giugno 1985, n. 312</a>, convertito, con modificazioni, dalla <a href="/uri-res/N2Ls?urn:nir:stato:legge:1985-08-08;431" target="_blank">legge 8 agosto 1985, n. 431</a>.<br>
+ 7. Le regioni emanano le norme necessarie per disciplinare l'intervento sostitutivo in caso di mancato rispetto del termine complessivo di cui ai commi 2, 3 e 5.<br>
+ 8. Le procedure di cui al presente articolo si applicano anche per la realizzazione di varianti sostanziali in corso di esercizio, che comportano modifiche a seguito delle quali gli impianti non sono pi&ugrave; conformi all'autorizzazione rilasciata.<br>
+ 9. Contestualmente alla domanda di cui al comma 1 pu&ograve; essere presentata domanda di autorizzazione all'esercizio delle operazioni di smaltimento e di recupero di cui all'art. 28. In tal caso la regione autorizza le operazioni di smaltimento e di recupero contestualmente all'adozione del provvedimento che autorizza la realizzazione dell'impianto.".<br>
+ "Art. 28 (Autorizzazione all'esercizio delle operazioni di smaltimento e recupero). - 1. L'esercizio delle operazioni di smaltimento e di recupero dei rifiuti &egrave; autorizzato dalla regione competente per territorio entro novanta giorni dalla presentazione della relativa istanza da parte dell'interessato. L'autorizzazione individua le condizioni e le prescrizioni necessarie per garantire l'attuazione dei principi di cui all'art. 2, ed in particolare:<br>
+ a) i tipi ed i quantitativi di rifiuti da smaltire o da recuperare;<br>
+ b) i requisiti tecnici, con particolare riferimento alla compatibilit&agrave; del sito, alle attrezzature utilizzate, ai tipi ed ai quantitativi massimi di rifiuti ed alla conformit&agrave; dell'impianto al progetto approvato;<br>
+ c) le precauzioni da prendere in materia di sicurezza ed igiene ambientale;<br>
+ d) il luogo di smaltimento;<br>
+ e) il metodo di trattamento e di recupero;<br>
+ f) i limiti di emissione in atmosfera, che per i processi di trattamento termico dei rifiuti, anche accompagnati da recupero energetico, non possono essere meno restrittivi di quelli fissati per gli impianti di incenerimento dalle <a href="http://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:31989L0369" target="_blank">direttive comunitarie 89/369/CEE del Consiglio dell'8 giugno 1989</a>, <a href="http://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:31989L0429" target="_blank">89/429/CEE del Consiglio del 21 giugno 1989</a>, <a href="http://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:31994L0067" target="_blank">94/67/CE del Consiglio del 16 dicembre 1994</a>, e successive modifiche ed integrazioni;<br>
+ g) le prescrizioni per le operazioni di messa in sicurezza, chiusura dell'impianto e ripristino del sito;<br>
+ h) le garanzie finanziarie;<br>
+ i) l'idoneit&agrave; del soggetto richiedente.<br>
+ 2. (Comma abrogato dall'<a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-01-13;36~art17" target="_blank">art. 17, del decreto legislativo 13 gennaio 2003, n. 36</a>).<br>
+ 3. L'autorizzazione di cui al comma 1 &egrave; concessa per un periodo di cinque anni ed &egrave; rinnovabile. A tale fine, entro centottanta giorni dalla scadenza dell'autorizzazione, deve essere presentata apposita domanda alla regione che decide prima della scadenza dell'autorizzazione stessa.<br>
+ 4. Quando a seguito di controlli successivi all'avviamento degli impianti questi non risultino conformi all'autorizzazione di cui all'art. 27, ovvero non siano soddisfatte le condizioni e le prescrizioni contenute nell'atto di autorizzazione all'esercizio delle operazioni di cui al comma 1, quest'ultima &egrave; sospesa, previa diffida, per un periodo massimo di dodici mesi. Decorso tale termine senza che il titolare abbia provveduto a rendere quest'ultimo conforme all'autorizzazione, l'autorizzazione stessa &egrave; revocata.<br>
+ 5. Fatti salvi l'obbligo della tenuta dei registri di carico e scarico da parte dei soggetti di cui all'art. 12, ed il divieto di miscelazione, le disposizioni del presente articolo non si applicano al deposito temporaneo effettuato nel rispetto delle condizioni stabilite dall'art. 6, comma 1, lettera m).<br>
+ 6. Il controllo e l'autorizzazione delle operazioni di carico, scarico, trasbordo, deposito e maneggio di rifiuti in aree portuali sono disciplinati dalle specifiche disposizioni di cui alla <a href="/uri-res/N2Ls?urn:nir:stato:legge:1994-01-28;84" target="_blank">legge 28 gennaio 1994, n. 84</a>.<br>
+ L'autorizzazione delle operazioni di imbarco e di sbarco non pu&ograve; essere rilasciata se il richiedente non dimostra di avere ottemperato agli adempimenti di cui all'art. 16, nel caso di trasporto transfrontaliero di rifiuti.<br>
+ 7. Gli impianti mobili di smaltimento o di recupero, ad esclusione della sola riduzione volumetrica, sono autorizzati, in via definitiva dalla regione ove l'interessato ha la sede legale o la societ&agrave; straniera proprietaria dell'impianto ha la sede di rappresentanza.<br>
+ Per lo svolgimento delle singole campagne di attivit&agrave; sul territorio nazionale l'interessato, almeno sessanta giorni prima dell'installazione dell'impianto, deve comunicare alla regione nel cui territorio si trova il sito prescelto le specifiche dettagliate relative alla campagna di attivit&agrave;, allegando l'autorizzazione di cui al comma 1 e l'iscrizione all'Albo nazionale delle imprese di gestione dei rifiuti, nonch&eacute; l'ulteriore documentazione richiesta.<br>
+ La regione pu&ograve; adottare prescrizioni integrative oppure pu&ograve; vietare l'attivit&agrave; con provvedimento motivato qualora lo svolgimento della stessa nello specifico sito non sia compatibile con la tutela dell'ambiente o della salute pubblica.".<br>
+ "Art. 31 (Determinazione delle attivit&agrave; e delle caratteristiche dei rifiuti per l'ammissione alle procedure semplificate). - 1. Le procedure semplificate devono comunque garantire un elevato livello di protezione ambientale e controlli efficaci.<br>
+ 2. Con decreti del Ministro dell'ambiente, di concerto con i Ministri dell'industria, del commercio e dell'artigianato e della sanit&agrave;, e, per i rifiuti agricoli e le attivit&agrave; che danno vita ai fertilizzanti, di concerto con il Ministro delle risorse agricole, alimentari e forestali, sono adottate per ciascun tipo di attivit&agrave; le norme, che fissano i tipi e le quantit&agrave; di rifiuti, e le condizioni in base alle quali le attivit&agrave; di smaltimento di rifiuti non pericolosi effettuate dai produttori nei luoghi di produzione degli stessi e le attivit&agrave; di recupero di cui all'allegato C sono sottoposte alle procedure semplificate di cui agli articoli 32 e 33. Con la medesima procedura si provvede all'aggiornamento delle predette norme tecniche e condizioni.<br>
+ 3. Le norme e le condizioni di cui al comma 2 sono individuate entro centottanta giorni dalla data di entrata in vigore del presente decreto e devono garantire che i tipi o le quantit&agrave; di rifiuti ed i procedimenti e metodi di smaltimento o di recupero siano tali da non costituire un pericolo per la salute dell'uomo e da non recare pregiudizio all'ambiente. In particolare per accedere alle procedure semplificate le attivit&agrave; di trattamento termico e di recupero energetico devono, inoltre, rispettare le seguenti condizioni:<br>
+ a) siano utilizzati combustibili da rifiuti urbani oppure rifiuti speciali individuati per frazioni omogenee;<br>
+ b) i limiti di emissione non siano meno restrittivi di quelli stabiliti per gli impianti di incenerimento dei rifiuti dalle <a href="http://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:31989L0369" target="_blank">direttive comunitarie 89/369/CEE del Consiglio dell'8 giugno 1989</a>, <a href="http://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:31989L0429" target="_blank">89/429/CEE del Consiglio del 21 giugno 1989</a>, <a href="http://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:31994L0067" target="_blank">94/67/CE del Consiglio del 16 dicembre 1994</a>, e successive modifiche ed integrazioni, e dal decreto del Ministro dell'ambiente 16 gennaio 1995, pubblicato nel supplemento ordinario alla Gazzetta Ufficiale 30 gennaio 1995, n. 24. Le prescrizioni tecniche riportate all'<a href="http://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:31994L0067" target="_blank">art. 6, comma 2, della direttiva 94/67/CE del Consiglio del 16 dicembre 1994</a> si applicano anche agli impianti termici produttivi che utilizzano per la combustione comunque rifiuti pericolosi;<br>
+ c) sia garantita la produzione di una quota minima di trasformazione del potere calorifico dei rifiuti in energia utile calcolata su base annuale.<br>
+ 4. La emanazione delle norme e delle condizioni di cui al comma 2 deve riguardare, in primo luogo, i rifiuti indicati nella lista verde di cui all'allegato II del <a href="http://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:31993R0259" target="_blank">regolamento CEE n. 259/93</a>, e successive modifiche ed integrazioni.<br>
+ 5. Per la tenuta dei registri di cui agli articoli 32, comma 3, e 33 comma 3, e l'effettuazione dei controlli periodici, l'interessato &egrave; tenuto a versare alla provincia un diritto di iscrizione annuale determinato in relazione alla natura dell'attivit&agrave; con decreto del Ministro dell'ambiente, di concerto con i Ministri dell'industria, del commercio e dell'artigianato e del tesoro.<br>
+ 6. La costruzione di impianti che recuperano rifiuti nel rispetto delle condizioni, delle prescrizioni e delle norme tecniche di cui ai commi 2 e 3 &egrave; disciplinata dal <a href="/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1988-05-24;203" target="_blank">decreto del Presidente della Repubblica 24 maggio 1988, n. 203</a>, e dalle altre disposizioni che regolano la costruzione di impianti industriali. L'autorizzazione all'esercizio nei predetti impianti di operazioni di recupero di rifiuti non individuati ai sensi del presente articolo resta comunque sottoposta alle disposizioni di cui agli articoli 27 e 28.<br>
+ 7. Alle denunce e alle domande disciplinate dal presente Capo si applicano, in quanto compatibili, le disposizioni di cui al <a href="/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1992-04-26;300" target="_blank">decreto del Presidente della Repubblica 26 aprile 1992, n. 300</a>, e successive modifiche ed integrazioni. Si applicano, altres&igrave;, le disposizioni di cui all'<a href="/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art21" target="_blank">art. 21 della legge 7 agosto 1990, n. 241</a>".<br>
+ "Art. 33 ( Operazioni di recupero). - 1. A condizione che siano rispettate le norme tecniche e le prescrizioni specifiche adottate ai sensi dei commi 1, 2 e 3 dell'art. 31, l'esercizio delle operazioni di recupero dei rifiuti possono essere intraprese decorsi novanta giorni dalla comunicazione di inizio di attivit&agrave; alla provincia territorialmente competente.<br>
+ 2. Le condizioni e le norme tecniche di cui al comma 1, in relazione a ciascun tipo di attivit&agrave;, prevedono in particolare:<br>
+ a) per i rifiuti non pericolosi:<br>
+ 1) le quantit&agrave; massime impiegabili;<br>
+ 2) la provenienza, i tipi e le caratteristiche dei rifiuti utilizzabili nonch&eacute; le condizioni specifiche quali le attivit&agrave; medesime sono sottoposte alla disciplina prevista dal presente articolo;<br>
+ 3) le prescrizioni necessarie per assicurare che, in relazione ai tipi o alle quantit&agrave; dei rifiuti ed ai metodi di recupero, i rifiuti stessi siano recuperati senza pericolo per la salute dell'uomo e senza usare procedimenti o metodi che potrebbero recare pregiudizio all'ambiente;<br>
+ b) per i rifiuti pericolosi:<br>
+ 1) le quantit&agrave; massime impiegabili;<br>
+ 2) provenienza, i tipi e caratteristiche dei rifiuti;<br>
+ 3) le condizioni specifiche riferite ai valori limite di sostanze pericolose contenute nei rifiuti, ai valori limite di emissione per ogni tipo di rifiuto ed al tipo di attivit&agrave; e di impianto utilizzato, anche in relazione alle altre emissioni presenti in sito;<br>
+ 4) altri requisiti necessari per effettuare forme diverse di recupero;<br>
+ 5) le prescrizioni necessarie per assicurare che, in relazione al tipo ed alle quantit&agrave; di sostanze pericolose contenute nei rifiuti ed ai metodi di recupero, i rifiuti stessi siano recuperati senza pericolo per la salute dell'uomo e senza usare procedimenti e metodi che potrebbero recare pregiudizio all'ambiente.<br>
+ La provincia iscrive in un apposito registro le imprese che effettuano la comunicazione di inizio di attivit&agrave; ed entro il termine di cui al comrna 1 verifica d'ufficio la sussistenza dei presupposti e dei requisiti richiesti. A tal fine alla comunicazione di inizio di attivit&agrave; &egrave; allegata una relazione dalla quale deve risultare:<br>
+ a) il rispetto delle norme tecniche e delle condizioni specifiche di cui al comma 1;<br>
+ b) il possesso dei requisiti soggettivi richiesti per la gestione dei rifiuti;<br>
+ c) le attivit&agrave; di recupero che si intendono svolgere;<br>
+ d) stabilimento, capacit&agrave; di recupero e ciclo di trattamento o di combustione nel quale i rifiuti stessi sono destinati ad essere recuperati;<br>
+ e) le caratteristiche merceologiche dei prodotti derivanti dai cicli di recupero.<br>
+ 4. Qualora la provincia accerti il mancato rispetto delle norme tecniche e delle condizioni di cui al comma 1 dispone con provvedimento motivato il divieto di inizio ovvero di prosecuzione dell'attivit&agrave;, salvo che l'interessato non provveda a conformare alla normativa vigente dette attivit&agrave; ed i suoi effetti entro il termine prefissato dall'amministrazione.<br>
+ 5. La comunicazione di cui al comma 1 deve essere rinnovata ogni cinque anni e comunque in caso di modifica sostanziale delle operazioni di recupero.<br>
+ 6. Sino all'adozione delle norme tecniche e delle condizioni di cui al comma 1 e comunque non oltre quarantacinque giorni dal termine del periodo di sospensione previsto dall'<a href="http://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:31983L0189" target="_blank">art. 9 della direttiva 83/189/CEE</a> e dall'<a href="http://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:31991L0689" target="_blank">art. 3 della direttiva 91/689/CEE</a> le procedure di cui ai commi 1 e 2 si applicano a chiunque effettui operazioni di recupero dei rifiuti elencati rispettivamente nell'allegato 3 al decreto ministeriale 5 settembre 1994 del Ministro dell'ambiente, pubblicato nel supplemento ordinario n. 126 alla Gazzetta Ufficiale 10 settembre 1994, n. 212, e nell'allegato 1 al decreto ministeriale 16 gennaio 1995 del Ministro dell'ambiente, pubblicato nel supplemento ordinario alla Gazzetta Ufficiale 30 gennaio 1995, n. 24, nel rispetto delle prescrizioni ivi contenute; a tal fine si considerano valide ed efficaci le comunicazioni gi&agrave; effettuate alla data di entrata in vigore del presente decreto. Le comunicazioni effettuate dopo la data di entrata in vigore del presente decreto sono valide ed efficaci solo se a tale data la costruzione dell'impianto, ove richiesto dal tipo di attivit&agrave; di recupero, era stata gi&agrave; ultimata.<br>
+ 7. La procedura semplificata di cui al presente articolo sostituisce, limitatamente alle variazioni qualitative e quantitative delle emissioni determinate dai rifiuti individuati, dalle norme tecniche di cui al comma 1 che gi&agrave; fissano i limiti di emissione in relazione alle attivit&agrave; di recupero degli stessi l'autorizzazione di cui all'<a href="/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1988-05-24;203~art15-leta" target="_blank">art. 15, lettera a) del decreto del Presidente della Repubblica 24 maggio 1988, n. 203</a>.<br>
+ 8. Le disposizioni semplificate del presente articolo non si applicano alle attivit&agrave; di recupero dei rifiuti urbani, ad eccezione:<br>
+ a) delle attivit&agrave; di riciclaggio e di recupero di materia prima e di produzione di compost di qualit&agrave; dai rifiuti provenienti da raccolta differenziata;<br>
+ b) delle attivit&agrave; di trattamento dei rifiuti urbani per ottenere combustibile da rifiuto effettuate nel rispetto delle norme tecniche di cui al comma 1;<br>
+ c) [dell'impiego di combustibile da rifiuto nel rispetto delle specifiche norme tecniche adottate ai sensi del comma 1, che stabiliscono in particolare la composizione merceologica e le caratteristiche qualitative del combustibile da rifiuto ai sensi della lettera p) dell'art. 6].<br>
+ 9. Fermi restando il rispetto dei limiti di emissione in atmosfera di cui all'art. 31, comma 3, e dei limiti delle altre emissioni inquinanti stabilite da disposizioni vigenti nonch&eacute; fatta salva l'osservanza degli altri vincoli a tutela dei profili sanitari e ambientali, entro sessanta giorni dalla data di entrata in vigore del presente decreto legislativo, il Ministro dell'industria, del commercio e dell'artigianato, di concerto con il Ministro dell'ambiente determina modalit&agrave;, condizioni e misure relative alla concessione di incentivi finanziari previsti da disposizioni legislative all'utilizzazione dei rifiuti come combustibile per produrre energia elettrica, tenuto anche conto del prevalente interesse pubblico al recupero energetico nelle centrali elettriche di rifiuti urbani sottoposti a preventive operazioni di trattamento finalizzate alla produzione di combustibile da rifiuti.<br>
+ 10. I rifiuti non pericolosi individuati con apposite norme tecniche ai sensi del comma 1 che vengono utilizzati in operazioni non comprese tra quelle di cui all'allegato C sono sottoposti unicamente alle disposizioni di cui agli articoli 10 comma 3, 11, 12, e 15, nonch&eacute; alle relative norme sanzionatorie.<br>
+ 11. Alle attivit&agrave; di cui ai commi precedenti si applicano integralmente le norme ordinarie per lo smaltimento qualora i rifiuti non vengano destinati in modo effettivo ed oggettivo al recupero.<br>
+ 12. Le condizioni e le norme tecniche relative ai rifiuti pericolosi di cui al comma 1 sono comunicate alla Commissione dell'Unione europea tre mesi prima della loro entrata in vigore.<br>
+ 12-bis. Le operazioni di messa in riserva dei rifiuti pericolosi individuati ai sensi del presente articolo sono sottoposte alle procedure semplificate di comunicazione di inizio di attivit&agrave; solo se effettuate presso l'impianto dove avvengono le operazioni di riciclaggio e di recupero previste ai punti da Ri a R9 dell'allegato C.<br>
+ 12-ter. Fatto salvo quanto previsto dal comma 12-bis le norme tecniche di cui ai commi 1, 2 e 3 stabiliscono le caratteristiche impiantistiche dei centri di messa in riserva non localizzati presso gli impianti dove sono effettuate le operazioni di riciclaggio e di recupero individuate ai punti da R1 a R9, nonch&eacute; le modalit&agrave; di stoccaggio e i termini massimi entro i quali i rifiuti devono essere avviati alle predette operazioni.".<br>
+
+</div>
+</div>
+
+			<div class="d-flex justify-content-between px-5 my-2">
+				
+					
+					<a href="javascript:"
+						onclick="showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=005G0178&art.idArticolo=2&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2005-07-29 00:00:00.0&art.progressivo=0&riferimenti=false&qId=&art.imUpdate=false')"
+						class="btn">
+						<svg class="icon">
+							<use xlink:href="/svg/sprite.svg#it-chevron-left"></use>
+						</svg>
+						<u>articolo precedente</u>
+					</a>
+					
+					
+				
+				
+					
+						<a href="javascript:"
+						onclick="showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=005G0178&art.idArticolo=4&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2005-07-29 00:00:00.0&art.progressivo=0&riferimenti=false&qId=&art.imUpdate=false')"
+						class="btn">
+							<u>articolo successivo</u>
+							<svg class="icon">
+								<use xlink:href="/svg/sprite.svg#it-chevron-right"></use>
+							</svg>
+						</a>
+					
+					
+				
+			</div>
+		</div>
+		
+		
+		</div>
+				</div>
+
+				<div id="mySidebarRight" class="col-12 col-sm-12 col-md-12 col-lg-2 col-xl-2" style="width: 250px;">
+					<a href="javascript:void(0)" class="closebtn float-right" onclick="closeNavRight()">
+					nascondi
+						<svg class="icon">
+							<use xlink:href="/svg/sprite.svg#it-chevron-right"></use>
+						</svg>
+					</a>
+					<div class = "box SidebarTools">
+						
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+ 
+
+	
+ 
+<div class="sidebar-wrapper it-line-left-side py-1">
+	<div class="sidebar-linklist-wrapper">
+	
+	
+		<div class="link-list-wrapper">
+			<ul class="link-list">
+		        <li>
+		          <h3 class="no_toc">Approfondimenti</h3>
+		        </li>
+		        
+					
+						
+							
+							
+						
+						<li>
+							<a id="aggiornamenti_atto_button" data-href="/do/atto/vediAggiornamentiAllAtto?atto.dataPubblicazioneGazzetta=2005-07-29&amp;atto.codiceRedazionale=005G0178" data-toggle="modal" data-target="#aggiornamenti_atto" class="list-item medium">
+								aggiornamenti all&#39;atto
+							</a>
+						</li>
+					
+					
+				
+
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								atti aggiornati
+							</a>
+						</li>
+					
+				
+
+				
+					
+						
+							
+							
+							
+						
+						<li>
+							<a id="circolari_button" data-href="/do/atto/vediAttiCorrelati?atto.dataPubblicazioneGazzetta=2005-07-29&amp;atto.codiceRedazionale=005G0178&amp;currentSearch=ricerca_avanzata_aggiornamenti" data-toggle="modal" data-target="#circolari" class="list-item medium">
+								atti correlati
+							</a>
+						</li>
+					
+					
+				
+
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								note atto
+							</a>
+						</li>
+					
+				
+
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								lavori preparatori
+							</a>
+						</li>
+					
+				
+
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								relazioni
+							</a>
+						</li>
+					
+				
+
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								aggiornamenti al titolo
+							</a>
+						</li>
+					
+				
+
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								aggiornamenti alla struttura
+							</a>
+						</li>
+					
+				
+				
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								atti parlamentari
+							</a>
+						</li>
+					
+				
+				
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								atti attuativi
+							</a>
+						</li>
+					
+				
+				
+			</ul>
+		</div>
+	</div>
+</div>
+
+
+
+<div class="sidebar-wrapper it-line-left-side py-1">
+	<div class="sidebar-linklist-wrapper">
+		<div class="link-list-wrapper">
+			<ul class="link-list">
+		        <li>
+		          <h3 class="no_toc">Funzioni </h3>
+		        </li>
+				<!--<li>
+					
+						
+						
+						
+					
+					<a href="/atto/vediMenuHTML?atto.dataPubblicazioneGazzetta=2005-07-29&amp;atto.codiceRedazionale=005G0178&amp;currentSearch=ricerca_avanzata_aggiornamenti" target="_blank" class="list-item medium">
+						atto completo
+					</a>
+				</li> -->
+
+				<li>
+					
+						
+						
+						
+					
+					<a href="/atto/vediMenuExport?atto.dataPubblicazioneGazzetta=2005-07-29&amp;atto.codiceRedazionale=005G0178&amp;currentSearch=" target="_blank" class="list-item medium">
+						esporta
+					</a>
+				</li>
+
+
+				<!-- AKN -->
+
+				<li>
+					
+						
+							
+							
+							
+
+							
+								 <!-- not empty -->
+									
+									
+								
+								
+							
+
+							<!-- 20071120 -->
+							
+						
+						<a href="/do/atto/caricaAKN?dataGU=20050729&amp;codiceRedaz=005G0178&amp;dataVigenza=20071120" target="_blank" class="list-item medium">
+							esporta in Akoma ntoso
+							<!--esporta-->
+						</a>
+						
+						
+					
+				</li>
+
+
+				
+					
+						
+						
+					
+					<li>
+						<a data-href="/do/atto/vediPermalink?atto.dataPubblicazioneGazzetta=2005-07-29&amp;atto.codiceRedazionale=005G0178" data-toggle="modal" data-target="#collegamento_permanente" id="collegamento_permanente_button" class="list-item medium">
+							collegamento permanente
+						</a>
+					</li>
+					<!-- <li>
+						<a href="/staticPage/guidaInLinea.html"Guida in linea id="guida_linea_button" class="list-item medium">
+							guida in linea
+						</a>
+					</li> -->
+				
+				
+					
+						
+							
+							
+						
+						<li>
+							<a id="rubriche_button" data-href="/atto/vediRubriche?atto.dataPubblicazioneGazzetta=2005-07-29&amp;atto.codiceRedazionale=005G0178" data-toggle="modal" data-target="#rubriche" class="list-item medium">
+								indice dell&#39;atto
+							</a>
+						</li>
+					
+					
+				
+				<!-- 
+				
+					<li>
+					
+						
+							
+							<a href="/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=2005-07-29&atto.codiceRedazionale=005G0178&tipoDettaglio=singolavigenza&qId=&classica=true" class="list-item medium">
+								visualizzazione classica
+							</a>
+						
+						
+					
+					</li>
+				
+				 -->
+			</ul>
+		</div>
+	</div>
+</div>
+
+					</div>
+				</div>
+
+			</div>
+
+		</div>
+
+		
+
+
+
+<footer class="it-footer">
+<div class="it-footer-main">
+  <div class="container-fluid it-footer-small-prints text-white">
+    <div class="container">
+      <div class="row align-items-center py-2">
+
+        <!-- Left Side: Logo and Text -->
+        <div class="col-lg-6 col-md-12 d-flex align-items-center">
+<!--           <div class="logo-container pt-2 pr-4"> -->
+
+<!--           </div> -->
+          <div class="text-container">
+               <span>Realizzazione e gestione</span>
+               <a class="list-item" href="https://www.ipzs.it" title="vai al link ISTITUTO POLIGRAFICO E ZECCA DELLO STATO" style="text-decoration: none; border-bottom: 0;">
+                <span class="fs-3"><strong> Istituto Poligrafico e Zecca dello Stato </strong></span>
+              </a>
+              </div>
+        </div>
+
+        <!-- Right Side: Contact Link -->
+        <div class="col-lg-6 col-md-12 d-flex justify-content-end align-items-center mt-3 mt-lg-0">
+          <a href="/staticPage/contatti" title="Vai alla pagina: Contatti" class="d-flex align-items-center" style="text-decoration: none; border-bottom: 0;">
+            <svg class="icon icon-white mr-2 icon-large">
+              <use xlink:href="/svg/sprite.svg#it-mail"></use>
+            </svg>
+            <div>
+              <strong><span class="fs-4 large-text">Contattaci</span></strong>
+            </div>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+  <!-- Linea tricolore italiana -->
+  <div class="tricolore-bar"></div>
+
+  <div class="container-fluid it-footer-main pt-3">
+    <div class="container">
+      <div class="row">
+
+        <!-- Sezione Normattiva -->
+
+        <div class="col-lg-3 col-md-6">
+          <h6 class="text-white pb-2 d-none d-md-block">Normattiva</h4>
+            <div class="border-bottom border-white d-md-none pt-4 mb-2">
+            <button class="btn btn-link text-white d-md-none w-100 text-left d-flex justify-content-between p-0"  style="text-decoration:none" type="button" data-toggle="collapse" data-target="#quickLinksNormattiva" aria-expanded="false" aria-controls="quickLinks">
+              <h6 class="text-white pb-2">Normattiva</h6>
+                  <svg class="icon" style="fill:white">
+                    <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                 </svg>
+            </button>
+            </div>
+            <div class="collapse d-md-block" id="quickLinksNormattiva">
+          <ul class="footer-list list-unstyled">
+            <li><a href="/showArchivioNews">Archivio news</a></li>
+            <li><a href="/staticPage/progetto">Il progetto</a></li>
+            <li><a href="/staticPage/guidaAllUso">Guida all&#39;uso</a></li>
+            <li><a href="/staticPage/ricercaNeiDocumenti">Collegamenti veloci</a></li>
+            <li><a href="/ricerca/avanzata">Ricerca avanzata</a></li>
+          </ul>
+        </div>
+        </div>
+
+        <!-- Sezione Collegamenti veloci -->
+        <div class="col-lg-3 col-md-6">
+                    <h6 class="text-white pb-2 d-none d-md-block">Collegamenti veloci</h6>
+                    <div class="border-bottom border-white d-md-none  pt-4 mb-2">
+                    <button class="btn btn-link text-white  w-100 text-left d-flex justify-content-between p-0"  style="text-decoration:none" type="button" data-toggle="collapse" data-target="#quickLinks" aria-expanded="false" aria-controls="quickLinks">
+                         <h6 class="text-white pb-2">Collegamenti veloci</h6>
+                        <svg class="icon" style="fill:white">
+                            <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                        </svg>
+                    </button>
+                   </div>
+                    <div class="collapse d-md-block" id="quickLinks">
+                        <ul class="footer-list list-unstyled">
+                            <li><a href="/staticPage/codici">Costituzione e Codici</a></li>
+                            <li><a href="/ricerca/elencoPerData">Elenco atti per data di emanazione</a></li>
+                            <li><a href="/staticPage/gazzetta">Gazzetta Ufficiale</a></li>
+                            <li><a href="/legislazioneRegionale">Motore federato regionale</a></li>
+                            <li><a href="/staticPage/leggi_approvate">Leggi approvate in attesa di pubblicazione</a></li>
+                            <li><a href="/staticPage/utilita">Utilità</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+        <!-- Sezione Con il contributo di -->
+        <div class="col-lg-3 col-md-6">
+         <h6 class="text-white pb-2 d-none d-md-block">Con il contributo di</h6>
+        <div class="border-bottom border-white d-md-none  pt-4 mb-2">
+             <button class="btn btn-link text-white  w-100 text-left d-flex justify-content-between p-0"  style="text-decoration:none" type="button" data-toggle="collapse" data-target="#quickLinksContributo" aria-expanded="false" aria-controls="quickLinks">
+                <h6 class="text-white pb-2">Con il contributo di</h6>
+                <svg class="icon" style="fill:white">
+                                            <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                        </svg>
+             </button>
+         </div>
+         <div class="collapse d-md-block" id="quickLinksContributo">
+              <ul class="footer-list list-unstyled">
+                <li><a href="https://www.governo.it/" target="_blank" class="text-white">Presidenza del Consiglio dei Ministri</a></li>
+                <li><a href="https://www.camera.it/" target="_blank" class="text-white">Camera dei Deputati</a></li>
+                <li><a href="https://www.senato.it/home" target="_blank" class="text-white">Senato della Repubblica</a></li>
+              </ul>
+          </div>
+        </div>
+
+        <!-- Sezione In collaborazione con -->
+        <div class="col-lg-3 col-md-6">
+         <h6 class="text-white pb-2 d-none d-md-block">In collaborazione con</h6>
+        <div class="border-bottom border-white d-md-none  pt-4 mb-2">
+            <button class="btn btn-link text-white  w-100 text-left d-flex justify-content-between p-0"  style="text-decoration:none" type="button" data-toggle="collapse" data-target="#quickLinksCollaborazione" aria-expanded="false" aria-controls="quickLinks">
+                <h6 class="text-white pb-2">In collaborazione con</h6>
+                <svg class="icon" style="fill:white">
+                                            <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                        </svg>
+            </button>
+        </div>
+            <div class="collapse d-md-block" id="quickLinksCollaborazione">
+                  <ul class="footer-list list-unstyled">
+                    <li><a href="https://www.cortedicassazione.it" class="text-white">Corte Suprema di Cassazione</a></li>
+                    <li><a href="https://www.agid.gov.it/" class="text-white">Agenzia per l’Italia digitale e Presidenza del Consiglio dei Ministri</a></li>
+                  </ul>
+            </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container-fluid it-footer-small-prints  text-white pt-3">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-8 ">
+          <ul class="footer-list list-inline">
+<!--                <li class="list-inline-item d-block d-md-inline"> -->
+
+
+<!--                                       </a> -->
+<!--                                   </li> -->
+                                  <li class="list-inline-item d-block d-md-inline">
+                                      <a href="/staticPage/privacy_policy" class="text-white bold-text">
+                                          Privacy e Cookie policy
+                                      </a>
+                                  </li>
+                                  <li class="list-inline-item d-block d-md-inline">
+                                      <a href="/staticPage/legal" class="text-white bold-text">
+                                          Note legali
+                                      </a>
+                                  </li>
+                                  <li class="list-inline-item d-block d-md-inline">
+                                      <a href="/mappa" class="text-white bold-text">
+                                          Mappa del sito
+                                      </a>
+                                  </li>
+                                  <li class="list-inline-item d-block d-md-inline">
+                                      <a href="/staticPage/faq" class="text-white bold-text">
+                                          FAQ
+                                      </a>
+                                  </li>
+                                  <li class="list-inline-item d-block d-md-inline">
+                                      <a href="https://form.agid.gov.it/view/a2fb2081-2963-4daf-8044-03950a7e2fd0/" target="_blank" class="text-white bold-text">
+                                          Dichiarazione di accessibilità
+                                      </a>
+                                  </li>
+                                  <li class="list-inline-item d-block d-md-inline">
+         								<a href="https://dati.normattiva.it/" target="_blank" class="text-white bold-text">dati.normattiva.it</a>
+                                  </li>
+               </ul>
+          </ul>
+        </div>
+        <div class="col-md-4 text-right">
+          <small class="text-white">Portale Normattiva, Versione 2.4.5</small>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <div class="d-flex align-items-center">
+  	<a href="#" aria-hidden="true" data-attribute="back-to-top" class="back-to-top shadow">
+      <span class="sr-only text-white">torna su</span>
+      <svg class="icon icon-light"><use xlink:href="/svg/sprite.svg#it-arrow-up"></use></svg>
+  	</a>
+  </div>
+</footer>
+
+		
+
+
+
+
+
+
+
+
+
+
+		<div class="modal" tabindex="-1" role="dialog" id="lavori_preparatori" >
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+				
+				<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_lavoriPreparatori');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_lavoriPreparatori">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">lavori preparatori</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="aggiornamenti_atto">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+				
+				<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_aggiornamentiAtto');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_aggiornamentiAtto">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">aggiornamenti all&#39;atto</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				 </div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="atti_aggiornati">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+				
+				<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_attiAggiornati');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_attiAggiornati">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">atti aggiornati</h4>
+	     			</div>
+
+				    <div class="modal-body">
+					
+				   	</div>
+				   	
+				</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="circolari">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_circolari');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_circolari">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">atti correlati</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				</div>
+			
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="rubriche">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+			     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+						<a  target="_blank" onclick="printModal('rubrichePrint');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+								<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+						</a>
+					</div>
+					
+					<div id="rubrichePrint">
+			     		<div class="modal-header">
+			       			<h4 class="modal-title">indice dell&#39;atto</h4>
+		     			</div>
+	
+					    <div class="modal-body">
+	
+					   	</div>
+	
+					    <div class="modal-footer">
+						    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+					    </div>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="aggiornamenti_struttura">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_aggiornamentiStruttura');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_aggiornamentiStruttura">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">aggiornamenti alla struttura</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="aggiornamenti_titolo">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+				
+				<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_aggiornamentiTitolo');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_aggiornamentiTitolo">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">aggiornamenti al titolo</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				  </div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="relazioni">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_relazioni');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_relazioni">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">relazioni</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="note_atto">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_noteAtto');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_noteAtto">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">note atto</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				 </div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="collegamento_permanente">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     		<div class="modal-header">
+		       			<h4 class="modal-title">collegamento permanente</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="guida_linea">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     		<div class="modal-header">
+		       			<h2 class="modal-title">guida in linea</h2>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="aggiornamenti_articolo">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     		<div class="modal-header">
+		       			<h4 class="modal-title">Aggiornamenti all'articolo</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+		
+		<div class="modal" tabindex="-1" role="dialog" id="atti_parlamentari">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_attiParlamentari');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_attiParlamentari">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">atti parlamentari</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+		
+
+		<div class="modal" tabindex="-1" role="dialog" id="decreti_legislativi">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_decretiLegislativi');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_decretiLegislativi">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">atti attuativi</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+		
+
+
+		
+
+
+ 	<form action="#" id="formConTabID" method="GET"><input type="hidden" name="tabID" id="tabID" /><input type="hidden" name="title" /></form>
+	
+
+<script src="/js/init.js" ></script>
+<script src="/js/bootstrap-italia.bundle.min.js" ></script>
+<script src="/js/bootstrap3-typeahead.min.js"></script>
+
+<script src="/js/properties.js"></script>
+
+<script  src="/js/printThis.js"></script>
+
+<script  src="/js/normattiva_v20.js"></script>
+<script  src="/tempJs/functions.js"></script>
+<script  src="/tempJs/main.js"></script>
+
+
+<script  src="/js/d3.v7.min.js"></script>
+<script  src="/js/widget_aree_tematiche.js"></script>
+
+<!-- MappaItalia -->
+<script  src="/js/plugins/raphael/raphael-min.js"></script>
+
+<!-- Adobe Analytics -->
+<!-- https://assets.adobedtm.com/1aaba0661858/5a4e0f1d65ae/launch-5b3caf828063.min.js -->
+<!-- <script src="https://assets.adobedtm.com/1aaba0661858/5a4e0f1d65ae/launch-5b3caf828063.min.js" async></script> -->
+<script src="/js/breadcrumb.js" ></script>
+
+<script>
+  // Configurazione GA4 con Modalità Debug
+  window.GA4_CONFIG = {
+    'www.collaudo7.beta.normattiva.it': {
+      enabled: true,
+      trackingId: 'G-6WN36CFJ0Z'
+    },
+    'www2.collaudo7.beta.normattiva.it': {
+      enabled: true,
+      trackingId: 'G-6WN36CFJ0Z'
+    },
+    'www.normattiva.it': {
+        enabled: true,
+        trackingId: 'G-4B9PBGH0DJ'
+     },
+     debug: true // Impostare a true per abilitare i messaggi di debug
+  };
+  
+  // Caricamento differito di GA4
+  window.addEventListener('load', function() {
+    const domain = window.location.hostname;
+    const config = window.GA4_CONFIG[domain];
+    const debug = window.GA4_CONFIG.debug;
+    
+    if (config && config.enabled) {
+      if (debug) {
+        console.log('GA4 inizializzato per il dominio: '+ domain +' con ID di tracciamento: '+ config.trackingId);
+      }
+      
+      // Crea script GTM
+      const gtagScript = document.createElement('script');
+      gtagScript.async = true;
+	  gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=' + config.trackingId;
+      
+      // Crea script di configurazione
+      const configScript = document.createElement('script');
+		configScript.text = '' + 
+			'window.dataLayer = window.dataLayer || [];' +
+			'function gtag(){dataLayer.push(arguments);}' +
+			'gtag("js", new Date());' +
+			'gtag("config", "' + config.trackingId + '");';
+      
+      // Aggiunge gli script all'head del documento
+      document.head.appendChild(gtagScript);
+      document.head.appendChild(configScript);
+    } else {
+      // Mostra sempre un messaggio se non viene trovato un dominio corrispondente
+      console.warn('GA4 non inizializzato: Nessuna configurazione trovata per il dominio: ' + domain);
+    }
+  });
+</script>
+
+
+	</body>
+
+</html>

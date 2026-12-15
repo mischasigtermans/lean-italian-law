@@ -1,0 +1,2022 @@
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+
+<html class="no-js" lang="it">
+
+	<head>
+        <!-- Risorse JS & CSS Header -->
+        
+
+
+<!-- Meta tag -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+<meta name="keywords" content="nomattiva, pubblica, amministrazione, legge, decreto, poligrafico, uffici Poligrafico e Zecca dello Stato">
+<meta name="author" content="Istituto Poligrafico e Zecca dello Stato" />
+
+<!-- for avoid to be blocked the adobe analytics -->
+<!--
+  <meta http-equiv="Content-Security-Policy" content="script-src https://assets.adobedtm.com" /> 
+ -->
+
+
+ 
+<!-- Bootstrap Italia CSS -->
+<link href="/css/bootstrap-italia.min.css" rel="stylesheet">
+
+<!-- Bootstrap Italia custom CSS -->
+<!-- <link href="/css/compiled/bootstrap-italia-custom.min.css" rel="stylesheet"> -->
+
+<!-- App styles -->
+<link href="/css/main.css" rel="stylesheet">
+
+<!-- App styles -->
+<link href="/css/grafico.css" rel="stylesheet">
+
+<link href="/css/ipzs.css" rel="stylesheet">
+
+<link href="/css/widget_aree_tematiche.css" rel="stylesheet">
+
+<link rel="shortcut icon" href="/svg/LogoNormattiva2.svg" type="image/x-icon" />
+
+        <meta name="description" content="Delega  al  Governo  ad  adottare  norme  per  l&#039;aggiornamento, la
+modifica e l&#039;integrazione delle disposizioni legislative  in  materia
+doganale, per la riorganizzazione dell&#039;amministrazione delle dogane e
+imposte indirette,  in  materia  di  contrabbando  e  in  materia  di
+ordinamento  ed  esercizio  dei  magazzini generali e di applicazione
+delle discipline doganali ai  predetti  magazzini  generali,  nonch&amp;egrave;
+delega ad adottare un testo unico in materia doganale e di imposte di
+fabbricazione e di consumo." />
+
+		<!-- Titolo della pagina -->
+		<title>LEGGE 10 ottobre 1989, n. 349 - Normattiva</title>
+
+		
+
+
+
+
+
+
+
+
+	
+	
+	
+
+
+
+
+
+
+
+
+
+ 	        
+         
+         
+         
+         
+         
+     
+     
+    <!-- ELI legal resource -->
+	<meta about="na:id/1989/10/25/089G0417/10/12/2026" typeof="eli:LegalResource" />
+	<!-- ELI legal expression -->
+	<meta about="na:id/1989/10/25/089G0417/10/12/2026/ita" typeof="eli:LegalExpression" />
+	<!-- ELI realizes legalexpr to legalrsc -->
+	<meta about="na:id/1989/10/25/089G0417/10/12/2026/ita" property="eli:realizes" resource="na:id/1989/10/25/089G0417/10/12/2026" /> 
+	<!-- ELI title -->
+	<meta about="na:id/1989/10/25/089G0417/10/12/2026" property="eli:title" content="Delega  al  Governo  ad  adottare  norme  per  l&#039;aggiornamento, la
+modifica e l&#039;integrazione delle disposizioni legislative  in  materia
+doganale, per la riorganizzazione dell&#039;amministrazione delle dogane e
+imposte indirette,  in  materia  di  contrabbando  e  in  materia  di
+ordinamento  ed  esercizio  dei  magazzini generali e di applicazione
+delle discipline doganali ai  predetti  magazzini  generali,  nonch&amp;egrave;
+delega ad adottare un testo unico in materia doganale e di imposte di
+fabbricazione e di consumo." xml:lang="it" lang="it" datatype="xsd:string" />
+	<!-- ELI version -->
+	<meta about="na:id/1989/10/25/089G0417/10/12/2026" property="eli:version" resource="gu:tables/versions#"/>
+	<!-- ELI format -->
+	<meta about="na:id/1989/10/25/089G0417/10/12/2026/ita/html" typeof="eli:Format" />
+	<!-- ELI is_embodied_by legalexpr to format  -->
+	<meta about="na:id/1989/10/25/089G0417/10/12/2026/ita" property="eli:is_embodied_by" resource="na:id/1989/10/25/089G0417/10/12/2026/ita/html" />
+	<!-- ELI uri_schema -->
+	<meta about="na:id/1989/10/25/089G0417/10/12/2026" property="eli:uri_schema" content="http://www.normattiva.it/eli/id/{yyyy}/{mm}/{dd}/{codiceRedazionale}/{tipoVersione}"/> 
+	<!-- ELI id_local -->
+	<meta about="na:id/1989/10/25/089G0417/10/12/2026" property="eli:id_local" content="089G0417" />
+	<!-- ELI type_document -->
+	<meta about="na:id/1989/10/25/089G0417/10/12/2026" property="eli:type_document" resource="gu:tables/resource-type#LEGGE"/>
+	
+	
+	
+	
+	<meta about="na:id/1989/10/25/089G0417/10/12/2026" property="eli:date_document" content="1989-10-10" datatype="xsd:date" />
+	
+	
+	<meta about="na:id/1989/10/25/089G0417/10/12/2026/ita" property="eli:language" resource="http://publications.europa.eu/resource/authority/language/ITA" />
+	<meta about="na:id/1989/10/25/089G0417/10/12/2026/ita" property="eli:publisher_agent" resource="http://www.ipzs.it" />
+	<meta about="na:id/1989/10/25/089G0417/10/12/2026/ita/html" property="eli:format" resource="http://www.iana.org/assignments/media-types/text/html" />
+    
+
+
+
+	</head>
+
+	<body>
+
+		
+
+
+
+
+
+      <div class="it-header-slim-wrapper d-print-none">
+      			<div class="container">
+      				<div class="row">
+      					<div class="col-12">
+      						<div class="it-header-slim-wrapper-content">
+      							<a class="navbar-brand" target="_blank" href="https://www.governo.it"> <img class="figure-img img-fluid rounded LogoImg mb-0 mr-1" alt="Logo Governo" src="/svg/logo-gov.svg" style="width:35px" > <strong>Presidenza del Consiglio dei Ministri</strong></a>
+      							<div class="header-slim-right-zone" style="z-index: 1500;">
+      								<div class="nav-item dropdown">
+      									<a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown" aria-expanded="false">
+      									
+      									
+      											
+      												<span>ITA</span>
+      											
+      											
+      										 <svg class="icon d-lg-block" style="fill:white">
+      	                    <use xlink:href="/svg/sprite.svg#it-expand" ></use>
+      	                  </svg>
+      	                </a>
+      	                <div class="dropdown-menu">
+      	                  <div class="row">
+      	                    <div class="col-12">
+      	                      <div class="link-list-wrapper">
+      	                        <ul class="link-list">
+      	                          <li>
+      	                          	<a class="list-item" href="/?language=it"><span>ITA</span></a>
+      	                          </li>
+      	                          <li>
+      	                          	<a class="list-item" href="/?language=en"><span>ENG</span></a>
+      	                          </li>
+      	                        </ul>
+      	                      </div>
+      	                    </div>
+      	                  </div>
+      	                </div>
+      	              </div>
+      	            </div>
+      	          </div>
+      	        </div>
+      	      </div>
+      	    </div>
+      	  </div>
+     <div class="it-header-navbar-wrapper sticky-top " style="background-color:#0066cc;">
+         <div class="container">
+             <div class="row">
+                 <div class="col-12 d-flex justify-content-between align-items-center">
+                     <div class="d-flex align-items-center col-lg-2">
+                         <a href="/">
+                             <figure class="figure w-100 mb-0">
+                                 <img class="figure-img img-fluid rounded mb-2 mt-3" alt="Logo Normattiva" src="/svg/Normattiva.svg">
+                             </figure>
+                             <div class="it-brand-text">
+                                 <h1 class="sr-only">Normattiva - Il portale della legge vigente</h1>
+                             </div>
+                         </a>
+                     </div>
+                     <div class="col-lg-10 pl-4">
+                     <nav class="navbar navbar-expand-lg has-megamenu d-flex justify-content-end " aria-label="Navigazione principale">
+                         <button class="custom-navbar-toggler " type="button" aria-controls="nav10" aria-expanded="false" aria-label="Toggle navigation" data-target="#nav10">
+                             <svg class="icon icon-lg" style="fill:#white">
+                                 <use xlink:href="/svg/sprite.svg#it-burger"></use>
+                             </svg>
+                         </button>
+                         <div class="navbar-collapsable pl-5" style="z-index: 1500;" id="nav10">
+                             <div class="overlay"></div>
+                             <div class="close-div sr-only">
+                                 <button class="btn close-menu" type="button"><span class="it-close"></span>close</button>
+                             </div>
+                             <div class="menu-wrapper">
+                                 <ul class="navbar-nav">
+                                     <li class="nav-item pl-2">
+                                         <a class="nav-link" href="/">
+                                             <span>Home</span><span class="sr-only">current</span>
+                                         </a>
+                                     </li>
+                                     <!-- MEGAMENU PROGETTO -->
+                                     <li class="nav-item dropdown pl-2">
+                                         <a class="nav-link btn-dropdown dropdown-toggle" href="#" data-toggle="dropdown" aria-expanded="false">
+                                             <span>Il progetto</span>
+                                             <svg class="icon-expand icon icon-sm">
+                                                 <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                             </svg>
+                                         </a>
+                                         <div class="dropdown-menu shadow border-right border-bottom border-left" id="dropdownProgetto">
+                                             <div class="link-list-wrapper">
+                                                 <ul class="link-list">
+                                                     <li><a class="list-item mb-2" href="/staticPage/progettoObiettivo"><span>L&#39;obiettivo</span></a></li>
+                                                     <li><a class="list-item" href="/staticPage/progettoCoordinamento"><span>Il coordinamento delle iniziative pubbliche</span></a></li>
+                                                     <li><a class="list-item mb-2" href="/staticPage/progettoCaratteri"><span>I caratteri qualificanti del progetto</span></a></li>
+                                                     <li><a class="list-item mb-2" href="/staticPage/progettoObiettiviRaggiunti"><span>Obiettivi Raggiunti</span></a></li>
+                                                     <li><a class="list-item mb-2" href="/staticPage/progettoObiettiviFuturi"><span>Obiettivi Futuri</span></a></li>
+                                                 </ul>
+                                             </div>
+                                         </div>
+                                     </li>
+                                     <!-- MEGAMENU PROGETTO -->
+                                     <!-- MEGAMENU RICERCA NEI DOCUMENTI -->
+                                     <li class="nav-item dropdown pl-2">
+                                         <a class="nav-link btn-dropdown dropdown-toggle" href="/staticPage/ricercaNeiDocumenti" data-toggle="dropdown" aria-expanded="false">
+                                             <span>Collegamenti veloci</span>
+                                             <svg class="icon-expand icon icon-sm">
+                                                 <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                             </svg>
+                                         </a>
+                                         <div class="dropdown-menu shadow border-right border-bottom border-left" id="dropdownUtilita">
+                                             <div class="link-list-wrapper">
+                                                 <ul class="link-list">
+                                                     <li><a class="list-item mb-2" href="/staticPage/codici"><span>Costituzione e Codici</span></a></li>
+                                                     <li><a class="list-item mb-2" href="/ricerca/elencoPerData"><span>Elenco atti per data di emanazione</span></a></li>
+                                                     <li><a class="list-item mb-2" href="/staticPage/leggi_approvate"><span>Leggi approvate in attesa di pubblicazione</span></a></li>
+                                                     <li><a class="list-item" href="/staticPage/gazzetta"><span>Gazzetta Ufficiale</span></a></li>
+                                                 </ul>
+                                             </div>
+                                         </div>
+                                     </li>
+                                     <!-- MEGAMENU RICERCA NEI DOCUMENTI -->
+                                     
+                                     
+                                     <li class="nav-item dropdown pl-2">
+                                         <a class="nav-link btn-dropdown dropdown-toggle"  data-toggle="dropdown" aria-expanded="false">
+                                             <span>Open Data</span>
+                                             <svg class="icon-expand icon icon-sm">
+                                                 <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                             </svg>
+                                         </a>
+                                         <div class="dropdown-menu shadow border-right border-bottom border-left" id="dropdownMFR">
+                                             <div class="link-list-wrapper">
+                                                 <ul class="link-list">
+                                                     <li><a class="list-item mb-2" target="_blank" href="https://dati.normattiva.it"><span class="mr-0">dati.normattiva.it</span><svg class="icon my-0"><use xlink:href="/svg/sprite.svg#it-external-link"></use></svg></a></li>
+                                                 </ul>
+                                             </div>
+                                         </div>
+                                     </li>
+                                     
+                                     
+                                     <!-- MEGAMENU MFR -->
+                                     <li class="nav-item dropdown pl-2">
+                                         <a class="nav-link btn-dropdown dropdown-toggle" href="/staticPage/ricercaNeiDocumenti" data-toggle="dropdown" aria-expanded="false">
+                                             <span>Legislazione Regionale</span>
+                                             <svg class="icon-expand icon icon-sm">
+                                                 <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                             </svg>
+                                         </a>
+                                         <div class="dropdown-menu shadow border-right border-bottom border-left" id="dropdownMFR">
+                                             <div class="link-list-wrapper">
+                                                 <ul class="link-list">
+                                                     <li><a class="list-item mb-2" target="_blank" href="https://www.normattiva.it/mfr/"><span class="mr-0">Motore federato regionale</span><svg class="icon my-0"><use xlink:href="/svg/sprite.svg#it-external-link"></use></svg></a></li>
+                                                     <li><a class="list-item" href="/legislazioneRegionale"><span>Banche dati giuridiche regionali</span></a></li>
+                                                 </ul>
+                                             </div>
+                                         </div>
+                                     </li>
+                                     
+
+                                     
+                                     <!-- MEGAMENU MFR -->
+                                     <!-- MEGAMENU GUIDA ALL USO -->
+                                     <li class="nav-item dropdown pl-2">
+                                         <a class="nav-link btn-dropdown dropdown-toggle" href="#" data-toggle="dropdown" aria-expanded="false">
+                                             <span>Guida all&#39;uso</span>
+                                             <svg class="icon-expand icon icon-sm">
+                                                 <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                             </svg>
+                                         </a>
+                                         <div class="dropdown-menu shadow border-right border-bottom border-left" id="dropdownGuida">
+                                             <div class="link-list-wrapper">
+                                                 <ul class="link-list">
+                                                     <li><a class="list-item mb-2" href="/staticPage/guidaAllUso_Normattiva"><span>Normattiva </span></a></li>
+                                                     <li><a class="list-item mb-2" href="/staticPage/guidaAllUso_Regioni"><span>Normattiva regioni</span></a></li>
+                                                     <li><a class="list-item mb-2" target="blank" href="https://form.agid.gov.it/view/a2fb2081-2963-4daf-8044-03950a7e2fd0/"><span>Dichiarazione di accessibilità</span></a></li>
+                                                     <li><a class="list-item" href="/staticPage/faq"><span>FAQ</span></a></li>
+                                                     <li><a class="list-item mb-2" href="/staticPage/utilita"><span>Utilità</span></a></li>
+                                                 </ul>
+                                             </div>
+                                         </div>
+                                     </li>
+                                     <!-- MEGAMENU GUIDA ALL USO -->
+                                     <!-- MEGAMENU UTILITA -->
+                                 </ul>
+                             </div>
+                         </div>
+                     </nav>
+                     </div>
+                 </div>
+             </div>
+         </div>
+     </div>
+
+
+   </div>
+   
+      
+      
+      
+   
+   
+      <div class="container" id="info-toast">
+         <div role="alert" aria-live="assertive" aria-atomic="true" class="toast" data-autohide="false" style="opacity:1;max-width:unset;">
+            <div class="toast-header">
+               <button type="button" class="ml-2 mb-1 close ml-auto" aria-label="Close" onclick="closeToast('info-toast')">
+               <span aria-hidden="true">&times;</span>
+               </button>
+            </div>
+            <div class="toast-body">
+               
+                  In caso di problemi di visualizzazione dell’atto clicca <a href="/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=1989-10-25&atto.codiceRedazionale=089G0417&tipoDettaglio=singolavigenza&qId=&classica=true&dataVigenza=10/12/2026&generaTabId=true&bloccoAggiornamentoBreadCrumb=true&title=lbl.dettaglioAtto&tabID=" class="list-item medium">
+                  qui
+                  </a>
+               
+               
+            </div>
+         </div>
+      </div>
+   
+   
+      
+         
+         
+            <div class="container-fluid pb-0">
+               <div class="container">
+                  <div class="row SerachSmall">
+                     <div class="col-12 col-sm-12 col-md-12 col-lg-10 col-xl-10 pt-0 mt-3 mb-2 d-print-none">
+                        <div class="w-100">
+                           <!--RICERCA FORM -->
+                           <form action="
+                           /ricerca/veloce/0
+                           " method="POST" accept-charset="UTF-8">
+                           <input type="hidden" name="tabID" />
+                           <input type="hidden" name="title" value="lbl.risultatoRicerca" />
+                           <div class="form-group mb-0">
+                              <div class="input-group bg-white">
+                                 <div class="input-group-prepend">
+                                    <div class="input-group-text">
+                                       <svg class="icon icon-sm icon-primary">
+                                          <use xlink:href="
+                                          /svg/sprite.svg#it-pencil
+                                          "></use>
+                                       </svg>
+                                    </div>
+                                 </div>
+                                 <label id="searchLabel" for="testoRicerca">
+                                    Ricerca semplice
+                                 </label>
+                                 <input type="text" class="form-control autocomplete bg-transparent" data-provide="typeahead" autocomplete="off" aria-labelledby="searchLabel" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" dir="auto" id="testoRicerca" name="testoRicerca" value="">
+                                 <div class="input-group-append">
+                                    <button class="btn btn-primary btn-xs" type="submit" id="button-3" style="z-index: 0;" >
+                                       <span class="sr-only">cerca</span>
+                                       <svg class="icon icon-white">
+                                          <use xlink:href="
+                                          /svg/sprite.svg#it-search
+                                          "></use>
+                                       </svg>
+                                    </button>
+                                 </div>
+                              </div>
+                           </div>
+                           </form>
+                           <!--RICERCA FORM -->
+                        </div>
+                     </div>
+                     <div class="col-12 col-sm-12 col-md-12 col-lg-2 col-xl-2 pt-xl-3 pt-lg-3 ml-auto d-print-none text-right">
+                        <a class="btn btn-primary" href="
+                        /ricerca/avanzata
+                        ">
+                        Ricerca avanzata
+                        </a>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         
+      
+   
+     
+
+
+
+
+
+
+
+
+   
+
+
+
+
+
+
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+<div class="it-datepicker-wrapper d-none">
+	<div class="form-group">
+		<input class="form-control it-date-datepicker" id="date10" type="text" placeholder="inserisci la data in formato gg/mm/aaaa" >
+		<label for="date1">Date label</label>
+	</div>
+</div>
+
+
+
+ 
+
+	<div class="container-fluid ToolbarDettaglio pt-2">
+		<div class="container px-4 py-3" style="background: #EEEEEE;">
+	
+			<div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12">
+				<form id="command" action="/atto/caricaDettaglioAtto" method="POST">
+				<div class="form-row">
+					<div class="col-12 py-1 m-0">
+						<p style="margin-bottom: 0px;">stai visualizzando l'atto</p>
+					</div>
+					<div class="col-12 col-sm-12 col-md-12 col-lg-8 col-xl-8">
+	
+						<div class="py-2 px-1 clearfix" style="background: #fff;border-radius: 8px;">
+	
+<!-- 							<div class="custom-control custom-radio m-0 py-2 d-inline-block"> -->
+<!-- 							  <input type="radio" id="VisualizzaRadio1" name="customRadio" class="custom-control-input focus--mouse" -->
+
+<!-- 							    > -->
+
+<!-- 							</div> -->
+							
+							
+							
+											<a href="#" 
+												style="text-decoration: none;color: #000;" class="check-custom-button"
+												onclick="clickedVigenteAl()"
+											>
+								<span class="check-ico-attivo mr-1 vigenteAl"></span>vigente al
+								</a>
+							
+							
+							
+	
+							<div class="it-datepicker-wrapper d-inline-block">
+								<div class="form-group m-0">
+									<input name="dataVigenza" id="date1" type="text" class="form-control it-date-datepicker" value="10/12/2026" required="true" placeholder = "&nbsp">
+								</div>
+							</div>
+	
+							<button type="submit" class="btn btn-primary ml-1 d-inline-block float-right" style="width: unset;height: unset;padding: 10px 40px;">
+								<svg class="icon icon-white ml-1" style="width: 26px;">
+									<use xlink:href="/svg/sprite.svg#it-search"></use>
+									<span>Cerca</span>
+								</svg>
+							</button>
+	
+						</div>
+	
+					</div>
+	
+					<input type="hidden" name="tabID" />
+					<input type="hidden" name="bloccoAggiornamentoBreadCrumb" />
+					<input type="hidden" name="atto.dataPubblicazioneGazzetta" value="1989-10-25" />
+					<input type="hidden" name="atto.codiceRedazionale" value="089G0417" />
+					<input type="hidden" name="tipoDettaglio" value="singolavigenza" />
+					<input type="hidden" name="qId" value="" />
+	
+					<div class="col-6 col-sm-6 col-md-6 col-lg-2 col-xl-2 col-auto mr-auto mt-lg-0 mt-2">
+						<div class="py-2" style="background: #fff;border-radius: 8px;">
+							<div class="custom-control custom-radio m-0 py-2 text-center">
+
+									
+										
+										
+										 <!-- TODO: rimettere label lbl.dettaglio.atto.mostraAttoOriginario -->
+											<a href="/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=1989-10-25&atto.codiceRedazionale=089G0417&tipoDettaglio=originario&qId=" style="text-decoration: none;color: #000;" class="check-custom-button">
+											 <span class="check-ico mr-1 originario"></span>originario</a>
+										
+									
+
+							</div>
+						</div>
+	
+					</div>
+	
+					<div class="col-6 col-sm-6 col-md-6 col-lg-2 col-xl-2 col-auto ml-auto mt-lg-0 mt-2">
+						<div class="py-2" style="background: #fff;border-radius: 8px;">
+							<div class="custom-control custom-radio m-0 py-2 text-center">
+
+									
+										
+										
+											<a href="/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=1989-10-25&atto.codiceRedazionale=089G0417&tipoDettaglio=multivigenza&qId=" style="text-decoration: none;color: #000;" class="check-custom-button">
+											  <span class="check-ico mr-1 multivigente"></span>multivigente</a>
+										
+									
+							</div>
+						</div>
+					</div>
+	
+	
+	
+				</div>
+				</form>
+			</div>
+	
+	
+		</div>
+	</div>
+
+
+		<div class="container DettaglioPag mb-4">
+
+			<div class="row area_dettaglio">
+
+				
+
+
+
+
+
+
+
+
+<div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 box testa_atto my-3">
+
+	
+
+	<div id="titoloAtto" class="data_info text-center my-1"> <h2 style="font-size: 20px;font-weight: 300;" >
+
+		LEGGE
+
+		
+
+		 	
+
+			10
+			ottobre
+			1989, n. 349
+
+		
+
+		
+
+
+		<!-- solo preprod spostato su sidebar_tools
+		
+
+			
+				
+				
+				
+				
+				
+			
+
+			
+
+				
+
+				
+					
+						- <span>ultimo aggiornamento all'atto: <a href="/atto/caricaDettaglioAttoUltimoAgg?atto.dataPubblicazioneGazzetta=1989-10-25&amp;atto.codiceRedazionale=089G0417&amp;atto.dataVigenza=2001-05-09" target="_blank">09/05/2001</a></span>
+					
+				
+
+			
+
+		 -->
+
+		</h2 >
+	</div>
+
+    <h3 style="font-size: 18px;font-weight: 300; margin-bottom: 15px;">   Delega  al  Governo  ad  adottare  norme  per  l'aggiornamento, la
+modifica e l'integrazione delle disposizioni legislative  in  materia
+doganale, per la riorganizzazione dell'amministrazione delle dogane e
+imposte indirette,  in  materia  di  contrabbando  e  in  materia  di
+ordinamento  ed  esercizio  dei  magazzini generali e di applicazione
+delle discipline doganali ai  predetti  magazzini  generali,  nonch&egrave;
+delega ad adottare un testo unico in materia doganale e di imposte di
+fabbricazione e di consumo.
+</h3>
+
+	<div class="note mb-3">
+
+		
+			<small class="text-muted">note:</small>
+			<span class="NoteEvidenza">
+				<mark>Entrata in vigore della legge:  9/11/1989</mark>
+			</span>
+		
+
+		
+			
+			<em>(Ultimo aggiornamento all&#39;atto pubblicato il 09/05/2001)</em>
+		
+	</div>
+
+	<div class="riferimento my-2">
+
+		
+		
+		
+		
+		
+		
+
+		
+			
+
+				
+
+				
+
+				
+					
+					
+					
+					<span class="link_gazzetta">
+
+						
+						
+						
+						
+						
+						<a target="_blank" style="color:#0066cc; text-decoration:none;" href="https://www.gazzettaufficiale.it/eli/gu/1989/10/25/250/sg/pdf">(GU n.250 del 25-10-1989)</a>
+					</span>
+				
+
+			
+		
+
+
+ <!-- TODO: rimettere label lbl.dettaglio.atto.mostraAttoCompleto -->
+		<a href="/esporta/attoCompleto?atto.dataPubblicazioneGazzetta=1989-10-25&atto.codiceRedazionale=089G0417" class="float-right" target="blank">
+			visualizza atto intero
+		</a>
+		
+	</div>
+
+</div>
+
+
+				<div id="mySidebarLeft" class="col-12 col-sm-12 col-md-12 col-lg-3 col-xl-3 " style="width: 250px;">
+					<a href="javascript:void(0)" class="closebtn" onclick="closeNavLeft()">
+					  <svg class="icon">
+								<use xlink:href="/svg/sprite.svg#it-chevron-left"></use>
+					  </svg>nascondi
+				  	</a>
+					<div class = "box iframe_sx">
+						<?xml version="1.0" encoding="UTF-8" ?>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		
+		
+			
+
+			<div id="sx_dettaglio my-4">
+				
+					<div id="vigenti" class="mb-4">
+						<small>vigente al</small>
+						<span class="rosso">10/12/2026</span>
+					</div>
+				
+				<div id="albero">
+					
+
+					<!-- AGGIUNGERE TIPO RICERCA	 -->
+					<ul><li class="box_articoli"><span>Articoli</span></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=089G0417&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1989-10-25&art.progressivo=0&', this);" class="numero_articolo">1</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=089G0417&art.idArticolo=2&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1989-10-25&art.progressivo=0&', this);" class="numero_articolo">2</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=089G0417&art.idArticolo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1989-10-25&art.progressivo=0&', this);" class="numero_articolo">3</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=089G0417&art.idArticolo=4&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1989-10-25&art.progressivo=0&', this);" class="numero_articolo">4</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=089G0417&art.idArticolo=5&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1989-10-25&art.progressivo=0&', this);" class="numero_articolo">5</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=089G0417&art.idArticolo=6&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1989-10-25&art.progressivo=0&', this);" class="numero_articolo">6</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=089G0417&art.idArticolo=7&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1989-10-25&art.progressivo=0&', this);" class="numero_articolo">7</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=089G0417&art.idArticolo=8&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1989-10-25&art.progressivo=0&', this);" class="numero_articolo">8</a></li><li class="chiusura"><img src="/images/albero_atto/chiusura.jpg" title="Elemento grafico"/></li></ul>
+
+            		
+	            </div>
+	        </div>
+	    
+	
+
+	<!-- Modal -->
+	<div class="modal fade" tabindex="-1" role="dialog" id="modalSearchedWords">
+		<div class="modal-dialog" role="document">
+			<div class="modal-content">
+				<div class="modal-header">
+					<h2 class="modal-title">Parole cercate:
+					</h2>
+				</div>
+				<div class="modal-body">
+					<ul>
+						
+					</ul>
+					<p>Presente nei seguenti articoli</p>
+					<ul>
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+					</ul>
+					
+				</div>
+				<div class="modal-footer">
+					<button class="btn btn-primary btn-sm" data-dismiss="modal" type="button">chiudi</button>
+				</div>
+			</div>
+		</div>
+	</div>
+</html>
+
+					</div>
+				</div>
+
+				<div id = "testo" class="col-12 col-sm-12 col-md-12 col-lg-7 col-xl-7 box iframe_dx">
+					<?xml version="1.0" encoding="UTF-8" ?>
+
+
+
+
+
+
+
+
+
+
+
+<span style = "display : flow-root;">
+	<a id="openBtnLeft" class="openbtn" onclick="openNavLeft()" style="display: none;">
+		<svg class="icon">
+			<use xlink:href="/svg/sprite.svg#it-chevron-left"></use>
+		</svg>
+		Articoli
+	</a>
+	<a id="openBtnRight" class="openbtnRight" onclick="openNavRight()" style="display: none;">
+		Approfondimenti e Funzioni
+		<svg class="icon">
+			<use xlink:href="/svg/sprite.svg#it-chevron-right"></use>
+		</svg>
+	</a>
+</span>
+<div id = "containerTesto" style="overflow:auto;">
+
+	
+
+
+
+		<div id="testoNormalizzato">
+			<div class="d-flex justify-content-between px-5 my-2">
+				
+					
+					<a href="javascript:"
+						onclick="showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=089G0417&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1989-10-25 00:00:00.0&art.progressivo=0&riferimenti=false&qId=&art.imUpdate=false')"
+						class="btn">
+						<svg class="icon">
+							<use xlink:href="/svg/sprite.svg#it-chevron-left"></use>
+						</svg>
+						<u>articolo precedente</u>
+					</a>
+					
+					
+				
+				
+					
+						<a href="javascript:"
+						onclick="showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=089G0417&art.idArticolo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1989-10-25 00:00:00.0&art.progressivo=0&riferimenti=false&qId=&art.imUpdate=false')"
+						class="btn">
+							<u>articolo successivo</u>
+							<svg class="icon">
+								<use xlink:href="/svg/sprite.svg#it-chevron-right"></use>
+							</svg>
+						</a>
+					
+					
+				
+			</div>
+			<div class="vigore my-5">
+				
+					
+						
+							
+							<span>Testo in vigore dal:</span> <span id="artInizio"
+									class="rosso">&nbsp;9-11-1989
+							</span>
+							
+						
+						
+					
+				
+			</div>
+			<div>
+				
+			</div>
+
+						<!--
+
+			<p> flagTipoArticolo: 0</p>
+			<p> descrizione: 2</p>
+			<p> descrizioneConParte: </p>
+			<p> descrizioneCommiParte: </p>
+			<p> progressivo: 0</p>
+			<p> version: 1</p>
+			<p> tipoArticolo: DEFAULT</p>
+
+			 -->
+
+			<div>
+				
+
+				
+			</div>
+
+			
+
+<!-- 	    IN ENTRAMBI I PRE, IL CONTENUTO VIENE MODIFICATO DINAMICAMENTE PER OGNI ARTICOLO TRAMITE AJAX -->
+
+
+
+				<div class="bodyTesto">
+<h2 class="preamble-title-akn"></h2>
+<h2 class="preamble-end-akn"></h2>
+<h2 class="article-num-akn" id="art_2">Art. 2</h2>
+<div class="article-heading-akn">(Principi e criteri direttivi della delega<br>
+ in materia di legislazione doganale)</div>
+<div class="art-commi-div-akn">
+<div class="art-comma-div-akn">
+<div>
+<div class="pointedList-first-akn">
+<span class="comma-num-akn">1. </span>Le norme da emanare ai sensi dell'articolo 1, comma 1, daranno compiuta attuazione alle <a href="http://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:31979L0695" target="_blank">direttive n. 79/695/CEE del Consiglio del 24 luglio 1979</a> e <a href="http://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:31982L0057" target="_blank">n. 82/57/CEE della Commissione del 17 dicembre 1981</a>, relative alla armonizzazione delle procedure di immissione in libera pratica delle merci, ed alle <a href="http://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:31981L0177" target="_blank">direttive n. 81/177/CEE del Consiglio del 24 febbraio 1981</a> e <a href="http://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:31982L0347" target="_blank">n. 82/347/CEE della Commissione del 23 aprile 1982</a>, relative alla armonizzazione delle procedure di esportazione delle merci comunitarie, e provvederanno al riordinamento degli istituti doganali ed alla revisione delle procedure di accertamento e controllo, in conformit&agrave; ai seguenti principi e criteri direttivi:<br>
+
+</div>
+<div class="pointedList-rest-akn">a) le dichiarazioni doganali potranno essere accettate dall'ufficio doganale anche se prive di alcune delle indicazioni richieste o non accompagnate da alcuni dei prescritti documenti, sempre che siano possibili la identificazione delle merci, del dichiarante e la quantificazione dei diritti gravanti. Il dichiarante dovr&agrave; comunicare le indicazioni omesse e presentare i documenti mancanti entro un termine fissato dall'ufficio;</div>
+<div class="pointedList-rest-akn">b) anteriormente al rilascio delle merci le indicazioni contenute nella dichiarazione, compresa la destinazione doganale, potranno essere modificate fino a quando l'ufficio doganale non abbia comunicato di voler procedere alla visita delle merci o non abbia riscontrato l'inesattezza delle indicazioni di cui si chiede la modifica, in ogni caso, la modifica della dichiarazione non potr&agrave; consistere nella indicazione di merci diverse da quelle che ne hanno formato inizialmente oggetto;</div>
+<div class="pointedList-rest-akn">c) il dichiarante potr&agrave; richiedere, fornendo idonea prova, l'invalidazione della dichiarazione nelle ipotesi di cui ai numeri 1) e 2) e fermo restando che, qualora l'ufficio doganale abbia comunicato di voler procedere alla vista delle merci, l'invalidazione potr&agrave; essere richiesta solo dopo la conclusione di tale vista e che l'invalidazione della dichiarazione non preclude l'applicazione delle sanzioni previste per le infrazioni commesse, comprese quelle realizzate con la presentazione della dichiarazione successivamente invalidata:<br>
+1) per la dichiarazione di immissione in consumo o in libera pratica quando tale dichiarazione &egrave; conseguente ad errore scusabile ovvero non &egrave; pi&ugrave; giustificata per sopravvenute particolari circostanze, sempre che, in ogni caso, l'ufficio doganale non abbia provveduto al rilascio delle merci;<br>
+2) per la dichiarazione di esportazione delle merci di cui all'articolo 9, paragrafo 2, del trattato istitutivo della Comunit&agrave; economica europea, reso esecutivo con <a href="/uri-res/N2Ls?urn:nir:stato:legge:1957-10-14;1203" target="_blank">legge 14 ottobre 1957, n. 1203</a>, quando le merci non sono uscite dal territorio doganale delle Comunit&agrave;. Saranno previste le cautele atte a tutelare gli interessi comunitari e nazionali e ad evitare indebiti arricchimenti del dichiarante, prescrivendosi in particolare la presentazione, da parte di quest'ultimo, delle copie della dichiarazione di esportazione e degli altri documenti rilasciatigli a seguito dell'accettazione della dichiarazione, nonch&eacute; della prova che le restituzioni e gli altri importi a lui concessi per effetto della dichiarazione sono stati rimborsati o, per le misure gi&agrave; adottate dalle autorit&agrave; competenti, non possono pi&ugrave; essere pagati;</div>
+<div class="pointedList-rest-akn">d) la presentazione della dichiarazione potr&agrave; essere effettuata, anche per le merci in uscita dallo Stato, prima del loro arrivo in dogana, fermo restando che alla accettazione formale della dichiarazione si proceder&agrave; soltanto dopo tale arrivo;</div>
+<div class="pointedList-rest-akn">e) l'importazione e l'esportazione di merci il cui valore non superi lire un milione, nonch&eacute; di merci oggetto di accordi internazionali, potranno essere effettuate con dispensa della dichiarazione scritta, il Ministro delle finanze, con proprio decreto, potr&agrave; modificare, periodicamente, il predetto importo conformemente al variare del costo della vita e della normativa comunitaria;</div>
+<div class="pointedList-rest-akn">f) l'ufficio doganale, dopo la presentazione della dichiarazione, proceder&agrave; alla verifica della dichiarazione stessa e della relativa documentazione;</div>
+<div class="pointedList-rest-akn">g) il consenso del Ministro, di cui al primo comma dell'articolo 126 del testo unico delle disposizioni legislative in materia doganale, approvato con <a href="/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1973-01-23;43" target="_blank">decreto del Presidente della Repubblica 23 gennaio 1973, n. 43</a>, modificato dal <a href="/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1985-05-08;254" target="_blank">decreto del Presidente della Repubblica 8 maggio 1985, n. 254</a>, deve essere condizionato alla prestazione di una cauzione a garanzia del pagamento di somme dovute alla dogana anche attraverso l'introduzione di un sistema analogo a quello della garanzia globale di cui al <a href="http://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:31977R0222" target="_blank">regolamento n. 222/77/CEE del Consiglio del 13 dicembre 1976</a>, relativo al transito comunitario;</div>
+<div class="pointedList-rest-akn">h) la verifica fisica della merce, escluse le ipotesi determinate da norme legislative o regolamentari o da disposizioni ministeriali, non avr&agrave; carattere obbligatorio, essa potr&agrave; essere disposta dall'ufficio quando, sulla base della documentazione presentata, o di altri elementi in suo possesso o comunque a suo giudizio, la ritenga necessaria od opportuna.<br>
+Essa sar&agrave; sempre disposta nei casi e secondo i programmi ed i criteri selettivi stabiliti con decreto del Ministro delle finanze, ivi compresi quelli della pericolosit&agrave; fiscale e della casualit&agrave;. I criteri selettivi potranno essere diversificati anche in considerazione dell'eventuale non conincidenza dell'ufficio prescelto per l'espletamento delle formalit&agrave; doganali con quello territorialmente competente sulle localit&agrave; di immissione in consumo o di produzione delle merci. La verifica potr&agrave; essere limitata ad una parte delle merci;</div>
+<div class="pointedList-rest-akn">i) il dichiarante potr&agrave; rinunciare ad assistere alla visita delle merci, salva la facolt&agrave; dell'ufficio di esigerne la presenza;</div>
+<div class="pointedList-rest-akn">l) il dichiarante potr&agrave; essere obbligato a ritirare, per motivi igienico-sanitari o di pubblica sicurezza, i campioni prelevati per l'effettuazione delle analisi o dei controlli sulle merci;</div>
+<div class="pointedList-rest-akn">m) il rilascio delle merci sar&agrave; effettuato globalmente per tutte le merci oggetto di dichiarazione;</div>
+<div class="pointedList-rest-akn">n) la revisione dell'accertamento sar&agrave; ridisciplinata con la previsione:<br>
+1) di un pi&ugrave; ampio termine per la sua effettuazione in armonia con la normativa comunitaria;<br>
+2) del potere dei funzionari doganali di accedere nei luoghi adibiti dagli operatori all'esercizio di attivit&agrave; produttive e commerciali e negli altri luoghi ove debbono essere custodite le scritture e le documentazioni inerenti alle partite di merci che hanno formato oggetto di operazioni doganali, per l'ispezione delle merci e per la verifica della relativa documentazione doganale, nonch&eacute; delle scritture aziendali rilevanti ai fini del controllo;<br>
+3) della sua estensione alle merci oggetto di esportazione;<br>
+4) del potere della dogana di disporre verifiche generali o parziali per revisioni di pi&ugrave; accertamenti;<br>
+5) dell'estensione della disposizione dell'articolo 76 del testo unico approvato con il citato <a href="/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1973;43" target="_blank">decreto del Presidente della Repubblica n. 43 del 1973</a>, al rigetto, espresso o tacito, del ricorso al capo del compartimento di cui all'articolo 74, quinto comma, dello stesso testo unico;</div>
+<div class="pointedList-rest-akn">o) il Ministro delle finanze proceder&agrave;, con proprio decreto, al coordiamento delle attivit&agrave; di controllo dei funzionari doganali con quelle di altri organi dell'amministrazione finanziaria e della Guardia di finanza;</div>
+<div class="pointedList-rest-akn">p) le procedure semplificate di accertamento di cui al capo I del titolo V del testo unico approvato con il citato <a href="/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1973;43" target="_blank">decreto del Presidente della Repubblica n. 43 del 1973</a> potranno essere autorizzate nei confronti delle imprese industriali, commerciali ed agricole, nonch&eacute; delle imprese di spedizione internazionale e dei magazzini generali, di cui all'articolo 163 dello stesso testo unico, e saranno articolate:<br>
+1) nell'accertamento che si perfeziona quando la dogana abbia rinunciato ad intervenire al momento dell'operazione doganale, attraverso l'esame della dichiarazione doganale e della relativa documentazione;<br>
+2) nel controllo della corrispondenza tra le dichiarazioni presentate e le scritture e contabilit&agrave; aziendali;<br>
+3) nell'utilizzo anche di sistemi informatici per la trasmissione della dichiarazione e dei dati, prevedendo altres&igrave; la preautenticazione dei formulari presso stabilimenti all'uopo autorizzati in luogo della vidimazione prevista dall'articolo 236 del testo unico approvato con il citato <a href="/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1973;43" target="_blank">decreto del Presidente della Repubblica n. 43 del 1973</a>;</div>
+<div class="pointedList-rest-akn">q) ferme restando le disposizioni vigenti sull'orario ordinario di lavoro degli impiegati civili dello Stato, l'orario di apertura e l'organizzazione degli uffici doganali saranno disciplinati in modo da assicurare condizioni operative uniformi su tutto il territorio dello Stato;</div>
+<div class="pointedList-rest-akn">r) il servizio di riscontro sar&agrave; mantenuto, in armonia con la normativa comunitaria, presso le dogane di confine, portuali, aeroportuali e presso le dogane interne di maggiori dimensioni e potr&agrave; essere soppresso per le operazioni doganali fuori circuito e negli altri casi in cui non ne ricorra la necessit&agrave;;</div>
+<div class="pointedList-rest-akn">s) per la trasgressione al divieto di eseguire costruzioni in prossimit&agrave; della linea doganale, senza l'autorizzazione del capo della circoscrizione doganale, saranno previste una specifica sanzione pecuniaria e la possibilit&agrave;, in caso di pericolo per gli interessi erariali, di ordinare la demolizione della costruzione;</div>
+<div class="pointedList-rest-akn">t) le disposizioni di cui all'<a href="/uri-res/N2Ls?urn:nir:stato:legge:1988-03-11;67~art6" target="_blank">articolo 6 della legge 11 marzo 1988, n. 67</a>, devono applicarsi anche ai diritti doganali diversi da quelli che costituiscono risorse proprie delle Comunit&agrave; europee.<br>
+
+</div>
+</div>
+</div>
+</div>
+<div class="note-akn"> Note all'art. 2:<br>
+ - La <a href="http://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:31979L0695" target="_blank">direttiva n. 79/695/CEE</a>, concernente l'armonizzazione delle procedure di immissione in libera pratica delle merci, &egrave; stata pubblicata nella Gazzetta Ufficiale delle Comunit&agrave; europee n. L 205 del 13 agosto 1979. Le rettifiche alla direttiva predetta sono state pubblicate nella Gazzetta Ufficiale delle Comunit&agrave; europee n. L 279 dell'8 novembre 1979. In particolare, la direttiva suddetta reca la disciplina in materia di: 1) regime generale; 2) regimi particolari (ossia: a) dispensa dalla dichiarazione scritta; b) dichiarazioni globali, periodiche o riepilogative; c) svincolo delle merci prima della presentazione della dichiarazione ad essa relativa; d) sostituzione totale o parziale delle indicazioni della dichiarazione con dati codificati; e) tassazione delle spedizioni composite). - La <a href="http://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:31982L0057" target="_blank">direttiva n. 82/57/CEE</a>, che fissa talune disposizioni di applicazione della <a href="http://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:31979L0695" target="_blank">direttiva n. 79/695/CEE del Consiglio</a> relativa all'armonizzazione delle procedure di immissione in libera pratica delle merci, &egrave; stata pubblicata nella Gazzetta Ufficiale delle Comunit&agrave; europee n. L 28 del 5 febbraio 1982. In particolare, la direttiva suddetta disciplina: 1) il contenuto della dichiarazione di immissione in libera pratica (ossia: a) indicazione della dichiarazione; b) documenti da allegare alla dichiarazione; c) esame delle merci e prelievi di campioni effettuati preliminarmente al deposito della dichiarazione; d) dichiarazioni incomplete);<br>
+ 2) verifica della dichiarazione di immissione in libera pratica (ossia: a) verifica dei documenti; b) visita delle merci; c) prelievo di campioni; d) attestazione del servizio doganale); 3) sorte delle merci dichiarate per l'immissione in libera pratica (ossia: a) svincolo delle merci per l'immissione in libera pratica; b) abbandono delle merci; c) distruzione delle merci). - La <a href="http://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:31981L0177" target="_blank">direttiva n. 81/177/CEE</a>, concernente l'armonizzazione delle procedure di esportazione delle merci comunitarie, &egrave; stata pubblicata nella Gazzetta Ufficiale delle Comunit&agrave; europee n. L 83 del 30 marzo 1981. In particolare, la direttiva suddetta reca la disciplina in materia di: 1) procedura generale; 2) procedure semplificate (ossia: a) dispensa dalla dichiarazione scritta; b) dichiarazioni globali periodiche o riepilogative; c) concessione dell'autorizzazione ad esportare prima della presentazione della dichiarazione scritta; d) sostituzione totale o parziale delle indicazioni della dichiarazione con dati codificati). - La <a href="http://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:31982L0347" target="_blank">direttiva n. 82/347/CEE</a>, che fissa talune disposizioni di applicazione della <a href="http://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:31981L0177" target="_blank">direttiva n. 81/177/CEE del Consiglio</a> relativa all'armonizzazione delle procedure di esportazione delle merci comunitarie, &egrave; stata pubblicata nella Gazzetta Ufficiale delle Comunit&agrave; europee n. L 156 del 7 giugno 1982. In particolare, la direttiva suddetta disciplina: 1) il contenuto della dichiarazione di esportazione; 2) la verifica della dichiarazione di esportazione (ossia: a) verifica dei documenti; b) visita delle merci; c) prelievo di campioni; d) attestazione del servizio doganale); 3) autorizzazione all'esportazione delle merci. - Il testo dell'art. 9 del trattato istitutivo della Comunit&agrave; economica europea, reso esecutivo con <a href="/uri-res/N2Ls?urn:nir:stato:legge:1957;1203" target="_blank">legge n. 1203/1957</a>, &egrave; il seguente: "Art. 9.<br>
+ - 1. Dopo aver chiesto il parere del Comitato economico e sociale, la Commissione pu&ograve; creare, nell'ambito del Centro comune di ricerche nucleari, scuole per la formazione di specialisti, particolarmente nei settori della ricerca mineraria, della produzione di materiali nucleari di grande purezza, del trattamento di combustibili irradiati, del genio atomico, della protezione sanitaria, della produzione e utilizzazione dei radioelementi. La Commissione regola le modalit&agrave; dell'insegnamento. 2. Sar&agrave; creato un istituto di livello universitario le cui modalit&agrave; di funzionamento saranno fissate dal Consiglio, che delibera a maggioranza qualificata su proposta della Commissione". - L'art. 126 del testo unico delle disposizioni legislative in materia doganale, approvato con D P.R. n. 43/1973, come modificato dall'art. 1 del D P.R. n. 254/1985, &egrave; cos&igrave; formulato: "Art. 126 (Merci vincolate a documento di trasporto internazionale). - Il Ministro delle finanze pu&ograve; consentire che, all'entrata nel territorio doganale di merci scortate da documento di trasporto internazionale, siano omessi adempimenti e formalit&agrave; doganali di confine, compresi quelli di competenza della Guardia di finanza, a condizione che le merci siano direttamente inoltrate all'ufficio doganale della localit&agrave; di destinazione indicata nel documento o al competente centro di cui all'art. 127, secondo e terzo comma. Il Ministro per le finanze pu&ograve; altres&igrave; consentire che all'uscita dal territorio doganale di merci scortate da documento di trasporto internazionale si prescinda dall'espletamento degli anzidetti adempimenti e formalit&agrave;. Sono ammessi alle facilitazioni previste nei precedenti commi anche i trasporti relativi a merci destinate alle imprese di cui all'art. 232 ovvero a merci spedite dalle imprese di cui all'art. 235. Nei casi considerati nei precedenti commi il documento di trasporto &egrave; riconosciuto valido quale documento doganale; l'esito doganale del trasporto &egrave; accertato sulla base delle scritture delle aziende di trasporto, tenute anche presenti le condizioni e modalit&agrave; stabilite in seno agli organi delle Comunit&agrave; europee o in altra sede internazionale. &Egrave; fatta salva in ogni caso la facolt&agrave; degli organi finanziari di eseguire controlli diretti sulle merci nel corso del trasporto, qualora sussistano sospetti di irregolarit&agrave; o di abusi. In caso di irregolarit&agrave; verificatesi nel corso del trasporto e semprech&egrave; non si rendano applicabili le disposizioni dell'art. 37 il vettore risponde del pagamento dei diritti doganali gravanti sulla merce mancante, accertati e liquidati secondo il trattamento proprio della merce stessa, determinato in base agli elementi rilevabili dai documenti di trasporto o commerciali e con riferimento alla data in cui la irregolarit&agrave; si &egrave; verificata; ove non sia possibile accertare tale data, i diritti doganali sono liquidati con riferimento alla data in cui l'irregolarit&agrave; &egrave; stata constatata. &Egrave; fatta salva la contestazione di eventuali violazioni accertate. I controlli e le formalit&agrave; di carattere militare, sanitario, fitopatologico, di pubblica sicurezza o di tutela di altri interessi erariali e pubblici, che si rendono necessari nei casi indicati nel primo e nel secondo comma, sono espletati sulla base di provvedimenti adottati dai Ministri interessati di concerto tra loro, i quali possono stabilire che essi siano delegati in tutto o in parte dai servizi competenti al personale incaricato degli adempimenti e delle formalit&agrave; doganali di confine e provvisto, a tale scopo, dei mezzi necessari". Per la migliore comprensione della norma innanzi riportata, si ritiene opportuno pubblicare anche il testo dell'art. 127 del medesimo testo unico, come modificato dall'art. 1 del D P.R. n. 254/1985:<br>
+ "Art. 127 (Centri di raccolta e smistamento di merci che devono formare oggetto di operazioni doganali). - Il Ministro per le finanze pu&ograve; autorizzare enti pubblici e privati ad istituire e gestire in localit&agrave; interne di notevole importanza ai fini dei traffici con l'estero speciali centri di raccolta e smistamento di merci che devono formare oggetto di operazioni doganali. Salvo quanto previsto nel precedente articolo, lo stesso Ministro ha facolt&agrave; di consentire che, qualora sia possibile adottare adeguate misure a tutela degli interessi fiscali, per i trasporti in entrata diretti ai centri predetti e per quelli in uscita provenienti da tali centri si prescinda, all'atto dell'attraversamento della linea doganale, dagli adempimenti e formalit&agrave; doganali di confine, compresi quelli di competenza della Guardia di finanza, e che tali adempimenti e formalit&agrave; siano espletati a cura degli organi doganali funzionanti presso i centri medesimi.<br>
+ Senza pregiudizio delle finalit&agrave; di concentrare i controlli nei luoghi di partenza o di destinazione delle merci, in attesa della nuova disciplina organica della materia, nelle localit&agrave; che presentano oggettive difficolt&agrave; per la scorrevolezza dei trasporti internazionali su strada le autorizzazioni di cui ai due commi precedenti possono essere concesse agli autoporti di confine per i quali sussistono le condizioni stabilite con decreto del Ministro delle finanze da emanarsi entro il 31 dicembre 1985". - Il <a href="/uri-res/N2Ls?urn:nir::regolamento:1977;222" target="_blank">regolamento n. 222/77</a>, relativo al transito comunitario delle merci, &egrave; stato pubblicato nella Gazzetta Ufficiale delle Comunit&agrave; europee n. L 38 del 9 febbraio 1977. In particolare, il regolamento suddetto reca: 1) norme generali sul transito comunitario; 2) procedura del transito comunitario esterno; 3) procedura del transito comunitario interno; 4) disposizioni particolari applicabili a taluni modi di trasporto; 5) disposizioni particolari applicabili alle spedizioni a mezzo posta; 6) disposizioni particolari applicabili alle merci a seguito di viaggiatori o contenute nei loro bagagli; 7) disposizioni relative alla statistica; 8) disposizioni relative al comitato del transito comunitario.<br>
+ - L'art. 76 del testo unico delle disposizioni in materia doganale, approvato con D P.R. n. 43/1973, &egrave; cos&igrave; formulato: "Art. 76 (Rimedi giurisdizionali). - Divenuti definitivi l'accertamento o la rettifica, possono essere esperimentati, entro il termine perentorio di sessanta giorni, i rimedi giurisdizionali in sede civile ed amministrativa previsti dalle norme vigenti, qualora la connessa contravvenzione per infedele dichiarazione sia stata estinta mediante oblazione. Ove non ricorra tale condizione, competente a decidere sulla vertenza &egrave; il tribunale a cui spetta la cognizione del reato, a norma dell'<a href="/uri-res/N2Ls?urn:nir:stato:legge:1929-01-07;4~art22" target="_blank">art. 22 della legge 7 gennaio 1929, n. 4</a>. Nei casi di esame della vertenza in sede giurisdizionale la merce o i campioni prelevati ai sensi degli articoli 61 e 65 devono essere tenuti a disposizione dell'organo giurisdizionale".<br>
+ - L'art. 74 del medesimo testo unico cos&igrave; recita: "Art. 74 (Revisione dell'accertamento). - La dogana pu&ograve; procedere alla revisione dell'accertamento divenuto definitivo, ancorch&eacute; le merci che ne hanno formato l'oggetto siano state lasciate alla libera disponibilit&agrave; dell'operatore. La revisione &egrave; eseguita d'ufficio ovvero quando l'operatore interessato ne abbia fatta richiesta con istanza presentata, a pena di decadenza, entro il termine di sei mesi dalla data in cui l'accertamento &egrave; divenuto definitivo. Ai fini della revisione, i funzionari doganali possono accedere, muniti di apposita autorizzazione del capo della dogana, nei luoghi adibiti dall'operatore all'esercizio di attivit&agrave; produttive o commerciali per procedere all'ispezione delle merci che hanno formato oggetto dell'accertamento, se ancora reperibili ed identificabili, ed alla verifica della relativa documentazione doganale, richiedendo, ove occorra, l'intervento della guardia di finanza; possono altres&igrave; invitare gli operatori, indicandone il motivo, a comparire entro dieci giorni, di persona o a mezzo di mandatari, presso l'ufficio, ovvero fornire, entro lo stesso termine, notizie, delucidazioni o documenti inerenti alle operazioni doganali che si intendono sottoporre a revisione. Nei casi predetti i funzionari incaricati redigono processo verbale nel quale devono essere indicate le richieste della dogana, le dichiarazioni dell'operatore e le risultanze dell'ispezione e della verifica: il verbale deve essere sottoscritto dall'operatore, ovvero indicare il motivo della mancata sottoscrizione, e di esso l'operatore ha diritto di ottenere copia. Il Ministro per le finanze stabilisce, con proprio decreto, le norme necessarie per coordinare l'azione dei funzionari doganali con quella della Guardia di finanza nell'espletamento delle operazioni di revisione. Quando dalla revisione, eseguita sia d'ufficio che su richiesta di parte, emergono inesattezze, omissioni od errori riguardo agli elementi presi a base dell'accertamento, la dogana procede alla relativa rettifica e ne d&agrave; comunicazione all'operatore interessato, notificando apposito avviso. Nel caso di rettifica conseguente a revisione eseguita d'ufficio, l'avviso deve essere notificato, a pena di decadenza, entro il termine di sei mesi dalla data in cui l'accertamento &egrave; divenuto definitivo. L'istanza di revisione presentata dall'operatore si intende respinta se entro il novantesimo giorno successivo a quello di scadenza del termine indicato nel primo comma non &egrave; stato notificato il relativo avviso di rettifica. Avverso il rigetto, tacito o espresso, della istanza &egrave; ammesso ricorso entro trenta giorni al capo del compartimento doganale, che provvede in via definitiva. La rettifica pu&ograve; essere contestata dall'operatore entro trenta giorni dalla data di notifica dell'avviso. Al momento della contestazione &egrave; redatto il relativo verbale, ai fini della eventuale instaurazione dei procedimenti amministrativi per la risoluzione delle controversie previsti dagli articoli 66 e seguenti. Divenuta la rettifica definitiva, la dogana procede al ricupero dei maggiori diritti dovuti dall'operatore ovvero promuovere d'ufficio la procedura per il rimborso di quelli pagati in pi&ugrave;. La rettifica dell'accertamento comporta, ove ne ricorrano gli estremi, la contestazione delle violazioni per le dichiarazioni infedeli o delle pi&ugrave; gravi infrazioni eventualmente rilevate". - Il titolo V del medesimo testo unico reca la normativa in materia di procedure e regimi doganali particolari. Il capo I del predetto titolo V concerne le procedure semplificate di accertamento per le operazioni doganali relative a merci provenienti dall'estero. - L'art. 163 e l'art. 236 del ripetuto testo unico delle disposizioni in materia doganale, approvato con D P.R. n. 43/1973, sono cos&igrave; formulati: "Art. 163 (Magazzini generali). - Pu&ograve; essere consentito il deposito delle merci estere nei magazzini generali situati nelle localit&agrave; sedi di dogana. Il Ministero delle finanze pu&ograve;, tuttavia, sentiti gli altri Ministeri interessati, autorizzare il deposito suddetto anche in magazzini generali situati in localit&agrave; ove non esista dogana, a condizione che l'amministrazione del magazzino generale assuma a proprio carico le spese per il servizio doganale e per la vigilanza. L'istituzione e l'esercizio di detti magazzini sono regolati da legge speciale". "Art. 236 (Esecuzione della procedura). - I documenti doganali che devono scortare le singole spedizioni sono redatti, nel numero prescritto di esemplari, direttamente dall'impresa autorizzata mediante l'uso dei modelli previamente vidimati e numerati dalla dogana, a rigoroso rendiconto. Su tali modelli, al momento della spedizione delle merci, l'imprenditore autorizzato compila la dichiarazione doganale, la sottoscrive e vi appone lo speciale timbro ufficiale all'uopo fornito dall'amministrazione a spese dell'imprenditore medesimo; la dichiarazione &egrave; poi perfezionata mediante registrazione in apposito registro a rigoroso rendiconto fornito dalla dogana; essa vale quale documento doganale, emesso sotto la responsabilit&agrave; dell'impresa. Uno degli esemplari del documento deve essere fatto pervenire entro il pi&ugrave; breve tempo possibile alla dogana per gli ulteriori adempimenti di competenza. La data di spedizione della merce risultante dal documento emesso dall'imprenditore &egrave; considerata ad ogni effetto come data di accettazione della dichiarazione doganale.<br>
+ Resta in ogni caso salva la facolt&agrave; della dogana di intervenire all'atto della partenza delle merci, con o senza preavviso; qualora sia preavvisata dell'intervento della dogana, l'impresa deve astenersi dal dare corso alla partenza. La dogana pu&ograve; altres&igrave; procedere a saltuari controlli delle scritture e delle contabilit&agrave; nonch&eacute; eseguire, tenuto conto dei procedimenti di lavorazione, dei quantitativi di materie prime introdotte, dei coefficienti di rendimento e di altri elementi, riscontri tecnici presso i depositi o stabilimenti dell'impresa diretti a stabilire l'effettiva consistenza qualitativa e quantitativa delle merci spedite. Per l'effettuazione dei controlli predetti, si osservano le disposizioni di cui al penultimo comma dell'art. 233. Il Ministro per le finanze, con proprio decreto da pubblicare nella Gazzetta Ufficiale della Repubblica italiana, prescrive le modalit&agrave; di rilascio e le caratteristiche delle autorizzazioni e stabilisce le altre norme per l'esecuzione della procedura semplificata, che dovranno essere armonizzate con quelle eventualmente fissate in seno agli organi delle Comunit&agrave; europee". - Il testo dell'<a href="/uri-res/N2Ls?urn:nir:stato:legge:1988;67~art6" target="_blank">art. 6 della legge n. 67/1988</a> (Legge finanziaria 1988) &egrave; il seguente: "Art. 6. - 1. I crediti di importo non superiore a L. 20.000 per imposte o tasse in essere alla data di entrata in vigore della presente legge, la cui riscossione &egrave; demandata agli uffici dell'amministrazione periferica delle tasse e delle imposte indirette sugli affari, e per spese di giustizia in materia penale, sono estinti e non si fa luogo alla loro riscossione n&eacute; a quella degli interessi, pene pecuniarie e soprattasse connessi ai suddetti crediti. Non si fa parimenti luogo al rimborso dovuto alla predetta data per imposte o tasse, la cui riscossione &egrave; demandata agli uffici sopra indicati, di importo non superiore a L. 20.000".<br>
+
+</div>
+</div>
+
+			<div class="d-flex justify-content-between px-5 my-2">
+				
+					
+					<a href="javascript:"
+						onclick="showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=089G0417&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1989-10-25 00:00:00.0&art.progressivo=0&riferimenti=false&qId=&art.imUpdate=false')"
+						class="btn">
+						<svg class="icon">
+							<use xlink:href="/svg/sprite.svg#it-chevron-left"></use>
+						</svg>
+						<u>articolo precedente</u>
+					</a>
+					
+					
+				
+				
+					
+						<a href="javascript:"
+						onclick="showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=089G0417&art.idArticolo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1989-10-25 00:00:00.0&art.progressivo=0&riferimenti=false&qId=&art.imUpdate=false')"
+						class="btn">
+							<u>articolo successivo</u>
+							<svg class="icon">
+								<use xlink:href="/svg/sprite.svg#it-chevron-right"></use>
+							</svg>
+						</a>
+					
+					
+				
+			</div>
+		</div>
+		
+		
+		</div>
+				</div>
+
+				<div id="mySidebarRight" class="col-12 col-sm-12 col-md-12 col-lg-2 col-xl-2" style="width: 250px;">
+					<a href="javascript:void(0)" class="closebtn float-right" onclick="closeNavRight()">
+					nascondi
+						<svg class="icon">
+							<use xlink:href="/svg/sprite.svg#it-chevron-right"></use>
+						</svg>
+					</a>
+					<div class = "box SidebarTools">
+						
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+ 
+
+	
+ 
+<div class="sidebar-wrapper it-line-left-side py-1">
+	<div class="sidebar-linklist-wrapper">
+	
+	
+		<div class="link-list-wrapper">
+			<ul class="link-list">
+		        <li>
+		          <h3 class="no_toc">Approfondimenti</h3>
+		        </li>
+		        
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								aggiornamenti all&#39;atto
+							</a>
+						</li>
+					
+				
+
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								atti aggiornati
+							</a>
+						</li>
+					
+				
+
+				
+					
+						
+							
+							
+							
+						
+						<li>
+							<a id="circolari_button" data-href="/do/atto/vediAttiCorrelati?atto.dataPubblicazioneGazzetta=1989-10-25&amp;atto.codiceRedazionale=089G0417&amp;currentSearch=ricerca_avanzata_aggiornamenti" data-toggle="modal" data-target="#circolari" class="list-item medium">
+								atti correlati
+							</a>
+						</li>
+					
+					
+				
+
+				
+					
+						
+							
+							
+							
+						
+						<li>
+							<a id="note_atto_button" data-href="/do/atto/vediNoteAllAtto?atto.dataPubblicazioneGazzetta=1989-10-25&amp;atto.codiceRedazionale=089G0417&amp;currentSearch=ricerca_avanzata_aggiornamenti" data-toggle="modal" data-target="#note_atto" class="list-item medium">
+								note atto
+							</a>
+						</li>
+					
+					
+				
+
+				
+					
+						
+							
+							
+						
+						<li>
+							<a id="lavori_preparatori_button" data-href="/do/atto/vediLavoriPreparatori?atto.dataPubblicazioneGazzetta=1989-10-25&amp;atto.codiceRedazionale=089G0417" data-toggle="modal" data-target="#lavori_preparatori" class="list-item medium">
+								lavori preparatori
+							</a>
+						</li>
+					
+					
+				
+
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								relazioni
+							</a>
+						</li>
+					
+				
+
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								aggiornamenti al titolo
+							</a>
+						</li>
+					
+				
+
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								aggiornamenti alla struttura
+							</a>
+						</li>
+					
+				
+				
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								atti parlamentari
+							</a>
+						</li>
+					
+				
+				
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								atti attuativi
+							</a>
+						</li>
+					
+				
+				
+			</ul>
+		</div>
+	</div>
+</div>
+
+
+
+<div class="sidebar-wrapper it-line-left-side py-1">
+	<div class="sidebar-linklist-wrapper">
+		<div class="link-list-wrapper">
+			<ul class="link-list">
+		        <li>
+		          <h3 class="no_toc">Funzioni </h3>
+		        </li>
+				<!--<li>
+					
+						
+						
+						
+					
+					<a href="/atto/vediMenuHTML?atto.dataPubblicazioneGazzetta=1989-10-25&amp;atto.codiceRedazionale=089G0417&amp;currentSearch=ricerca_avanzata_aggiornamenti" target="_blank" class="list-item medium">
+						atto completo
+					</a>
+				</li> -->
+
+				<li>
+					
+						
+						
+						
+					
+					<a href="/atto/vediMenuExport?atto.dataPubblicazioneGazzetta=1989-10-25&amp;atto.codiceRedazionale=089G0417&amp;currentSearch=" target="_blank" class="list-item medium">
+						esporta
+					</a>
+				</li>
+
+
+				<!-- AKN -->
+
+				<li>
+					
+						
+							
+							
+							
+
+							
+								 <!-- not empty -->
+									
+									
+								
+								
+							
+
+							<!-- 20261210 -->
+							
+						
+						<a href="/do/atto/caricaAKN?dataGU=19891025&amp;codiceRedaz=089G0417&amp;dataVigenza=20261210" target="_blank" class="list-item medium">
+							esporta in Akoma ntoso
+							<!--esporta-->
+						</a>
+						
+						
+					
+				</li>
+
+
+				
+					
+						
+						
+					
+					<li>
+						<a data-href="/do/atto/vediPermalink?atto.dataPubblicazioneGazzetta=1989-10-25&amp;atto.codiceRedazionale=089G0417" data-toggle="modal" data-target="#collegamento_permanente" id="collegamento_permanente_button" class="list-item medium">
+							collegamento permanente
+						</a>
+					</li>
+					<!-- <li>
+						<a href="/staticPage/guidaInLinea.html"Guida in linea id="guida_linea_button" class="list-item medium">
+							guida in linea
+						</a>
+					</li> -->
+				
+				
+					
+						
+							
+							
+						
+						<li>
+							<a id="rubriche_button" data-href="/atto/vediRubriche?atto.dataPubblicazioneGazzetta=1989-10-25&amp;atto.codiceRedazionale=089G0417" data-toggle="modal" data-target="#rubriche" class="list-item medium">
+								indice dell&#39;atto
+							</a>
+						</li>
+					
+					
+				
+				<!-- 
+				
+					<li>
+					
+						
+							
+							<a href="/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=1989-10-25&atto.codiceRedazionale=089G0417&tipoDettaglio=singolavigenza&qId=&classica=true" class="list-item medium">
+								visualizzazione classica
+							</a>
+						
+						
+					
+					</li>
+				
+				 -->
+			</ul>
+		</div>
+	</div>
+</div>
+
+					</div>
+				</div>
+
+			</div>
+
+		</div>
+
+		
+
+
+
+<footer class="it-footer">
+<div class="it-footer-main">
+  <div class="container-fluid it-footer-small-prints text-white">
+    <div class="container">
+      <div class="row align-items-center py-2">
+
+        <!-- Left Side: Logo and Text -->
+        <div class="col-lg-6 col-md-12 d-flex align-items-center">
+<!--           <div class="logo-container pt-2 pr-4"> -->
+
+<!--           </div> -->
+          <div class="text-container">
+               <span>Realizzazione e gestione</span>
+               <a class="list-item" href="https://www.ipzs.it" title="vai al link ISTITUTO POLIGRAFICO E ZECCA DELLO STATO" style="text-decoration: none; border-bottom: 0;">
+                <span class="fs-3"><strong> Istituto Poligrafico e Zecca dello Stato </strong></span>
+              </a>
+              </div>
+        </div>
+
+        <!-- Right Side: Contact Link -->
+        <div class="col-lg-6 col-md-12 d-flex justify-content-end align-items-center mt-3 mt-lg-0">
+          <a href="/staticPage/contatti" title="Vai alla pagina: Contatti" class="d-flex align-items-center" style="text-decoration: none; border-bottom: 0;">
+            <svg class="icon icon-white mr-2 icon-large">
+              <use xlink:href="/svg/sprite.svg#it-mail"></use>
+            </svg>
+            <div>
+              <strong><span class="fs-4 large-text">Contattaci</span></strong>
+            </div>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+  <!-- Linea tricolore italiana -->
+  <div class="tricolore-bar"></div>
+
+  <div class="container-fluid it-footer-main pt-3">
+    <div class="container">
+      <div class="row">
+
+        <!-- Sezione Normattiva -->
+
+        <div class="col-lg-3 col-md-6">
+          <h6 class="text-white pb-2 d-none d-md-block">Normattiva</h4>
+            <div class="border-bottom border-white d-md-none pt-4 mb-2">
+            <button class="btn btn-link text-white d-md-none w-100 text-left d-flex justify-content-between p-0"  style="text-decoration:none" type="button" data-toggle="collapse" data-target="#quickLinksNormattiva" aria-expanded="false" aria-controls="quickLinks">
+              <h6 class="text-white pb-2">Normattiva</h6>
+                  <svg class="icon" style="fill:white">
+                    <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                 </svg>
+            </button>
+            </div>
+            <div class="collapse d-md-block" id="quickLinksNormattiva">
+          <ul class="footer-list list-unstyled">
+            <li><a href="/showArchivioNews">Archivio news</a></li>
+            <li><a href="/staticPage/progetto">Il progetto</a></li>
+            <li><a href="/staticPage/guidaAllUso">Guida all&#39;uso</a></li>
+            <li><a href="/staticPage/ricercaNeiDocumenti">Collegamenti veloci</a></li>
+            <li><a href="/ricerca/avanzata">Ricerca avanzata</a></li>
+          </ul>
+        </div>
+        </div>
+
+        <!-- Sezione Collegamenti veloci -->
+        <div class="col-lg-3 col-md-6">
+                    <h6 class="text-white pb-2 d-none d-md-block">Collegamenti veloci</h6>
+                    <div class="border-bottom border-white d-md-none  pt-4 mb-2">
+                    <button class="btn btn-link text-white  w-100 text-left d-flex justify-content-between p-0"  style="text-decoration:none" type="button" data-toggle="collapse" data-target="#quickLinks" aria-expanded="false" aria-controls="quickLinks">
+                         <h6 class="text-white pb-2">Collegamenti veloci</h6>
+                        <svg class="icon" style="fill:white">
+                            <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                        </svg>
+                    </button>
+                   </div>
+                    <div class="collapse d-md-block" id="quickLinks">
+                        <ul class="footer-list list-unstyled">
+                            <li><a href="/staticPage/codici">Costituzione e Codici</a></li>
+                            <li><a href="/ricerca/elencoPerData">Elenco atti per data di emanazione</a></li>
+                            <li><a href="/staticPage/gazzetta">Gazzetta Ufficiale</a></li>
+                            <li><a href="/legislazioneRegionale">Motore federato regionale</a></li>
+                            <li><a href="/staticPage/leggi_approvate">Leggi approvate in attesa di pubblicazione</a></li>
+                            <li><a href="/staticPage/utilita">Utilità</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+        <!-- Sezione Con il contributo di -->
+        <div class="col-lg-3 col-md-6">
+         <h6 class="text-white pb-2 d-none d-md-block">Con il contributo di</h6>
+        <div class="border-bottom border-white d-md-none  pt-4 mb-2">
+             <button class="btn btn-link text-white  w-100 text-left d-flex justify-content-between p-0"  style="text-decoration:none" type="button" data-toggle="collapse" data-target="#quickLinksContributo" aria-expanded="false" aria-controls="quickLinks">
+                <h6 class="text-white pb-2">Con il contributo di</h6>
+                <svg class="icon" style="fill:white">
+                                            <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                        </svg>
+             </button>
+         </div>
+         <div class="collapse d-md-block" id="quickLinksContributo">
+              <ul class="footer-list list-unstyled">
+                <li><a href="https://www.governo.it/" target="_blank" class="text-white">Presidenza del Consiglio dei Ministri</a></li>
+                <li><a href="https://www.camera.it/" target="_blank" class="text-white">Camera dei Deputati</a></li>
+                <li><a href="https://www.senato.it/home" target="_blank" class="text-white">Senato della Repubblica</a></li>
+              </ul>
+          </div>
+        </div>
+
+        <!-- Sezione In collaborazione con -->
+        <div class="col-lg-3 col-md-6">
+         <h6 class="text-white pb-2 d-none d-md-block">In collaborazione con</h6>
+        <div class="border-bottom border-white d-md-none  pt-4 mb-2">
+            <button class="btn btn-link text-white  w-100 text-left d-flex justify-content-between p-0"  style="text-decoration:none" type="button" data-toggle="collapse" data-target="#quickLinksCollaborazione" aria-expanded="false" aria-controls="quickLinks">
+                <h6 class="text-white pb-2">In collaborazione con</h6>
+                <svg class="icon" style="fill:white">
+                                            <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                        </svg>
+            </button>
+        </div>
+            <div class="collapse d-md-block" id="quickLinksCollaborazione">
+                  <ul class="footer-list list-unstyled">
+                    <li><a href="https://www.cortedicassazione.it" class="text-white">Corte Suprema di Cassazione</a></li>
+                    <li><a href="https://www.agid.gov.it/" class="text-white">Agenzia per l’Italia digitale e Presidenza del Consiglio dei Ministri</a></li>
+                  </ul>
+            </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container-fluid it-footer-small-prints  text-white pt-3">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-8 ">
+          <ul class="footer-list list-inline">
+<!--                <li class="list-inline-item d-block d-md-inline"> -->
+
+
+<!--                                       </a> -->
+<!--                                   </li> -->
+                                  <li class="list-inline-item d-block d-md-inline">
+                                      <a href="/staticPage/privacy_policy" class="text-white bold-text">
+                                          Privacy e Cookie policy
+                                      </a>
+                                  </li>
+                                  <li class="list-inline-item d-block d-md-inline">
+                                      <a href="/staticPage/legal" class="text-white bold-text">
+                                          Note legali
+                                      </a>
+                                  </li>
+                                  <li class="list-inline-item d-block d-md-inline">
+                                      <a href="/mappa" class="text-white bold-text">
+                                          Mappa del sito
+                                      </a>
+                                  </li>
+                                  <li class="list-inline-item d-block d-md-inline">
+                                      <a href="/staticPage/faq" class="text-white bold-text">
+                                          FAQ
+                                      </a>
+                                  </li>
+                                  <li class="list-inline-item d-block d-md-inline">
+                                      <a href="https://form.agid.gov.it/view/a2fb2081-2963-4daf-8044-03950a7e2fd0/" target="_blank" class="text-white bold-text">
+                                          Dichiarazione di accessibilità
+                                      </a>
+                                  </li>
+                                  <li class="list-inline-item d-block d-md-inline">
+         								<a href="https://dati.normattiva.it/" target="_blank" class="text-white bold-text">dati.normattiva.it</a>
+                                  </li>
+               </ul>
+          </ul>
+        </div>
+        <div class="col-md-4 text-right">
+          <small class="text-white">Portale Normattiva, Versione 2.4.5</small>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <div class="d-flex align-items-center">
+  	<a href="#" aria-hidden="true" data-attribute="back-to-top" class="back-to-top shadow">
+      <span class="sr-only text-white">torna su</span>
+      <svg class="icon icon-light"><use xlink:href="/svg/sprite.svg#it-arrow-up"></use></svg>
+  	</a>
+  </div>
+</footer>
+
+		
+
+
+
+
+
+
+
+
+
+
+		<div class="modal" tabindex="-1" role="dialog" id="lavori_preparatori" >
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+				
+				<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_lavoriPreparatori');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_lavoriPreparatori">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">lavori preparatori</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="aggiornamenti_atto">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+				
+				<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_aggiornamentiAtto');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_aggiornamentiAtto">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">aggiornamenti all&#39;atto</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				 </div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="atti_aggiornati">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+				
+				<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_attiAggiornati');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_attiAggiornati">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">atti aggiornati</h4>
+	     			</div>
+
+				    <div class="modal-body">
+					
+				   	</div>
+				   	
+				</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="circolari">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_circolari');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_circolari">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">atti correlati</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				</div>
+			
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="rubriche">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+			     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+						<a  target="_blank" onclick="printModal('rubrichePrint');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+								<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+						</a>
+					</div>
+					
+					<div id="rubrichePrint">
+			     		<div class="modal-header">
+			       			<h4 class="modal-title">indice dell&#39;atto</h4>
+		     			</div>
+	
+					    <div class="modal-body">
+	
+					   	</div>
+	
+					    <div class="modal-footer">
+						    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+					    </div>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="aggiornamenti_struttura">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_aggiornamentiStruttura');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_aggiornamentiStruttura">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">aggiornamenti alla struttura</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="aggiornamenti_titolo">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+				
+				<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_aggiornamentiTitolo');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_aggiornamentiTitolo">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">aggiornamenti al titolo</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				  </div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="relazioni">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_relazioni');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_relazioni">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">relazioni</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="note_atto">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_noteAtto');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_noteAtto">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">note atto</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				 </div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="collegamento_permanente">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     		<div class="modal-header">
+		       			<h4 class="modal-title">collegamento permanente</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="guida_linea">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     		<div class="modal-header">
+		       			<h2 class="modal-title">guida in linea</h2>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="aggiornamenti_articolo">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     		<div class="modal-header">
+		       			<h4 class="modal-title">Aggiornamenti all'articolo</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+		
+		<div class="modal" tabindex="-1" role="dialog" id="atti_parlamentari">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_attiParlamentari');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_attiParlamentari">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">atti parlamentari</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+		
+
+		<div class="modal" tabindex="-1" role="dialog" id="decreti_legislativi">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_decretiLegislativi');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_decretiLegislativi">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">atti attuativi</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+		
+
+
+		
+
+
+ 	<form action="#" id="formConTabID" method="GET"><input type="hidden" name="tabID" id="tabID" /><input type="hidden" name="title" /></form>
+	
+
+<script src="/js/init.js" ></script>
+<script src="/js/bootstrap-italia.bundle.min.js" ></script>
+<script src="/js/bootstrap3-typeahead.min.js"></script>
+
+<script src="/js/properties.js"></script>
+
+<script  src="/js/printThis.js"></script>
+
+<script  src="/js/normattiva_v20.js"></script>
+<script  src="/tempJs/functions.js"></script>
+<script  src="/tempJs/main.js"></script>
+
+
+<script  src="/js/d3.v7.min.js"></script>
+<script  src="/js/widget_aree_tematiche.js"></script>
+
+<!-- MappaItalia -->
+<script  src="/js/plugins/raphael/raphael-min.js"></script>
+
+<!-- Adobe Analytics -->
+<!-- https://assets.adobedtm.com/1aaba0661858/5a4e0f1d65ae/launch-5b3caf828063.min.js -->
+<!-- <script src="https://assets.adobedtm.com/1aaba0661858/5a4e0f1d65ae/launch-5b3caf828063.min.js" async></script> -->
+<script src="/js/breadcrumb.js" ></script>
+
+<script>
+  // Configurazione GA4 con Modalità Debug
+  window.GA4_CONFIG = {
+    'www.collaudo7.beta.normattiva.it': {
+      enabled: true,
+      trackingId: 'G-6WN36CFJ0Z'
+    },
+    'www2.collaudo7.beta.normattiva.it': {
+      enabled: true,
+      trackingId: 'G-6WN36CFJ0Z'
+    },
+    'www.normattiva.it': {
+        enabled: true,
+        trackingId: 'G-4B9PBGH0DJ'
+     },
+     debug: true // Impostare a true per abilitare i messaggi di debug
+  };
+  
+  // Caricamento differito di GA4
+  window.addEventListener('load', function() {
+    const domain = window.location.hostname;
+    const config = window.GA4_CONFIG[domain];
+    const debug = window.GA4_CONFIG.debug;
+    
+    if (config && config.enabled) {
+      if (debug) {
+        console.log('GA4 inizializzato per il dominio: '+ domain +' con ID di tracciamento: '+ config.trackingId);
+      }
+      
+      // Crea script GTM
+      const gtagScript = document.createElement('script');
+      gtagScript.async = true;
+	  gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=' + config.trackingId;
+      
+      // Crea script di configurazione
+      const configScript = document.createElement('script');
+		configScript.text = '' + 
+			'window.dataLayer = window.dataLayer || [];' +
+			'function gtag(){dataLayer.push(arguments);}' +
+			'gtag("js", new Date());' +
+			'gtag("config", "' + config.trackingId + '");';
+      
+      // Aggiunge gli script all'head del documento
+      document.head.appendChild(gtagScript);
+      document.head.appendChild(configScript);
+    } else {
+      // Mostra sempre un messaggio se non viene trovato un dominio corrispondente
+      console.warn('GA4 non inizializzato: Nessuna configurazione trovata per il dominio: ' + domain);
+    }
+  });
+</script>
+
+
+	</body>
+
+</html>

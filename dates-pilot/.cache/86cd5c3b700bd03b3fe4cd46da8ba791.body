@@ -1,0 +1,2127 @@
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+
+<html class="no-js" lang="it">
+
+	<head>
+        <!-- Risorse JS & CSS Header -->
+        
+
+
+<!-- Meta tag -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+<meta name="keywords" content="nomattiva, pubblica, amministrazione, legge, decreto, poligrafico, uffici Poligrafico e Zecca dello Stato">
+<meta name="author" content="Istituto Poligrafico e Zecca dello Stato" />
+
+<!-- for avoid to be blocked the adobe analytics -->
+<!--
+  <meta http-equiv="Content-Security-Policy" content="script-src https://assets.adobedtm.com" /> 
+ -->
+
+
+ 
+<!-- Bootstrap Italia CSS -->
+<link href="/css/bootstrap-italia.min.css" rel="stylesheet">
+
+<!-- Bootstrap Italia custom CSS -->
+<!-- <link href="/css/compiled/bootstrap-italia-custom.min.css" rel="stylesheet"> -->
+
+<!-- App styles -->
+<link href="/css/main.css" rel="stylesheet">
+
+<!-- App styles -->
+<link href="/css/grafico.css" rel="stylesheet">
+
+<link href="/css/ipzs.css" rel="stylesheet">
+
+<link href="/css/widget_aree_tematiche.css" rel="stylesheet">
+
+<link rel="shortcut icon" href="/svg/LogoNormattiva2.svg" type="image/x-icon" />
+
+        <meta name="description" content="Norme in materia di promozione dell&#039;occupazione." />
+
+		<!-- Titolo della pagina -->
+		<title>LEGGE 24 giugno 1997, n. 196 - Normattiva</title>
+
+		
+
+
+
+
+
+
+
+
+	
+	
+	
+
+
+
+
+
+
+
+
+
+ 	        
+         
+         
+         
+         
+         
+     
+     
+    <!-- ELI legal resource -->
+	<meta about="na:id/1997/07/04/097G0227/29/12/1999" typeof="eli:LegalResource" />
+	<!-- ELI legal expression -->
+	<meta about="na:id/1997/07/04/097G0227/29/12/1999/ita" typeof="eli:LegalExpression" />
+	<!-- ELI realizes legalexpr to legalrsc -->
+	<meta about="na:id/1997/07/04/097G0227/29/12/1999/ita" property="eli:realizes" resource="na:id/1997/07/04/097G0227/29/12/1999" /> 
+	<!-- ELI title -->
+	<meta about="na:id/1997/07/04/097G0227/29/12/1999" property="eli:title" content="Norme in materia di promozione dell&#039;occupazione." xml:lang="it" lang="it" datatype="xsd:string" />
+	<!-- ELI version -->
+	<meta about="na:id/1997/07/04/097G0227/29/12/1999" property="eli:version" resource="gu:tables/versions#"/>
+	<!-- ELI format -->
+	<meta about="na:id/1997/07/04/097G0227/29/12/1999/ita/html" typeof="eli:Format" />
+	<!-- ELI is_embodied_by legalexpr to format  -->
+	<meta about="na:id/1997/07/04/097G0227/29/12/1999/ita" property="eli:is_embodied_by" resource="na:id/1997/07/04/097G0227/29/12/1999/ita/html" />
+	<!-- ELI uri_schema -->
+	<meta about="na:id/1997/07/04/097G0227/29/12/1999" property="eli:uri_schema" content="http://www.normattiva.it/eli/id/{yyyy}/{mm}/{dd}/{codiceRedazionale}/{tipoVersione}"/> 
+	<!-- ELI id_local -->
+	<meta about="na:id/1997/07/04/097G0227/29/12/1999" property="eli:id_local" content="097G0227" />
+	<!-- ELI type_document -->
+	<meta about="na:id/1997/07/04/097G0227/29/12/1999" property="eli:type_document" resource="gu:tables/resource-type#LEGGE"/>
+	
+	
+	
+	
+	<meta about="na:id/1997/07/04/097G0227/29/12/1999" property="eli:date_document" content="1997-06-24" datatype="xsd:date" />
+	
+	
+	<meta about="na:id/1997/07/04/097G0227/29/12/1999/ita" property="eli:language" resource="http://publications.europa.eu/resource/authority/language/ITA" />
+	<meta about="na:id/1997/07/04/097G0227/29/12/1999/ita" property="eli:publisher_agent" resource="http://www.ipzs.it" />
+	<meta about="na:id/1997/07/04/097G0227/29/12/1999/ita/html" property="eli:format" resource="http://www.iana.org/assignments/media-types/text/html" />
+    
+
+
+
+	</head>
+
+	<body>
+
+		
+
+
+
+
+
+      <div class="it-header-slim-wrapper d-print-none">
+      			<div class="container">
+      				<div class="row">
+      					<div class="col-12">
+      						<div class="it-header-slim-wrapper-content">
+      							<a class="navbar-brand" target="_blank" href="https://www.governo.it"> <img class="figure-img img-fluid rounded LogoImg mb-0 mr-1" alt="Logo Governo" src="/svg/logo-gov.svg" style="width:35px" > <strong>Presidenza del Consiglio dei Ministri</strong></a>
+      							<div class="header-slim-right-zone" style="z-index: 1500;">
+      								<div class="nav-item dropdown">
+      									<a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown" aria-expanded="false">
+      									
+      									
+      											
+      												<span>ITA</span>
+      											
+      											
+      										 <svg class="icon d-lg-block" style="fill:white">
+      	                    <use xlink:href="/svg/sprite.svg#it-expand" ></use>
+      	                  </svg>
+      	                </a>
+      	                <div class="dropdown-menu">
+      	                  <div class="row">
+      	                    <div class="col-12">
+      	                      <div class="link-list-wrapper">
+      	                        <ul class="link-list">
+      	                          <li>
+      	                          	<a class="list-item" href="/?language=it"><span>ITA</span></a>
+      	                          </li>
+      	                          <li>
+      	                          	<a class="list-item" href="/?language=en"><span>ENG</span></a>
+      	                          </li>
+      	                        </ul>
+      	                      </div>
+      	                    </div>
+      	                  </div>
+      	                </div>
+      	              </div>
+      	            </div>
+      	          </div>
+      	        </div>
+      	      </div>
+      	    </div>
+      	  </div>
+     <div class="it-header-navbar-wrapper sticky-top " style="background-color:#0066cc;">
+         <div class="container">
+             <div class="row">
+                 <div class="col-12 d-flex justify-content-between align-items-center">
+                     <div class="d-flex align-items-center col-lg-2">
+                         <a href="/">
+                             <figure class="figure w-100 mb-0">
+                                 <img class="figure-img img-fluid rounded mb-2 mt-3" alt="Logo Normattiva" src="/svg/Normattiva.svg">
+                             </figure>
+                             <div class="it-brand-text">
+                                 <h1 class="sr-only">Normattiva - Il portale della legge vigente</h1>
+                             </div>
+                         </a>
+                     </div>
+                     <div class="col-lg-10 pl-4">
+                     <nav class="navbar navbar-expand-lg has-megamenu d-flex justify-content-end " aria-label="Navigazione principale">
+                         <button class="custom-navbar-toggler " type="button" aria-controls="nav10" aria-expanded="false" aria-label="Toggle navigation" data-target="#nav10">
+                             <svg class="icon icon-lg" style="fill:#white">
+                                 <use xlink:href="/svg/sprite.svg#it-burger"></use>
+                             </svg>
+                         </button>
+                         <div class="navbar-collapsable pl-5" style="z-index: 1500;" id="nav10">
+                             <div class="overlay"></div>
+                             <div class="close-div sr-only">
+                                 <button class="btn close-menu" type="button"><span class="it-close"></span>close</button>
+                             </div>
+                             <div class="menu-wrapper">
+                                 <ul class="navbar-nav">
+                                     <li class="nav-item pl-2">
+                                         <a class="nav-link" href="/">
+                                             <span>Home</span><span class="sr-only">current</span>
+                                         </a>
+                                     </li>
+                                     <!-- MEGAMENU PROGETTO -->
+                                     <li class="nav-item dropdown pl-2">
+                                         <a class="nav-link btn-dropdown dropdown-toggle" href="#" data-toggle="dropdown" aria-expanded="false">
+                                             <span>Il progetto</span>
+                                             <svg class="icon-expand icon icon-sm">
+                                                 <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                             </svg>
+                                         </a>
+                                         <div class="dropdown-menu shadow border-right border-bottom border-left" id="dropdownProgetto">
+                                             <div class="link-list-wrapper">
+                                                 <ul class="link-list">
+                                                     <li><a class="list-item mb-2" href="/staticPage/progettoObiettivo"><span>L&#39;obiettivo</span></a></li>
+                                                     <li><a class="list-item" href="/staticPage/progettoCoordinamento"><span>Il coordinamento delle iniziative pubbliche</span></a></li>
+                                                     <li><a class="list-item mb-2" href="/staticPage/progettoCaratteri"><span>I caratteri qualificanti del progetto</span></a></li>
+                                                     <li><a class="list-item mb-2" href="/staticPage/progettoObiettiviRaggiunti"><span>Obiettivi Raggiunti</span></a></li>
+                                                     <li><a class="list-item mb-2" href="/staticPage/progettoObiettiviFuturi"><span>Obiettivi Futuri</span></a></li>
+                                                 </ul>
+                                             </div>
+                                         </div>
+                                     </li>
+                                     <!-- MEGAMENU PROGETTO -->
+                                     <!-- MEGAMENU RICERCA NEI DOCUMENTI -->
+                                     <li class="nav-item dropdown pl-2">
+                                         <a class="nav-link btn-dropdown dropdown-toggle" href="/staticPage/ricercaNeiDocumenti" data-toggle="dropdown" aria-expanded="false">
+                                             <span>Collegamenti veloci</span>
+                                             <svg class="icon-expand icon icon-sm">
+                                                 <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                             </svg>
+                                         </a>
+                                         <div class="dropdown-menu shadow border-right border-bottom border-left" id="dropdownUtilita">
+                                             <div class="link-list-wrapper">
+                                                 <ul class="link-list">
+                                                     <li><a class="list-item mb-2" href="/staticPage/codici"><span>Costituzione e Codici</span></a></li>
+                                                     <li><a class="list-item mb-2" href="/ricerca/elencoPerData"><span>Elenco atti per data di emanazione</span></a></li>
+                                                     <li><a class="list-item mb-2" href="/staticPage/leggi_approvate"><span>Leggi approvate in attesa di pubblicazione</span></a></li>
+                                                     <li><a class="list-item" href="/staticPage/gazzetta"><span>Gazzetta Ufficiale</span></a></li>
+                                                 </ul>
+                                             </div>
+                                         </div>
+                                     </li>
+                                     <!-- MEGAMENU RICERCA NEI DOCUMENTI -->
+                                     
+                                     
+                                     <li class="nav-item dropdown pl-2">
+                                         <a class="nav-link btn-dropdown dropdown-toggle"  data-toggle="dropdown" aria-expanded="false">
+                                             <span>Open Data</span>
+                                             <svg class="icon-expand icon icon-sm">
+                                                 <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                             </svg>
+                                         </a>
+                                         <div class="dropdown-menu shadow border-right border-bottom border-left" id="dropdownMFR">
+                                             <div class="link-list-wrapper">
+                                                 <ul class="link-list">
+                                                     <li><a class="list-item mb-2" target="_blank" href="https://dati.normattiva.it"><span class="mr-0">dati.normattiva.it</span><svg class="icon my-0"><use xlink:href="/svg/sprite.svg#it-external-link"></use></svg></a></li>
+                                                 </ul>
+                                             </div>
+                                         </div>
+                                     </li>
+                                     
+                                     
+                                     <!-- MEGAMENU MFR -->
+                                     <li class="nav-item dropdown pl-2">
+                                         <a class="nav-link btn-dropdown dropdown-toggle" href="/staticPage/ricercaNeiDocumenti" data-toggle="dropdown" aria-expanded="false">
+                                             <span>Legislazione Regionale</span>
+                                             <svg class="icon-expand icon icon-sm">
+                                                 <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                             </svg>
+                                         </a>
+                                         <div class="dropdown-menu shadow border-right border-bottom border-left" id="dropdownMFR">
+                                             <div class="link-list-wrapper">
+                                                 <ul class="link-list">
+                                                     <li><a class="list-item mb-2" target="_blank" href="https://www.normattiva.it/mfr/"><span class="mr-0">Motore federato regionale</span><svg class="icon my-0"><use xlink:href="/svg/sprite.svg#it-external-link"></use></svg></a></li>
+                                                     <li><a class="list-item" href="/legislazioneRegionale"><span>Banche dati giuridiche regionali</span></a></li>
+                                                 </ul>
+                                             </div>
+                                         </div>
+                                     </li>
+                                     
+
+                                     
+                                     <!-- MEGAMENU MFR -->
+                                     <!-- MEGAMENU GUIDA ALL USO -->
+                                     <li class="nav-item dropdown pl-2">
+                                         <a class="nav-link btn-dropdown dropdown-toggle" href="#" data-toggle="dropdown" aria-expanded="false">
+                                             <span>Guida all&#39;uso</span>
+                                             <svg class="icon-expand icon icon-sm">
+                                                 <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                             </svg>
+                                         </a>
+                                         <div class="dropdown-menu shadow border-right border-bottom border-left" id="dropdownGuida">
+                                             <div class="link-list-wrapper">
+                                                 <ul class="link-list">
+                                                     <li><a class="list-item mb-2" href="/staticPage/guidaAllUso_Normattiva"><span>Normattiva </span></a></li>
+                                                     <li><a class="list-item mb-2" href="/staticPage/guidaAllUso_Regioni"><span>Normattiva regioni</span></a></li>
+                                                     <li><a class="list-item mb-2" target="blank" href="https://form.agid.gov.it/view/a2fb2081-2963-4daf-8044-03950a7e2fd0/"><span>Dichiarazione di accessibilità</span></a></li>
+                                                     <li><a class="list-item" href="/staticPage/faq"><span>FAQ</span></a></li>
+                                                     <li><a class="list-item mb-2" href="/staticPage/utilita"><span>Utilità</span></a></li>
+                                                 </ul>
+                                             </div>
+                                         </div>
+                                     </li>
+                                     <!-- MEGAMENU GUIDA ALL USO -->
+                                     <!-- MEGAMENU UTILITA -->
+                                 </ul>
+                             </div>
+                         </div>
+                     </nav>
+                     </div>
+                 </div>
+             </div>
+         </div>
+     </div>
+
+
+   </div>
+   
+      
+      
+      
+   
+   
+      <div class="container" id="info-toast">
+         <div role="alert" aria-live="assertive" aria-atomic="true" class="toast" data-autohide="false" style="opacity:1;max-width:unset;">
+            <div class="toast-header">
+               <button type="button" class="ml-2 mb-1 close ml-auto" aria-label="Close" onclick="closeToast('info-toast')">
+               <span aria-hidden="true">&times;</span>
+               </button>
+            </div>
+            <div class="toast-body">
+               
+                  In caso di problemi di visualizzazione dell’atto clicca <a href="/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=1997-07-04&atto.codiceRedazionale=097G0227&tipoDettaglio=singolavigenza&qId=&classica=true&dataVigenza=29/12/1999&generaTabId=true&bloccoAggiornamentoBreadCrumb=true&title=lbl.dettaglioAtto&tabID=" class="list-item medium">
+                  qui
+                  </a>
+               
+               
+            </div>
+         </div>
+      </div>
+   
+   
+      
+         
+         
+            <div class="container-fluid pb-0">
+               <div class="container">
+                  <div class="row SerachSmall">
+                     <div class="col-12 col-sm-12 col-md-12 col-lg-10 col-xl-10 pt-0 mt-3 mb-2 d-print-none">
+                        <div class="w-100">
+                           <!--RICERCA FORM -->
+                           <form action="
+                           /ricerca/veloce/0
+                           " method="POST" accept-charset="UTF-8">
+                           <input type="hidden" name="tabID" />
+                           <input type="hidden" name="title" value="lbl.risultatoRicerca" />
+                           <div class="form-group mb-0">
+                              <div class="input-group bg-white">
+                                 <div class="input-group-prepend">
+                                    <div class="input-group-text">
+                                       <svg class="icon icon-sm icon-primary">
+                                          <use xlink:href="
+                                          /svg/sprite.svg#it-pencil
+                                          "></use>
+                                       </svg>
+                                    </div>
+                                 </div>
+                                 <label id="searchLabel" for="testoRicerca">
+                                    Ricerca semplice
+                                 </label>
+                                 <input type="text" class="form-control autocomplete bg-transparent" data-provide="typeahead" autocomplete="off" aria-labelledby="searchLabel" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" dir="auto" id="testoRicerca" name="testoRicerca" value="">
+                                 <div class="input-group-append">
+                                    <button class="btn btn-primary btn-xs" type="submit" id="button-3" style="z-index: 0;" >
+                                       <span class="sr-only">cerca</span>
+                                       <svg class="icon icon-white">
+                                          <use xlink:href="
+                                          /svg/sprite.svg#it-search
+                                          "></use>
+                                       </svg>
+                                    </button>
+                                 </div>
+                              </div>
+                           </div>
+                           </form>
+                           <!--RICERCA FORM -->
+                        </div>
+                     </div>
+                     <div class="col-12 col-sm-12 col-md-12 col-lg-2 col-xl-2 pt-xl-3 pt-lg-3 ml-auto d-print-none text-right">
+                        <a class="btn btn-primary" href="
+                        /ricerca/avanzata
+                        ">
+                        Ricerca avanzata
+                        </a>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         
+      
+   
+     
+
+
+
+
+
+
+
+
+   
+
+
+
+
+
+
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+<div class="it-datepicker-wrapper d-none">
+	<div class="form-group">
+		<input class="form-control it-date-datepicker" id="date10" type="text" placeholder="inserisci la data in formato gg/mm/aaaa" >
+		<label for="date1">Date label</label>
+	</div>
+</div>
+
+
+
+ 
+
+	<div class="container-fluid ToolbarDettaglio pt-2">
+		<div class="container px-4 py-3" style="background: #EEEEEE;">
+	
+			<div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12">
+				<form id="command" action="/atto/caricaDettaglioAtto" method="POST">
+				<div class="form-row">
+					<div class="col-12 py-1 m-0">
+						<p style="margin-bottom: 0px;">stai visualizzando l'atto</p>
+					</div>
+					<div class="col-12 col-sm-12 col-md-12 col-lg-8 col-xl-8">
+	
+						<div class="py-2 px-1 clearfix" style="background: #fff;border-radius: 8px;">
+	
+<!-- 							<div class="custom-control custom-radio m-0 py-2 d-inline-block"> -->
+<!-- 							  <input type="radio" id="VisualizzaRadio1" name="customRadio" class="custom-control-input focus--mouse" -->
+
+<!-- 							    > -->
+
+<!-- 							</div> -->
+							
+							
+							
+											<a href="#" 
+												style="text-decoration: none;color: #000;" class="check-custom-button"
+												onclick="clickedVigenteAl()"
+											>
+								<span class="check-ico-attivo mr-1 vigenteAl"></span>vigente al
+								</a>
+							
+							
+							
+	
+							<div class="it-datepicker-wrapper d-inline-block">
+								<div class="form-group m-0">
+									<input name="dataVigenza" id="date1" type="text" class="form-control it-date-datepicker" value="29/12/1999" required="true" placeholder = "&nbsp">
+								</div>
+							</div>
+	
+							<button type="submit" class="btn btn-primary ml-1 d-inline-block float-right" style="width: unset;height: unset;padding: 10px 40px;">
+								<svg class="icon icon-white ml-1" style="width: 26px;">
+									<use xlink:href="/svg/sprite.svg#it-search"></use>
+									<span>Cerca</span>
+								</svg>
+							</button>
+	
+						</div>
+	
+					</div>
+	
+					<input type="hidden" name="tabID" />
+					<input type="hidden" name="bloccoAggiornamentoBreadCrumb" />
+					<input type="hidden" name="atto.dataPubblicazioneGazzetta" value="1997-07-04" />
+					<input type="hidden" name="atto.codiceRedazionale" value="097G0227" />
+					<input type="hidden" name="tipoDettaglio" value="singolavigenza" />
+					<input type="hidden" name="qId" value="" />
+	
+					<div class="col-6 col-sm-6 col-md-6 col-lg-2 col-xl-2 col-auto mr-auto mt-lg-0 mt-2">
+						<div class="py-2" style="background: #fff;border-radius: 8px;">
+							<div class="custom-control custom-radio m-0 py-2 text-center">
+
+									
+										
+										
+										 <!-- TODO: rimettere label lbl.dettaglio.atto.mostraAttoOriginario -->
+											<a href="/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=1997-07-04&atto.codiceRedazionale=097G0227&tipoDettaglio=originario&qId=" style="text-decoration: none;color: #000;" class="check-custom-button">
+											 <span class="check-ico mr-1 originario"></span>originario</a>
+										
+									
+
+							</div>
+						</div>
+	
+					</div>
+	
+					<div class="col-6 col-sm-6 col-md-6 col-lg-2 col-xl-2 col-auto ml-auto mt-lg-0 mt-2">
+						<div class="py-2" style="background: #fff;border-radius: 8px;">
+							<div class="custom-control custom-radio m-0 py-2 text-center">
+
+									
+										
+										
+											<a href="/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=1997-07-04&atto.codiceRedazionale=097G0227&tipoDettaglio=multivigenza&qId=" style="text-decoration: none;color: #000;" class="check-custom-button">
+											  <span class="check-ico mr-1 multivigente"></span>multivigente</a>
+										
+									
+							</div>
+						</div>
+					</div>
+	
+	
+	
+				</div>
+				</form>
+			</div>
+	
+	
+		</div>
+	</div>
+
+
+		<div class="container DettaglioPag mb-4">
+
+			<div class="row area_dettaglio">
+
+				
+
+
+
+
+
+
+
+
+<div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 box testa_atto my-3">
+
+	
+
+	<div id="titoloAtto" class="data_info text-center my-1"> <h2 style="font-size: 20px;font-weight: 300;" >
+
+		LEGGE
+
+		
+
+		 	
+
+			24
+			giugno
+			1997, n. 196
+
+		
+
+		
+
+
+		<!-- solo preprod spostato su sidebar_tools
+		
+
+			
+				
+				
+				
+				
+				
+			
+
+			
+
+				
+
+				
+					
+						- <span>ultimo aggiornamento all'atto: <a href="/atto/caricaDettaglioAttoUltimoAgg?atto.dataPubblicazioneGazzetta=1997-07-04&amp;atto.codiceRedazionale=097G0227&amp;atto.dataVigenza=2026-01-30" target="_blank">30/01/2026</a></span>
+					
+				
+
+			
+
+		 -->
+
+		</h2 >
+	</div>
+
+    <h3 style="font-size: 18px;font-weight: 300; margin-bottom: 15px;">  Norme in materia di promozione dell'occupazione.
+</h3>
+
+	<div class="note mb-3">
+
+		
+			<small class="text-muted">note:</small>
+			<span class="NoteEvidenza">
+				<mark>Entrata in vigore della legge: 19-7-1997</mark>
+			</span>
+		
+
+		
+			
+			<em>(Ultimo aggiornamento all&#39;atto pubblicato il 30/01/2026)</em>
+		
+	</div>
+
+	<div class="riferimento my-2">
+
+		
+		
+		
+		
+		
+		
+
+		
+			
+
+				
+
+				
+
+				
+					
+					
+					
+						
+						
+					
+					<span class="link_gazzetta">
+
+						
+						
+						
+							
+						
+						
+							
+						
+						
+						<a target="_blank" style="color:#0066cc; text-decoration:none;" href="https://www.gazzettaufficiale.it/eli/gu/1997/07/04/154/so/136/sg/pdf">(GU n.154 del 04-07-1997 - Suppl. Ordinario n. 136)</a>
+					</span>
+				
+
+			
+		
+
+
+ <!-- TODO: rimettere label lbl.dettaglio.atto.mostraAttoCompleto -->
+		<a href="/esporta/attoCompleto?atto.dataPubblicazioneGazzetta=1997-07-04&atto.codiceRedazionale=097G0227" class="float-right" target="blank">
+			visualizza atto intero
+		</a>
+		
+	</div>
+
+</div>
+
+
+				<div id="mySidebarLeft" class="col-12 col-sm-12 col-md-12 col-lg-3 col-xl-3 " style="width: 250px;">
+					<a href="javascript:void(0)" class="closebtn" onclick="closeNavLeft()">
+					  <svg class="icon">
+								<use xlink:href="/svg/sprite.svg#it-chevron-left"></use>
+					  </svg>nascondi
+				  	</a>
+					<div class = "box iframe_sx">
+						<?xml version="1.0" encoding="UTF-8" ?>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		
+		
+			
+
+			<div id="sx_dettaglio my-4">
+				
+					<div id="vigenti" class="mb-4">
+						<small>vigente al</small>
+						<span class="rosso">29/12/1999</span>
+					</div>
+				
+				<div id="albero">
+					
+
+					<!-- AGGIUNGERE TIPO RICERCA	 -->
+					<ul><li class="box_articoli"><span>Articoli</span></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=097G0227&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1997-07-04&art.progressivo=0&', this);" class="numero_articolo">1</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=097G0227&art.idArticolo=2&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1997-07-04&art.progressivo=0&', this);" class="numero_articolo">2</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=097G0227&art.idArticolo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1997-07-04&art.progressivo=0&', this);" class="numero_articolo">3</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=097G0227&art.idArticolo=4&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1997-07-04&art.progressivo=0&', this);" class="numero_articolo">4</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=097G0227&art.idArticolo=5&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1997-07-04&art.progressivo=0&', this);" class="numero_articolo">5</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=097G0227&art.idArticolo=6&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1997-07-04&art.progressivo=0&', this);" class="numero_articolo">6</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=097G0227&art.idArticolo=7&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1997-07-04&art.progressivo=0&', this);" class="numero_articolo">7</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=097G0227&art.idArticolo=8&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1997-07-04&art.progressivo=0&', this);" class="numero_articolo">8</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=2&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=097G0227&art.idArticolo=9&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1997-07-04&art.progressivo=0&', this);" class="numero_articolo">9</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=097G0227&art.idArticolo=10&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1997-07-04&art.progressivo=0&', this);" class="numero_articolo">10</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=097G0227&art.idArticolo=11&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1997-07-04&art.progressivo=0&', this);" class="numero_articolo">11</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=097G0227&art.idArticolo=12&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1997-07-04&art.progressivo=0&', this);" class="numero_articolo">12</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=2&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=097G0227&art.idArticolo=13&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1997-07-04&art.progressivo=0&', this);" class="numero_articolo">13</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=3&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=097G0227&art.idArticolo=14&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1997-07-04&art.progressivo=0&', this);" class="numero_articolo">14</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=097G0227&art.idArticolo=15&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1997-07-04&art.progressivo=0&', this);" class="numero_articolo">15</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=2&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=097G0227&art.idArticolo=16&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1997-07-04&art.progressivo=0&', this);" class="numero_articolo">16</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=2&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=097G0227&art.idArticolo=17&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1997-07-04&art.progressivo=0&', this);" class="numero_articolo">17</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=097G0227&art.idArticolo=18&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1997-07-04&art.progressivo=0&', this);" class="numero_articolo">18</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=097G0227&art.idArticolo=19&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1997-07-04&art.progressivo=0&', this);" class="numero_articolo">19</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=097G0227&art.idArticolo=20&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1997-07-04&art.progressivo=0&', this);" class="numero_articolo">20</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=097G0227&art.idArticolo=21&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1997-07-04&art.progressivo=0&', this);" class="numero_articolo">21</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=097G0227&art.idArticolo=22&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1997-07-04&art.progressivo=0&', this);" class="numero_articolo">22</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=2&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=097G0227&art.idArticolo=23&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1997-07-04&art.progressivo=0&', this);" class="numero_articolo">23</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=2&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=097G0227&art.idArticolo=24&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1997-07-04&art.progressivo=0&', this);" class="numero_articolo">24</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=097G0227&art.idArticolo=25&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1997-07-04&art.progressivo=0&', this);" class="numero_articolo">25</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=097G0227&art.idArticolo=26&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1997-07-04&art.progressivo=0&', this);" class="numero_articolo">26</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=097G0227&art.idArticolo=26&art.idSottoArticolo=2&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1997-07-04&art.progressivo=0&', this);" class="numero_articolo">26 bis</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=097G0227&art.idArticolo=27&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1997-07-04&art.progressivo=0&', this);" class="numero_articolo">27</a></li><li class="chiusura"><img src="/images/albero_atto/chiusura.jpg" title="Elemento grafico"/></li></ul>
+
+            		
+	            </div>
+	        </div>
+	    
+	
+
+	<!-- Modal -->
+	<div class="modal fade" tabindex="-1" role="dialog" id="modalSearchedWords">
+		<div class="modal-dialog" role="document">
+			<div class="modal-content">
+				<div class="modal-header">
+					<h2 class="modal-title">Parole cercate:
+					</h2>
+				</div>
+				<div class="modal-body">
+					<ul>
+						
+					</ul>
+					<p>Presente nei seguenti articoli</p>
+					<ul>
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+					</ul>
+					
+				</div>
+				<div class="modal-footer">
+					<button class="btn btn-primary btn-sm" data-dismiss="modal" type="button">chiudi</button>
+				</div>
+			</div>
+		</div>
+	</div>
+</html>
+
+					</div>
+				</div>
+
+				<div id = "testo" class="col-12 col-sm-12 col-md-12 col-lg-7 col-xl-7 box iframe_dx">
+					<?xml version="1.0" encoding="UTF-8" ?>
+
+
+
+
+
+
+
+
+
+
+
+<span style = "display : flow-root;">
+	<a id="openBtnLeft" class="openbtn" onclick="openNavLeft()" style="display: none;">
+		<svg class="icon">
+			<use xlink:href="/svg/sprite.svg#it-chevron-left"></use>
+		</svg>
+		Articoli
+	</a>
+	<a id="openBtnRight" class="openbtnRight" onclick="openNavRight()" style="display: none;">
+		Approfondimenti e Funzioni
+		<svg class="icon">
+			<use xlink:href="/svg/sprite.svg#it-chevron-right"></use>
+		</svg>
+	</a>
+</span>
+<div id = "containerTesto" style="overflow:auto;">
+
+	
+
+
+
+		<div id="testoNormalizzato">
+			<div class="d-flex justify-content-between px-5 my-2">
+				
+					
+					
+						<a></a>
+					
+				
+				
+					
+						<a href="javascript:"
+						onclick="showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=097G0227&art.idArticolo=2&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1997-07-04 00:00:00.0&art.progressivo=0&riferimenti=false&qId=&art.imUpdate=false')"
+						class="btn">
+							<u>articolo successivo</u>
+							<svg class="icon">
+								<use xlink:href="/svg/sprite.svg#it-chevron-right"></use>
+							</svg>
+						</a>
+					
+					
+				
+			</div>
+			<div class="vigore my-5">
+				
+					
+						
+							
+							<span>Testo in vigore dal:</span> <span id="artInizio"
+									class="rosso">&nbsp;19-7-1997
+							</span>
+							
+								
+								<span>
+									<span class="indent">al: <span id="artFine"
+										class="rosso">31-12-1999</span></span>
+								</span>
+							
+						
+						
+					
+				
+			</div>
+			<div>
+				
+			</div>
+
+						<!--
+
+			<p> flagTipoArticolo: 0</p>
+			<p> descrizione: 1</p>
+			<p> descrizioneConParte: </p>
+			<p> descrizioneCommiParte: </p>
+			<p> progressivo: 0</p>
+			<p> version: 1</p>
+			<p> tipoArticolo: DEFAULT</p>
+
+			 -->
+
+			<div>
+				
+
+				
+			</div>
+
+			
+
+				
+					
+					
+					
+					
+					
+					
+					
+				
+
+				<a href="#" class="btn btn-outline-primary mb-3" target="_parent"
+					data-href="/do/atto/vediAggiornamentiAllArticolo?art.dataPubblicazioneGazzetta=1997-07-04%2000:00:00.0&amp;art.codiceRedazionale=097G0227&amp;art.flagTipoArticolo=0&amp;art.idArticolo=1&amp;art.idSottoArticolo=1&amp;art.idSottoArticolo1=10&amp;art.versione=1" data-toggle="modal"
+					data-target="#aggiornamenti_articolo"
+					id="aggiornamenti_articolo_button">aggiornamenti all'articolo</a>
+
+			
+
+<!-- 	    IN ENTRAMBI I PRE, IL CONTENUTO VIENE MODIFICATO DINAMICAMENTE PER OGNI ARTICOLO TRAMITE AJAX -->
+
+
+
+				<div class="bodyTesto">
+<h2 class="preamble-title-akn">IL PRESIDENTE DELLA REPUBBLICA</h2>
+<h2 class="preamble-end-akn">PROMULGA</h2>
+<p class="formula-introduttiva"> la seguente legge:</p>
+<h2 class="article-num-akn" id="art_1">Art. 1</h2>
+<div class="article-heading-akn"> Contratto di fornitura di prestazioni<br>
+ di lavoro temporaneo</div>
+<div class="art-commi-div-akn">
+<div class="art-comma-div-akn">
+<span class="comma-num-akn">1. </span><span class="art_text_in_comma">Il contratto di fornitura di lavoro temporaneo &egrave; il contratto mediante il quale un'impresa di fornitura di lavoro temporaneo, di seguito denominata "impresa fornitrice", iscritta all'albo previsto dall'articolo 2, comma 1, pone uno o pi&ugrave; lavoratori, di seguito denominati "prestatori di lavoro temporaneo", da essa assunti con il contratto previsto dall'articolo 3, a disposizione di un'impresa che ne utilizzi la prestazione lavorativa, di seguito denominata "impresa utilizzatrice", per il soddisfacimento di esigenze di carattere temporaneo individuate ai sensi del comma 2.<br>
+
+</span>
+</div>
+<div class="art-comma-div-akn">
+<div>
+<div class="pointedList-first-akn">
+<span class="comma-num-akn">2. </span>Il contratto di fornitura di lavoro temporaneo pu&ograve; essere concluso:<br>
+
+</div>
+<div class="pointedList-rest-akn">a) nei casi previsti dai contratti collettivi nazionali della categoria di appartenenza dell'impresa utilizzatrice, stipulati dai sindacati comparativamente pi&ugrave; rappresentativi;</div>
+<div class="pointedList-rest-akn">b) nei casi di temporanea utilizzazione in qualifiche non previste dai normali assetti produttivi aziendali;</div>
+<div class="pointedList-rest-akn">c) nei casi di sostituzione dei lavoratori assenti, fatte salve le ipotesi di cui al comma 4.<br>
+
+</div>
+</div>
+</div>
+<div class="art-comma-div-akn">
+<span class="comma-num-akn">3. </span><span class="art_text_in_comma">Nei settori dell'agricoltura, privilegiando le attivit&agrave; rivolte allo sviluppo dell'agricoltura biologica, e dell'edilizia i contratti di fornitura di lavoro temporaneo potranno essere introdotti in via sperimentale previa intesa tra le organizzazioni sindacali dei lavoratori e dei datori di lavoro comparativamente pi&ugrave; rappresentative sul piano nazionale circa le aree e le modalit&agrave; della sperimentazione.<br>
+
+</span>
+</div>
+<div class="art-comma-div-akn">
+<div>
+<div class="pointedList-first-akn">
+<span class="comma-num-akn">4. </span>&Egrave; vietata la fornitura di lavoro temporaneo:<br>
+
+</div>
+<div class="pointedList-rest-akn">a) per le qualifiche di esiguo contenuto professionale, individuate come tali dai contratti collettivi nazionali della categoria di appartenenza dell'impresa utilizzatrice, stipulati dai sindacati comparativamente pi&ugrave; rappresentativi;</div>
+<div class="pointedList-rest-akn">b) per la sostituzione di lavoratori che esercitano il diritto di sciopero;</div>
+<div class="pointedList-rest-akn">c) presso unit&agrave; produttive nelle quali si sia proceduto, entro i dodici mesi precedenti, a licenziamenti collettivi che abbiano riguardato lavoratori adibiti alle mansioni cui si riferisce la fornitura, salvo che la fornitura avvenga per provvedere a sostituzione di lavoratori assenti con diritto alla conservazione del posto;</div>
+<div class="pointedList-rest-akn">d) presso unit&agrave; produttive nelle quali sia operante una sospensione dei rapporti o una riduzione dell'orario, con diritto al trattamento di integrazione salariale, che interessino lavoratori adibiti alle mansioni cui si riferisce la fornitura;</div>
+<div class="pointedList-rest-akn">e) a favore di imprese che non dimostrano alla Direzione provinciale del lavoro di aver effettuato la valutazione dei rischi ai sensi dell'<a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1994-09-19;626~art4" target="_blank">articolo 4 del decreto legislativo 19 settembre 1994, n. 626</a>, e successive modificazioni ed integrazioni;</div>
+<div class="pointedList-rest-akn">f) per le lavorazioni che richiedono sorveglianza medica speciale e per lavori particolarmente pericolosi individuati con decreto del Ministro del lavoro e della previdenza sociale da emanare entro sessanta giorni dalla data di entrata in vigore della presente legge.<br>
+
+</div>
+</div>
+</div>
+<div class="art-comma-div-akn">
+<div>
+<div class="pointedList-first-akn">
+<span class="comma-num-akn">5. </span>Il contratto di fornitura di lavoro temporaneo &egrave; stipulato in forma scritta e contiene i seguenti elementi:<br>
+
+</div>
+<div class="pointedList-rest-akn">a) il numero dei lavoratori richiesti;</div>
+<div class="pointedList-rest-akn">b) le mansioni alle quali saranno adibiti i lavoratori ed il loro inquadramento;</div>
+<div class="pointedList-rest-akn">c) il luogo, l'orario ed il trattamento economico e normativo delle prestazioni lavorative;</div>
+<div class="pointedList-rest-akn">d) assunzione da parte dell'impresa fornitrice dell'obbligazione del pagamento diretto al lavoratore del trattamento economico nonch&eacute; del versamento dei contributi previdenziali;</div>
+<div class="pointedList-rest-akn">e) assunzione dell'obbligo della impresa utilizzatrice di comunicare all'impresa fornitrice i trattamenti retributivi e previdenziali applicabili, nonch&eacute; le eventuali differenze maturate nel corso di ciascuna mensilit&agrave; o del minore periodo di durata del rapporto;</div>
+<div class="pointedList-rest-akn">f) assunzione dell'obbligo dell'impresa utilizzatrice di rimborsare all'impresa fornitrice gli oneri retributivi e previdenziali da questa effettivamente sostenuti in favore del prestatore di lavoro temporaneo;</div>
+<div class="pointedList-rest-akn">g) assunzione da parte dell'impresa utilizzatrice, in caso di inadempimento dell'impresa fornitrice, dell'obbligo del pagamento diretto al lavoratore del trattamento economico nonch&eacute; del versamento dei contributi previdenziali in favore del prestatore di lavoro temporaneo, fatto salvo il diritto di rivalsa verso l'impresa fornitrice;</div>
+<div class="pointedList-rest-akn">h) la data di inizio ed il termine del contratto per prestazioni di lavoro temporaneo;</div>
+<div class="pointedList-rest-akn">i) gli estremi dell'autorizzazione rilasciata all'impresa fornitrice.<br>
+
+</div>
+</div>
+</div>
+<div class="art-comma-div-akn">
+<span class="comma-num-akn">6. </span><span class="art_text_in_comma">&Egrave; nulla ogni clausola diretta a limitare, anche indirettamente, la facolt&agrave; dell'impresa utilizzatrice di assumere il lavoratore al termine del contratto per prestazioni di lavoro temporaneo di cui all'articolo 3.<br>
+
+</span>
+</div>
+<div class="art-comma-div-akn">
+<span class="comma-num-akn">7. </span><span class="art_text_in_comma">Copia del contratto di fornitura &egrave; trasmessa dall'impresa fornitrice alla Direzione provinciale del lavoro competente per territorio entro dieci giorni dalla stipulazione.<br>
+
+</span>
+</div>
+<div class="art-comma-div-akn">
+<span class="comma-num-akn">8. </span><span class="art_text_in_comma">I prestatori di lavoro temporaneo non possono superare la percentuale dei lavoratori, occupati dall'impresa utilizzatrice in forza di contratto a tempo indeterminato, stabilita dai contratti collettivi nazionali della categoria di appartenenza dell'impresa stessa, stipulati dai sindacati comparativamente pi&ugrave; rappresentativi.<br>
+
+</span>
+</div>
+</div>
+<div class="note-akn"> Avvertenza:<br>
+ Il testo delle note qui pubblicato &egrave; stato redatto ai sensi dell'art. 10, commi 2 e 3, del testo unico delle disposizioni sulla promulgazione delle leggi, sull'emanazione dei decreti del Presidente della Repubblica e sulle pubblicazioni ufficiali della Repubblica italiana, approvato con <a href="/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1985-12-28;1092" target="_blank">D.P.R. 28 dicembre 1985, n. 1092</a>, al solo fine di facilitare la lettura delle disposizioni di legge modificate o alle quali &egrave; operato il rinvio. Restano invariati il valore e l'efficacia degli atti legislativi qui trascritti.<br>
+ Nota all'art. 1, comma 4:<br>
+ - L'<a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1994-09-19;626~art4" target="_blank">art. 4 del decreto legislativo 19 settembre 1994, n. 626</a> (Attuazione delle <a href="http://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:31989L0391" target="_blank">direttive 89/391/CEE</a>, <a href="http://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:31989L0654" target="_blank">89/654/CEE</a>, <a href="http://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:31989L0655" target="_blank">89/655/CEE</a>, <a href="http://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:31989L0656" target="_blank">89/656/CEE</a>, <a href="http://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:31990L0269" target="_blank">90/269/CEE</a>, <a href="http://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:31990L0270" target="_blank">90/270/CEE</a>, <a href="http://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:31990L0394" target="_blank">90/394/CEE</a> e <a href="http://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:31990L0679" target="_blank">90/679/CEE</a> riguardanti il miglioramento della sicurezza e della salute dei lavoratori sul luogo di lavoro) cos&igrave; recita:<br>
+ "Art. 4 (Obblighi del datore di lavoro, del dirigente e del preposto). - 1. Il datore di lavoro, in relazione alla natura dell'attivit&agrave; dell'azienda ovvero dell'unit&agrave; produttiva, valuta, nella scelta delle attrezzature di lavoro e delle sostanze o dei preparati chimici impiegati, nonch&eacute; nella sistemazione dei luoghi di lavoro, i rischi per la sicurezza e per la salute dei lavoratori, ivi compresi quelli riguardanti gruppi di lavoratori esposti a rischi particolari.<br>
+ 2. All'esito della valutazione di cui al comma 1, il datore di lavoro elabora un documento contenente:<br>
+ a) una relazione sulla valutazione dei rischi per la sicurezza e la salute durante il lavoro, nella quale sono specificati i criteri adottati per la valutazione stessa;<br>
+ b) l'individuazione delle misure di prevenzione e di protezione e dei dispositivi di protezione individuale, conseguente alla valutazione di cui alla lettera a);<br>
+ c) il programma delle misure ritenute opportune per garantire il miglioramento nel tempo dei livelli di sicurezza.<br>
+ 3. Il documento &egrave; custodito presso l'azienda ovvero l'unit&agrave; produttiva.<br>
+ 4. Il datore di lavoro:<br>
+ a) designa il responsabile del servizio di prevenzione e protezione interno o esterno all'azienda secondo le regole di cui all'art. 8;<br>
+ b) designa gli addetti al servzio di prevenzione e protezione interno o esterno all'azienda secondo le regole di cui all'art. 8;<br>
+ c) nomina, nei casi previsti dall'art. 16, il medico competente.<br>
+ 5. Il datore di lavoro adotta le misure necessarie per la sicurezza e la salute dei lavoratori, e in particolare:<br>
+ a) designa preventivamente i lavoratori incaricati dell'attuazione delle misure di prevenzione incendi e lotta antincendio, di evacuazione dei lavoratori in caso di pericolo grave e immediato, di salvataggio, di pronto soccorso e, comunque, di gestione dell'emergenza;<br>
+ b) aggiorna le misure di prevenzione in relazione ai mutamenti organizzativi e produttivi che hanno rilevanza ai fini della salute e della sicurezza del lavoro, ovvero in relazione al grado di evoluzione della tecnica della prevenzione e della protezione;<br>
+ c) nell'affidare i compiti ai lavoratori tiene conto delle capacit&agrave; e delle condizioni degli stessi in rapporto alla loro salute e alla sicurezza;<br>
+ d) fornisce ai lavoratori i necessari e idonei dispositivi di protezione individuale, sentito il responsabile del servizio di prevenzione e protezione;<br>
+ e) prende le misure appropriate affinch&egrave; soltanto i lavoratori che hanno ricevuto adeguate istruzioni accedano alle zone che li espongono ad un rischio grave e specifico;<br>
+ f) richiede l'osservanza da parte dei singoli lavoratori delle norme vigenti, nonch&eacute; delle disposizioni aziendali in materia di sicurezza e di igiene del lavoro e di uso dei mezzi di protezione collettivi e dei dispositivi di protezione individuali messi a loro disposizione;<br>
+ g) richiede l'osservanza da parte del medico competente degli obblighi previsti dal presente decreto, informandolo sui processi e sui rischi connessi all'attivit&agrave; produttiva;<br>
+ h) adotta le misure per il controllo delle situazioni di rischio in caso di emergenza e d&agrave; istruzioni affinch&egrave; i lavoratori, in caso di pericolo grave, immediato ed inevitabile, abbandonino il posto di lavoro o la zona pericolosa;<br>
+ i) informa il pi&ugrave; presto possibile i lavoratori esposti al rischio di un pericolo grave e immediato circa il rischio stesso e le disposizioni prese o da prendere in materia di protezione;<br>
+ l) si astiene, salvo ecezioni debitamente motivate, dal richiedere ai lavoratori di riprendere la loro attivit&agrave; in una situazione di lavoro in cui persiste un pericolo grave e immediato;<br>
+ m) permette ai lavoratori di verificare, mediante il rappresentante per la sicurezza, l'applicazione delle misure di sicuzza e di protezione della salute e consente al rappresentante per la sicurezza di accedere alle informazioni ed alla documentazione aziendale di cui all'art. 19, comma 1, lettera e);<br>
+ n) prende appropriati provvedimenti per evitare che le misure tecniche adottate possano causare rischi per la sa- lute della popolazione o deteriorare l'ambiente esterno;<br>
+ o) tiene un registro nel quale sono annotati cronologicamente gli infortuni sul lavoro che comportano un'assenza dal lavoro di almeno un giorno. Nel registro sono annotati il nome, il cognome, la qualifica professionale dell'infortunato, le cause e le circostanze dell'infortunio, nonch&eacute; la data di abbandono e di ripresa del lavoro. Il registro &egrave; redatto conformemente al modello approvato con decreto del Ministero del lavoro e della previdenza sociale, sentita la commissione consultiva permanente, di cui all'<a href="/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1955-04-27;547~art393" target="_blank">art. 393 del decreto del Presidente della Repubblica 27 aprile 1955, n. 547</a>, e successive modifiche, ed &egrave; conservato sul luogo di lavoro, a disposizione dell'organo di vigilanza. Fino all'emanazione di tale decreto il registro &egrave; redatto in conformit&agrave; ai modelli gi&agrave; disciplinati dalle leggi vigenti;<br>
+ p) consulta il rappresentante per la sicurezza nei casi previsti dall'art. 19, comma 1, lettere b), c) e d);<br>
+ q) adotta le misure necessarie ai fini della prevenzione incendi e dell'evacuazione dei lavoratori, nonch&eacute; per il caso di pericolo grave e immediato. Tali misure devono essere adeguate alla natura dell'attivit&agrave;, alle dimensioni dell'azienda, ovvero dell'unit&agrave; produttiva, e al numero delle persone presenti.<br>
+ 6. Il datore di lavoro effettua la valutazione di cui al comma 1 ed elabora il documento di cui al comma 2 in collaborazione con il responsabile del servizio di prevenzione e protezione e con il medico competente nei casi in cui sia obbligatoria la sorveglianza sanitaria, previa consultazione del rappresentante per la sicurezza.<br>
+ 7. La valutazione di cui al comma 1 e il documento di cui al comma 2 sono rielaborati in occasione di modifiche del processo produttivo significative ai fini della sicurezza e della salute dei lavoratori.<br>
+ 8. Il datore di lavoro custodisce, presso l'azienda ovvero l'unit&agrave; produttiva, la cartella sanitaria e di rischio del lavoratore sottoposto a sorveglianza sanitaria, con salvaguardia del segreto professionale, e ne consegna copia al lavoratore stesso al momento della risoluzione del rapporto di lavoro, ovvero quando lo stesso ne fa richiesta.<br>
+ 9. Per le piccole e medie aziende, con uno o pi&ugrave; decreti da emanarsi entro il 31 marzo 1996 da parte dei Ministri del lavoro e della previdenza sociale, dell'industria, del commercio e dell'artigianato e della sanit&agrave;, sentita la commissione consultiva permanente per la prevenzione degli infortuni e per l'igiene del lavoro, in relazione alla natura dei rischi e alle dimensioni dell'azienda, sono def- inite procedure standardizzate per gli adempimenti documentali di cui al presente articolo. Tali disposizioni non si applicano alle attivit&agrave; industriali di cui all'<a href="/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1988-05-17;175~art1" target="_blank">art. 1 del decreto del Presidente della Repubblica 17 maggio 1988, n. 175</a>, e successive modifiche, soggette all'obbligo di dichiarazione o notifica ai sensi degli articoli 4 e 6 del decreto stesso, alle centrali termoelettriche, agli impianti e laboratori nucleari, alle aziende estrattive ed altre attivit&agrave; minerarie, alle aziende per la fabbricazione e il deposito separato di esplosivi, polveri e munizioni, e alle strutture di ricovero e cura sia pubbliche sia private.<br>
+ 10. Per le medesime aziende di cui al comma 9, primo periodo, con uno o pi&ugrave; decreti dei Ministri del lavoro e della previdenza sociale, dell'industria, del commercio e dell'artigianato e della sanit&agrave;, sentita la commissione consultiva permanente per la prevenzione degli infortuni e per l'igiene del lavoro, possono essere altres&igrave; definiti:<br>
+ a) i casi relativi a ipotesi di scarsa pericolosit&agrave; nei quali &egrave; possibile lo svolgimento diretto dei compiti di prevenzione e protezione in aziende ovvero unit&agrave; produttive che impiegano un numero di addetti superiore a quello indicato nell'allegato I;<br>
+ b) i casi in cui &egrave; possibile la riduzione a una sola volta all'anno della visita di cui all'art. 17, lettera h), degli ambienti di lavoro da parte del medico competente, ferma restando l'obbligatoriet&agrave; di visite ulteriori, allorch&eacute; si modificano le situazioni di rischio.<br>
+ 11. Fatta eccezione per le aziende indicate nella nota (1) dell'allegato I, il datore di lavoro delle aziende familiari, nonch&eacute; delle aziende che occupano fino a dieci addetti non &egrave; soggetto agli obblighi di cui ai commi 2 e 3, ma &egrave; tenuto comunque ad autocertificare per iscritto l'avvenuta effettuazione della valutazione dei rischi e l'adempimento degli obblighi ad essa collegati.<br>
+ L'autocertificazione deve essere inviata al rappresentante per la sicurezza. Sono in ogni caso soggette agli obblighi di cui ai commi 2 e 3 le aziende familiari nonch&eacute; le aziende che occupano fino a dieci addetti, soggette a particolari fattori di rischio, individuate nell'ambito di specifici settori produttivi con uno o pi&ugrave; decreti del Ministro del lavoro e della previdenza sociale, di concerto con i Ministri della sanit&agrave;, dell'industria, del commercio e dell'artigianato, delle risorse agricole alimentari e forestali e dell'interno, per quanto di rispettiva competenza.<br>
+ 12. Gli obblighi relativi agli interventi strutturali e di manutenzione necessri per assicurare, ai sensi del presente decreto, la sicurezza dei locali e degli edifici assegnati in uso a pubbliche amministrazioni o a pubblici uffici, ivi comprese le istituzioni scolastiche ed educative, restano a carico dell'amministrazione tenuta, per effetto di norme o convenzioni, alla loro fornitura e manutenzione. In tal caso gli obblighi previsti dal presente decreto, relativamente ai predetti interventi, si intendono assolti, da parte dei dirigenti o funzionari preposti agli uffici interessati, con la richiesta del loro adempimento all'amministrazione competente o al soggetto che ne ha l'obbligo giuridico".<br>
+
+</div>
+</div>
+
+			<div class="d-flex justify-content-between px-5 my-2">
+				
+					
+					
+						<a></a>
+					
+				
+				
+					
+						<a href="javascript:"
+						onclick="showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=097G0227&art.idArticolo=2&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1997-07-04 00:00:00.0&art.progressivo=0&riferimenti=false&qId=&art.imUpdate=false')"
+						class="btn">
+							<u>articolo successivo</u>
+							<svg class="icon">
+								<use xlink:href="/svg/sprite.svg#it-chevron-right"></use>
+							</svg>
+						</a>
+					
+					
+				
+			</div>
+		</div>
+		
+		
+		</div>
+				</div>
+
+				<div id="mySidebarRight" class="col-12 col-sm-12 col-md-12 col-lg-2 col-xl-2" style="width: 250px;">
+					<a href="javascript:void(0)" class="closebtn float-right" onclick="closeNavRight()">
+					nascondi
+						<svg class="icon">
+							<use xlink:href="/svg/sprite.svg#it-chevron-right"></use>
+						</svg>
+					</a>
+					<div class = "box SidebarTools">
+						
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+ 
+
+	
+ 
+<div class="sidebar-wrapper it-line-left-side py-1">
+	<div class="sidebar-linklist-wrapper">
+	
+	
+		<div class="link-list-wrapper">
+			<ul class="link-list">
+		        <li>
+		          <h3 class="no_toc">Approfondimenti</h3>
+		        </li>
+		        
+					
+						
+							
+							
+						
+						<li>
+							<a id="aggiornamenti_atto_button" data-href="/do/atto/vediAggiornamentiAllAtto?atto.dataPubblicazioneGazzetta=1997-07-04&amp;atto.codiceRedazionale=097G0227" data-toggle="modal" data-target="#aggiornamenti_atto" class="list-item medium">
+								aggiornamenti all&#39;atto
+							</a>
+						</li>
+					
+					
+				
+
+				
+					
+						
+							
+							
+							
+						
+						<li>
+							<a id="atti_aggiornati_button" data-href="/do/atto/vediAttiAggiornati/ALL?atto.dataPubblicazioneGazzetta=1997-07-04&amp;atto.codiceRedazionale=097G0227&amp;currentSearch=ricerca_avanzata_aggiornamenti" data-toggle="modal" data-target="#atti_aggiornati" class="list-item medium">
+								atti aggiornati
+							</a>
+						</li>
+					
+					
+				
+
+				
+					
+						
+							
+							
+							
+						
+						<li>
+							<a id="circolari_button" data-href="/do/atto/vediAttiCorrelati?atto.dataPubblicazioneGazzetta=1997-07-04&amp;atto.codiceRedazionale=097G0227&amp;currentSearch=ricerca_avanzata_aggiornamenti" data-toggle="modal" data-target="#circolari" class="list-item medium">
+								atti correlati
+							</a>
+						</li>
+					
+					
+				
+
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								note atto
+							</a>
+						</li>
+					
+				
+
+				
+					
+						
+							
+							
+						
+						<li>
+							<a id="lavori_preparatori_button" data-href="/do/atto/vediLavoriPreparatori?atto.dataPubblicazioneGazzetta=1997-07-04&amp;atto.codiceRedazionale=097G0227" data-toggle="modal" data-target="#lavori_preparatori" class="list-item medium">
+								lavori preparatori
+							</a>
+						</li>
+					
+					
+				
+
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								relazioni
+							</a>
+						</li>
+					
+				
+
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								aggiornamenti al titolo
+							</a>
+						</li>
+					
+				
+
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								aggiornamenti alla struttura
+							</a>
+						</li>
+					
+				
+				
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								atti parlamentari
+							</a>
+						</li>
+					
+				
+				
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								atti attuativi
+							</a>
+						</li>
+					
+				
+				
+			</ul>
+		</div>
+	</div>
+</div>
+
+
+
+<div class="sidebar-wrapper it-line-left-side py-1">
+	<div class="sidebar-linklist-wrapper">
+		<div class="link-list-wrapper">
+			<ul class="link-list">
+		        <li>
+		          <h3 class="no_toc">Funzioni </h3>
+		        </li>
+				<!--<li>
+					
+						
+						
+						
+					
+					<a href="/atto/vediMenuHTML?atto.dataPubblicazioneGazzetta=1997-07-04&amp;atto.codiceRedazionale=097G0227&amp;currentSearch=ricerca_avanzata_aggiornamenti" target="_blank" class="list-item medium">
+						atto completo
+					</a>
+				</li> -->
+
+				<li>
+					
+						
+						
+						
+					
+					<a href="/atto/vediMenuExport?atto.dataPubblicazioneGazzetta=1997-07-04&amp;atto.codiceRedazionale=097G0227&amp;currentSearch=" target="_blank" class="list-item medium">
+						esporta
+					</a>
+				</li>
+
+
+				<!-- AKN -->
+
+				<li>
+					
+						
+							
+							
+							
+
+							
+								 <!-- not empty -->
+									
+									
+								
+								
+							
+
+							<!-- 19991229 -->
+							
+						
+						<a href="/do/atto/caricaAKN?dataGU=19970704&amp;codiceRedaz=097G0227&amp;dataVigenza=19991229" target="_blank" class="list-item medium">
+							esporta in Akoma ntoso
+							<!--esporta-->
+						</a>
+						
+						
+					
+				</li>
+
+
+				
+					
+						
+						
+					
+					<li>
+						<a data-href="/do/atto/vediPermalink?atto.dataPubblicazioneGazzetta=1997-07-04&amp;atto.codiceRedazionale=097G0227" data-toggle="modal" data-target="#collegamento_permanente" id="collegamento_permanente_button" class="list-item medium">
+							collegamento permanente
+						</a>
+					</li>
+					<!-- <li>
+						<a href="/staticPage/guidaInLinea.html"Guida in linea id="guida_linea_button" class="list-item medium">
+							guida in linea
+						</a>
+					</li> -->
+				
+				
+					
+						
+							
+							
+						
+						<li>
+							<a id="rubriche_button" data-href="/atto/vediRubriche?atto.dataPubblicazioneGazzetta=1997-07-04&amp;atto.codiceRedazionale=097G0227" data-toggle="modal" data-target="#rubriche" class="list-item medium">
+								indice dell&#39;atto
+							</a>
+						</li>
+					
+					
+				
+				<!-- 
+				
+					<li>
+					
+						
+							
+							<a href="/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=1997-07-04&atto.codiceRedazionale=097G0227&tipoDettaglio=singolavigenza&qId=&classica=true" class="list-item medium">
+								visualizzazione classica
+							</a>
+						
+						
+					
+					</li>
+				
+				 -->
+			</ul>
+		</div>
+	</div>
+</div>
+
+					</div>
+				</div>
+
+			</div>
+
+		</div>
+
+		
+
+
+
+<footer class="it-footer">
+<div class="it-footer-main">
+  <div class="container-fluid it-footer-small-prints text-white">
+    <div class="container">
+      <div class="row align-items-center py-2">
+
+        <!-- Left Side: Logo and Text -->
+        <div class="col-lg-6 col-md-12 d-flex align-items-center">
+<!--           <div class="logo-container pt-2 pr-4"> -->
+
+<!--           </div> -->
+          <div class="text-container">
+               <span>Realizzazione e gestione</span>
+               <a class="list-item" href="https://www.ipzs.it" title="vai al link ISTITUTO POLIGRAFICO E ZECCA DELLO STATO" style="text-decoration: none; border-bottom: 0;">
+                <span class="fs-3"><strong> Istituto Poligrafico e Zecca dello Stato </strong></span>
+              </a>
+              </div>
+        </div>
+
+        <!-- Right Side: Contact Link -->
+        <div class="col-lg-6 col-md-12 d-flex justify-content-end align-items-center mt-3 mt-lg-0">
+          <a href="/staticPage/contatti" title="Vai alla pagina: Contatti" class="d-flex align-items-center" style="text-decoration: none; border-bottom: 0;">
+            <svg class="icon icon-white mr-2 icon-large">
+              <use xlink:href="/svg/sprite.svg#it-mail"></use>
+            </svg>
+            <div>
+              <strong><span class="fs-4 large-text">Contattaci</span></strong>
+            </div>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+  <!-- Linea tricolore italiana -->
+  <div class="tricolore-bar"></div>
+
+  <div class="container-fluid it-footer-main pt-3">
+    <div class="container">
+      <div class="row">
+
+        <!-- Sezione Normattiva -->
+
+        <div class="col-lg-3 col-md-6">
+          <h6 class="text-white pb-2 d-none d-md-block">Normattiva</h4>
+            <div class="border-bottom border-white d-md-none pt-4 mb-2">
+            <button class="btn btn-link text-white d-md-none w-100 text-left d-flex justify-content-between p-0"  style="text-decoration:none" type="button" data-toggle="collapse" data-target="#quickLinksNormattiva" aria-expanded="false" aria-controls="quickLinks">
+              <h6 class="text-white pb-2">Normattiva</h6>
+                  <svg class="icon" style="fill:white">
+                    <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                 </svg>
+            </button>
+            </div>
+            <div class="collapse d-md-block" id="quickLinksNormattiva">
+          <ul class="footer-list list-unstyled">
+            <li><a href="/showArchivioNews">Archivio news</a></li>
+            <li><a href="/staticPage/progetto">Il progetto</a></li>
+            <li><a href="/staticPage/guidaAllUso">Guida all&#39;uso</a></li>
+            <li><a href="/staticPage/ricercaNeiDocumenti">Collegamenti veloci</a></li>
+            <li><a href="/ricerca/avanzata">Ricerca avanzata</a></li>
+          </ul>
+        </div>
+        </div>
+
+        <!-- Sezione Collegamenti veloci -->
+        <div class="col-lg-3 col-md-6">
+                    <h6 class="text-white pb-2 d-none d-md-block">Collegamenti veloci</h6>
+                    <div class="border-bottom border-white d-md-none  pt-4 mb-2">
+                    <button class="btn btn-link text-white  w-100 text-left d-flex justify-content-between p-0"  style="text-decoration:none" type="button" data-toggle="collapse" data-target="#quickLinks" aria-expanded="false" aria-controls="quickLinks">
+                         <h6 class="text-white pb-2">Collegamenti veloci</h6>
+                        <svg class="icon" style="fill:white">
+                            <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                        </svg>
+                    </button>
+                   </div>
+                    <div class="collapse d-md-block" id="quickLinks">
+                        <ul class="footer-list list-unstyled">
+                            <li><a href="/staticPage/codici">Costituzione e Codici</a></li>
+                            <li><a href="/ricerca/elencoPerData">Elenco atti per data di emanazione</a></li>
+                            <li><a href="/staticPage/gazzetta">Gazzetta Ufficiale</a></li>
+                            <li><a href="/legislazioneRegionale">Motore federato regionale</a></li>
+                            <li><a href="/staticPage/leggi_approvate">Leggi approvate in attesa di pubblicazione</a></li>
+                            <li><a href="/staticPage/utilita">Utilità</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+        <!-- Sezione Con il contributo di -->
+        <div class="col-lg-3 col-md-6">
+         <h6 class="text-white pb-2 d-none d-md-block">Con il contributo di</h6>
+        <div class="border-bottom border-white d-md-none  pt-4 mb-2">
+             <button class="btn btn-link text-white  w-100 text-left d-flex justify-content-between p-0"  style="text-decoration:none" type="button" data-toggle="collapse" data-target="#quickLinksContributo" aria-expanded="false" aria-controls="quickLinks">
+                <h6 class="text-white pb-2">Con il contributo di</h6>
+                <svg class="icon" style="fill:white">
+                                            <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                        </svg>
+             </button>
+         </div>
+         <div class="collapse d-md-block" id="quickLinksContributo">
+              <ul class="footer-list list-unstyled">
+                <li><a href="https://www.governo.it/" target="_blank" class="text-white">Presidenza del Consiglio dei Ministri</a></li>
+                <li><a href="https://www.camera.it/" target="_blank" class="text-white">Camera dei Deputati</a></li>
+                <li><a href="https://www.senato.it/home" target="_blank" class="text-white">Senato della Repubblica</a></li>
+              </ul>
+          </div>
+        </div>
+
+        <!-- Sezione In collaborazione con -->
+        <div class="col-lg-3 col-md-6">
+         <h6 class="text-white pb-2 d-none d-md-block">In collaborazione con</h6>
+        <div class="border-bottom border-white d-md-none  pt-4 mb-2">
+            <button class="btn btn-link text-white  w-100 text-left d-flex justify-content-between p-0"  style="text-decoration:none" type="button" data-toggle="collapse" data-target="#quickLinksCollaborazione" aria-expanded="false" aria-controls="quickLinks">
+                <h6 class="text-white pb-2">In collaborazione con</h6>
+                <svg class="icon" style="fill:white">
+                                            <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                        </svg>
+            </button>
+        </div>
+            <div class="collapse d-md-block" id="quickLinksCollaborazione">
+                  <ul class="footer-list list-unstyled">
+                    <li><a href="https://www.cortedicassazione.it" class="text-white">Corte Suprema di Cassazione</a></li>
+                    <li><a href="https://www.agid.gov.it/" class="text-white">Agenzia per l’Italia digitale e Presidenza del Consiglio dei Ministri</a></li>
+                  </ul>
+            </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container-fluid it-footer-small-prints  text-white pt-3">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-8 ">
+          <ul class="footer-list list-inline">
+<!--                <li class="list-inline-item d-block d-md-inline"> -->
+
+
+<!--                                       </a> -->
+<!--                                   </li> -->
+                                  <li class="list-inline-item d-block d-md-inline">
+                                      <a href="/staticPage/privacy_policy" class="text-white bold-text">
+                                          Privacy e Cookie policy
+                                      </a>
+                                  </li>
+                                  <li class="list-inline-item d-block d-md-inline">
+                                      <a href="/staticPage/legal" class="text-white bold-text">
+                                          Note legali
+                                      </a>
+                                  </li>
+                                  <li class="list-inline-item d-block d-md-inline">
+                                      <a href="/mappa" class="text-white bold-text">
+                                          Mappa del sito
+                                      </a>
+                                  </li>
+                                  <li class="list-inline-item d-block d-md-inline">
+                                      <a href="/staticPage/faq" class="text-white bold-text">
+                                          FAQ
+                                      </a>
+                                  </li>
+                                  <li class="list-inline-item d-block d-md-inline">
+                                      <a href="https://form.agid.gov.it/view/a2fb2081-2963-4daf-8044-03950a7e2fd0/" target="_blank" class="text-white bold-text">
+                                          Dichiarazione di accessibilità
+                                      </a>
+                                  </li>
+                                  <li class="list-inline-item d-block d-md-inline">
+         								<a href="https://dati.normattiva.it/" target="_blank" class="text-white bold-text">dati.normattiva.it</a>
+                                  </li>
+               </ul>
+          </ul>
+        </div>
+        <div class="col-md-4 text-right">
+          <small class="text-white">Portale Normattiva, Versione 2.4.5</small>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <div class="d-flex align-items-center">
+  	<a href="#" aria-hidden="true" data-attribute="back-to-top" class="back-to-top shadow">
+      <span class="sr-only text-white">torna su</span>
+      <svg class="icon icon-light"><use xlink:href="/svg/sprite.svg#it-arrow-up"></use></svg>
+  	</a>
+  </div>
+</footer>
+
+		
+
+
+
+
+
+
+
+
+
+
+		<div class="modal" tabindex="-1" role="dialog" id="lavori_preparatori" >
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+				
+				<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_lavoriPreparatori');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_lavoriPreparatori">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">lavori preparatori</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="aggiornamenti_atto">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+				
+				<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_aggiornamentiAtto');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_aggiornamentiAtto">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">aggiornamenti all&#39;atto</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				 </div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="atti_aggiornati">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+				
+				<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_attiAggiornati');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_attiAggiornati">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">atti aggiornati</h4>
+	     			</div>
+
+				    <div class="modal-body">
+					
+				   	</div>
+				   	
+				</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="circolari">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_circolari');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_circolari">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">atti correlati</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				</div>
+			
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="rubriche">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+			     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+						<a  target="_blank" onclick="printModal('rubrichePrint');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+								<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+						</a>
+					</div>
+					
+					<div id="rubrichePrint">
+			     		<div class="modal-header">
+			       			<h4 class="modal-title">indice dell&#39;atto</h4>
+		     			</div>
+	
+					    <div class="modal-body">
+	
+					   	</div>
+	
+					    <div class="modal-footer">
+						    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+					    </div>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="aggiornamenti_struttura">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_aggiornamentiStruttura');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_aggiornamentiStruttura">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">aggiornamenti alla struttura</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="aggiornamenti_titolo">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+				
+				<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_aggiornamentiTitolo');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_aggiornamentiTitolo">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">aggiornamenti al titolo</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				  </div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="relazioni">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_relazioni');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_relazioni">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">relazioni</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="note_atto">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_noteAtto');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_noteAtto">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">note atto</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				 </div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="collegamento_permanente">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     		<div class="modal-header">
+		       			<h4 class="modal-title">collegamento permanente</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="guida_linea">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     		<div class="modal-header">
+		       			<h2 class="modal-title">guida in linea</h2>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="aggiornamenti_articolo">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     		<div class="modal-header">
+		       			<h4 class="modal-title">Aggiornamenti all'articolo</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+		
+		<div class="modal" tabindex="-1" role="dialog" id="atti_parlamentari">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_attiParlamentari');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_attiParlamentari">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">atti parlamentari</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+		
+
+		<div class="modal" tabindex="-1" role="dialog" id="decreti_legislativi">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_decretiLegislativi');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_decretiLegislativi">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">atti attuativi</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+		
+
+
+		
+
+
+ 	<form action="#" id="formConTabID" method="GET"><input type="hidden" name="tabID" id="tabID" /><input type="hidden" name="title" /></form>
+	
+
+<script src="/js/init.js" ></script>
+<script src="/js/bootstrap-italia.bundle.min.js" ></script>
+<script src="/js/bootstrap3-typeahead.min.js"></script>
+
+<script src="/js/properties.js"></script>
+
+<script  src="/js/printThis.js"></script>
+
+<script  src="/js/normattiva_v20.js"></script>
+<script  src="/tempJs/functions.js"></script>
+<script  src="/tempJs/main.js"></script>
+
+
+<script  src="/js/d3.v7.min.js"></script>
+<script  src="/js/widget_aree_tematiche.js"></script>
+
+<!-- MappaItalia -->
+<script  src="/js/plugins/raphael/raphael-min.js"></script>
+
+<!-- Adobe Analytics -->
+<!-- https://assets.adobedtm.com/1aaba0661858/5a4e0f1d65ae/launch-5b3caf828063.min.js -->
+<!-- <script src="https://assets.adobedtm.com/1aaba0661858/5a4e0f1d65ae/launch-5b3caf828063.min.js" async></script> -->
+<script src="/js/breadcrumb.js" ></script>
+
+<script>
+  // Configurazione GA4 con Modalità Debug
+  window.GA4_CONFIG = {
+    'www.collaudo7.beta.normattiva.it': {
+      enabled: true,
+      trackingId: 'G-6WN36CFJ0Z'
+    },
+    'www2.collaudo7.beta.normattiva.it': {
+      enabled: true,
+      trackingId: 'G-6WN36CFJ0Z'
+    },
+    'www.normattiva.it': {
+        enabled: true,
+        trackingId: 'G-4B9PBGH0DJ'
+     },
+     debug: true // Impostare a true per abilitare i messaggi di debug
+  };
+  
+  // Caricamento differito di GA4
+  window.addEventListener('load', function() {
+    const domain = window.location.hostname;
+    const config = window.GA4_CONFIG[domain];
+    const debug = window.GA4_CONFIG.debug;
+    
+    if (config && config.enabled) {
+      if (debug) {
+        console.log('GA4 inizializzato per il dominio: '+ domain +' con ID di tracciamento: '+ config.trackingId);
+      }
+      
+      // Crea script GTM
+      const gtagScript = document.createElement('script');
+      gtagScript.async = true;
+	  gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=' + config.trackingId;
+      
+      // Crea script di configurazione
+      const configScript = document.createElement('script');
+		configScript.text = '' + 
+			'window.dataLayer = window.dataLayer || [];' +
+			'function gtag(){dataLayer.push(arguments);}' +
+			'gtag("js", new Date());' +
+			'gtag("config", "' + config.trackingId + '");';
+      
+      // Aggiunge gli script all'head del documento
+      document.head.appendChild(gtagScript);
+      document.head.appendChild(configScript);
+    } else {
+      // Mostra sempre un messaggio se non viene trovato un dominio corrispondente
+      console.warn('GA4 non inizializzato: Nessuna configurazione trovata per il dominio: ' + domain);
+    }
+  });
+</script>
+
+
+	</body>
+
+</html>

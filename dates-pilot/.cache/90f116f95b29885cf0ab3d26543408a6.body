@@ -1,0 +1,2558 @@
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+
+<html class="no-js" lang="it">
+
+	<head>
+        <!-- Risorse JS & CSS Header -->
+        
+
+
+<!-- Meta tag -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+<meta name="keywords" content="nomattiva, pubblica, amministrazione, legge, decreto, poligrafico, uffici Poligrafico e Zecca dello Stato">
+<meta name="author" content="Istituto Poligrafico e Zecca dello Stato" />
+
+<!-- for avoid to be blocked the adobe analytics -->
+<!--
+  <meta http-equiv="Content-Security-Policy" content="script-src https://assets.adobedtm.com" /> 
+ -->
+
+
+ 
+<!-- Bootstrap Italia CSS -->
+<link href="/css/bootstrap-italia.min.css" rel="stylesheet">
+
+<!-- Bootstrap Italia custom CSS -->
+<!-- <link href="/css/compiled/bootstrap-italia-custom.min.css" rel="stylesheet"> -->
+
+<!-- App styles -->
+<link href="/css/main.css" rel="stylesheet">
+
+<!-- App styles -->
+<link href="/css/grafico.css" rel="stylesheet">
+
+<link href="/css/ipzs.css" rel="stylesheet">
+
+<link href="/css/widget_aree_tematiche.css" rel="stylesheet">
+
+<link rel="shortcut icon" href="/svg/LogoNormattiva2.svg" type="image/x-icon" />
+
+        <meta name="description" content="Approvazione  del  testo   unico   delle   disposizioni   legislative
+sull&#039;ordinamento della Cassa di  previdenza  per  le  pensioni  degli
+ufficiali giudiziari. (034U2312)" />
+
+		<!-- Titolo della pagina -->
+		<title>REGIO DECRETO 12 luglio 1934, n. 2312 - Normattiva</title>
+
+		
+
+
+
+
+
+
+
+
+	
+	
+	
+
+
+
+
+
+
+
+
+
+ 	        
+         
+         
+         
+         
+         
+     
+     
+    <!-- ELI legal resource -->
+	<meta about="na:id/1935/02/21/034U2312/10/12/2026" typeof="eli:LegalResource" />
+	<!-- ELI legal expression -->
+	<meta about="na:id/1935/02/21/034U2312/10/12/2026/ita" typeof="eli:LegalExpression" />
+	<!-- ELI realizes legalexpr to legalrsc -->
+	<meta about="na:id/1935/02/21/034U2312/10/12/2026/ita" property="eli:realizes" resource="na:id/1935/02/21/034U2312/10/12/2026" /> 
+	<!-- ELI title -->
+	<meta about="na:id/1935/02/21/034U2312/10/12/2026" property="eli:title" content="Approvazione  del  testo   unico   delle   disposizioni   legislative
+sull&#039;ordinamento della Cassa di  previdenza  per  le  pensioni  degli
+ufficiali giudiziari. (034U2312)" xml:lang="it" lang="it" datatype="xsd:string" />
+	<!-- ELI version -->
+	<meta about="na:id/1935/02/21/034U2312/10/12/2026" property="eli:version" resource="gu:tables/versions#"/>
+	<!-- ELI format -->
+	<meta about="na:id/1935/02/21/034U2312/10/12/2026/ita/html" typeof="eli:Format" />
+	<!-- ELI is_embodied_by legalexpr to format  -->
+	<meta about="na:id/1935/02/21/034U2312/10/12/2026/ita" property="eli:is_embodied_by" resource="na:id/1935/02/21/034U2312/10/12/2026/ita/html" />
+	<!-- ELI uri_schema -->
+	<meta about="na:id/1935/02/21/034U2312/10/12/2026" property="eli:uri_schema" content="http://www.normattiva.it/eli/id/{yyyy}/{mm}/{dd}/{codiceRedazionale}/{tipoVersione}"/> 
+	<!-- ELI id_local -->
+	<meta about="na:id/1935/02/21/034U2312/10/12/2026" property="eli:id_local" content="034U2312" />
+	<!-- ELI type_document -->
+	<meta about="na:id/1935/02/21/034U2312/10/12/2026" property="eli:type_document" resource="gu:tables/resource-type#REGIO_DECRETO"/>
+	
+	
+	
+	
+	<meta about="na:id/1935/02/21/034U2312/10/12/2026" property="eli:date_document" content="1934-07-12" datatype="xsd:date" />
+	
+	
+	<meta about="na:id/1935/02/21/034U2312/10/12/2026/ita" property="eli:language" resource="http://publications.europa.eu/resource/authority/language/ITA" />
+	<meta about="na:id/1935/02/21/034U2312/10/12/2026/ita" property="eli:publisher_agent" resource="http://www.ipzs.it" />
+	<meta about="na:id/1935/02/21/034U2312/10/12/2026/ita/html" property="eli:format" resource="http://www.iana.org/assignments/media-types/text/html" />
+    
+
+
+
+	</head>
+
+	<body>
+
+		
+
+
+
+
+
+      <div class="it-header-slim-wrapper d-print-none">
+      			<div class="container">
+      				<div class="row">
+      					<div class="col-12">
+      						<div class="it-header-slim-wrapper-content">
+      							<a class="navbar-brand" target="_blank" href="https://www.governo.it"> <img class="figure-img img-fluid rounded LogoImg mb-0 mr-1" alt="Logo Governo" src="/svg/logo-gov.svg" style="width:35px" > <strong>Presidenza del Consiglio dei Ministri</strong></a>
+      							<div class="header-slim-right-zone" style="z-index: 1500;">
+      								<div class="nav-item dropdown">
+      									<a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown" aria-expanded="false">
+      									
+      									
+      											
+      												<span>ITA</span>
+      											
+      											
+      										 <svg class="icon d-lg-block" style="fill:white">
+      	                    <use xlink:href="/svg/sprite.svg#it-expand" ></use>
+      	                  </svg>
+      	                </a>
+      	                <div class="dropdown-menu">
+      	                  <div class="row">
+      	                    <div class="col-12">
+      	                      <div class="link-list-wrapper">
+      	                        <ul class="link-list">
+      	                          <li>
+      	                          	<a class="list-item" href="/?language=it"><span>ITA</span></a>
+      	                          </li>
+      	                          <li>
+      	                          	<a class="list-item" href="/?language=en"><span>ENG</span></a>
+      	                          </li>
+      	                        </ul>
+      	                      </div>
+      	                    </div>
+      	                  </div>
+      	                </div>
+      	              </div>
+      	            </div>
+      	          </div>
+      	        </div>
+      	      </div>
+      	    </div>
+      	  </div>
+     <div class="it-header-navbar-wrapper sticky-top " style="background-color:#0066cc;">
+         <div class="container">
+             <div class="row">
+                 <div class="col-12 d-flex justify-content-between align-items-center">
+                     <div class="d-flex align-items-center col-lg-2">
+                         <a href="/">
+                             <figure class="figure w-100 mb-0">
+                                 <img class="figure-img img-fluid rounded mb-2 mt-3" alt="Logo Normattiva" src="/svg/Normattiva.svg">
+                             </figure>
+                             <div class="it-brand-text">
+                                 <h1 class="sr-only">Normattiva - Il portale della legge vigente</h1>
+                             </div>
+                         </a>
+                     </div>
+                     <div class="col-lg-10 pl-4">
+                     <nav class="navbar navbar-expand-lg has-megamenu d-flex justify-content-end " aria-label="Navigazione principale">
+                         <button class="custom-navbar-toggler " type="button" aria-controls="nav10" aria-expanded="false" aria-label="Toggle navigation" data-target="#nav10">
+                             <svg class="icon icon-lg" style="fill:#white">
+                                 <use xlink:href="/svg/sprite.svg#it-burger"></use>
+                             </svg>
+                         </button>
+                         <div class="navbar-collapsable pl-5" style="z-index: 1500;" id="nav10">
+                             <div class="overlay"></div>
+                             <div class="close-div sr-only">
+                                 <button class="btn close-menu" type="button"><span class="it-close"></span>close</button>
+                             </div>
+                             <div class="menu-wrapper">
+                                 <ul class="navbar-nav">
+                                     <li class="nav-item pl-2">
+                                         <a class="nav-link" href="/">
+                                             <span>Home</span><span class="sr-only">current</span>
+                                         </a>
+                                     </li>
+                                     <!-- MEGAMENU PROGETTO -->
+                                     <li class="nav-item dropdown pl-2">
+                                         <a class="nav-link btn-dropdown dropdown-toggle" href="#" data-toggle="dropdown" aria-expanded="false">
+                                             <span>Il progetto</span>
+                                             <svg class="icon-expand icon icon-sm">
+                                                 <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                             </svg>
+                                         </a>
+                                         <div class="dropdown-menu shadow border-right border-bottom border-left" id="dropdownProgetto">
+                                             <div class="link-list-wrapper">
+                                                 <ul class="link-list">
+                                                     <li><a class="list-item mb-2" href="/staticPage/progettoObiettivo"><span>L&#39;obiettivo</span></a></li>
+                                                     <li><a class="list-item" href="/staticPage/progettoCoordinamento"><span>Il coordinamento delle iniziative pubbliche</span></a></li>
+                                                     <li><a class="list-item mb-2" href="/staticPage/progettoCaratteri"><span>I caratteri qualificanti del progetto</span></a></li>
+                                                     <li><a class="list-item mb-2" href="/staticPage/progettoObiettiviRaggiunti"><span>Obiettivi Raggiunti</span></a></li>
+                                                     <li><a class="list-item mb-2" href="/staticPage/progettoObiettiviFuturi"><span>Obiettivi Futuri</span></a></li>
+                                                 </ul>
+                                             </div>
+                                         </div>
+                                     </li>
+                                     <!-- MEGAMENU PROGETTO -->
+                                     <!-- MEGAMENU RICERCA NEI DOCUMENTI -->
+                                     <li class="nav-item dropdown pl-2">
+                                         <a class="nav-link btn-dropdown dropdown-toggle" href="/staticPage/ricercaNeiDocumenti" data-toggle="dropdown" aria-expanded="false">
+                                             <span>Collegamenti veloci</span>
+                                             <svg class="icon-expand icon icon-sm">
+                                                 <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                             </svg>
+                                         </a>
+                                         <div class="dropdown-menu shadow border-right border-bottom border-left" id="dropdownUtilita">
+                                             <div class="link-list-wrapper">
+                                                 <ul class="link-list">
+                                                     <li><a class="list-item mb-2" href="/staticPage/codici"><span>Costituzione e Codici</span></a></li>
+                                                     <li><a class="list-item mb-2" href="/ricerca/elencoPerData"><span>Elenco atti per data di emanazione</span></a></li>
+                                                     <li><a class="list-item mb-2" href="/staticPage/leggi_approvate"><span>Leggi approvate in attesa di pubblicazione</span></a></li>
+                                                     <li><a class="list-item" href="/staticPage/gazzetta"><span>Gazzetta Ufficiale</span></a></li>
+                                                 </ul>
+                                             </div>
+                                         </div>
+                                     </li>
+                                     <!-- MEGAMENU RICERCA NEI DOCUMENTI -->
+                                     
+                                     
+                                     <li class="nav-item dropdown pl-2">
+                                         <a class="nav-link btn-dropdown dropdown-toggle"  data-toggle="dropdown" aria-expanded="false">
+                                             <span>Open Data</span>
+                                             <svg class="icon-expand icon icon-sm">
+                                                 <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                             </svg>
+                                         </a>
+                                         <div class="dropdown-menu shadow border-right border-bottom border-left" id="dropdownMFR">
+                                             <div class="link-list-wrapper">
+                                                 <ul class="link-list">
+                                                     <li><a class="list-item mb-2" target="_blank" href="https://dati.normattiva.it"><span class="mr-0">dati.normattiva.it</span><svg class="icon my-0"><use xlink:href="/svg/sprite.svg#it-external-link"></use></svg></a></li>
+                                                 </ul>
+                                             </div>
+                                         </div>
+                                     </li>
+                                     
+                                     
+                                     <!-- MEGAMENU MFR -->
+                                     <li class="nav-item dropdown pl-2">
+                                         <a class="nav-link btn-dropdown dropdown-toggle" href="/staticPage/ricercaNeiDocumenti" data-toggle="dropdown" aria-expanded="false">
+                                             <span>Legislazione Regionale</span>
+                                             <svg class="icon-expand icon icon-sm">
+                                                 <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                             </svg>
+                                         </a>
+                                         <div class="dropdown-menu shadow border-right border-bottom border-left" id="dropdownMFR">
+                                             <div class="link-list-wrapper">
+                                                 <ul class="link-list">
+                                                     <li><a class="list-item mb-2" target="_blank" href="https://www.normattiva.it/mfr/"><span class="mr-0">Motore federato regionale</span><svg class="icon my-0"><use xlink:href="/svg/sprite.svg#it-external-link"></use></svg></a></li>
+                                                     <li><a class="list-item" href="/legislazioneRegionale"><span>Banche dati giuridiche regionali</span></a></li>
+                                                 </ul>
+                                             </div>
+                                         </div>
+                                     </li>
+                                     
+
+                                     
+                                     <!-- MEGAMENU MFR -->
+                                     <!-- MEGAMENU GUIDA ALL USO -->
+                                     <li class="nav-item dropdown pl-2">
+                                         <a class="nav-link btn-dropdown dropdown-toggle" href="#" data-toggle="dropdown" aria-expanded="false">
+                                             <span>Guida all&#39;uso</span>
+                                             <svg class="icon-expand icon icon-sm">
+                                                 <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                             </svg>
+                                         </a>
+                                         <div class="dropdown-menu shadow border-right border-bottom border-left" id="dropdownGuida">
+                                             <div class="link-list-wrapper">
+                                                 <ul class="link-list">
+                                                     <li><a class="list-item mb-2" href="/staticPage/guidaAllUso_Normattiva"><span>Normattiva </span></a></li>
+                                                     <li><a class="list-item mb-2" href="/staticPage/guidaAllUso_Regioni"><span>Normattiva regioni</span></a></li>
+                                                     <li><a class="list-item mb-2" target="blank" href="https://form.agid.gov.it/view/a2fb2081-2963-4daf-8044-03950a7e2fd0/"><span>Dichiarazione di accessibilità</span></a></li>
+                                                     <li><a class="list-item" href="/staticPage/faq"><span>FAQ</span></a></li>
+                                                     <li><a class="list-item mb-2" href="/staticPage/utilita"><span>Utilità</span></a></li>
+                                                 </ul>
+                                             </div>
+                                         </div>
+                                     </li>
+                                     <!-- MEGAMENU GUIDA ALL USO -->
+                                     <!-- MEGAMENU UTILITA -->
+                                 </ul>
+                             </div>
+                         </div>
+                     </nav>
+                     </div>
+                 </div>
+             </div>
+         </div>
+     </div>
+
+
+   </div>
+   
+      
+      
+      
+   
+   
+      <div class="container" id="info-toast">
+         <div role="alert" aria-live="assertive" aria-atomic="true" class="toast" data-autohide="false" style="opacity:1;max-width:unset;">
+            <div class="toast-header">
+               <button type="button" class="ml-2 mb-1 close ml-auto" aria-label="Close" onclick="closeToast('info-toast')">
+               <span aria-hidden="true">&times;</span>
+               </button>
+            </div>
+            <div class="toast-body">
+               
+                  In caso di problemi di visualizzazione dell’atto clicca <a href="/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=1935-02-21&atto.codiceRedazionale=034U2312&tipoDettaglio=singolavigenza&qId=&classica=true&dataVigenza=10/12/2026&generaTabId=true&bloccoAggiornamentoBreadCrumb=true&title=lbl.dettaglioAtto&tabID=" class="list-item medium">
+                  qui
+                  </a>
+               
+               
+            </div>
+         </div>
+      </div>
+   
+   
+      
+         
+         
+            <div class="container-fluid pb-0">
+               <div class="container">
+                  <div class="row SerachSmall">
+                     <div class="col-12 col-sm-12 col-md-12 col-lg-10 col-xl-10 pt-0 mt-3 mb-2 d-print-none">
+                        <div class="w-100">
+                           <!--RICERCA FORM -->
+                           <form action="
+                           /ricerca/veloce/0
+                           " method="POST" accept-charset="UTF-8">
+                           <input type="hidden" name="tabID" />
+                           <input type="hidden" name="title" value="lbl.risultatoRicerca" />
+                           <div class="form-group mb-0">
+                              <div class="input-group bg-white">
+                                 <div class="input-group-prepend">
+                                    <div class="input-group-text">
+                                       <svg class="icon icon-sm icon-primary">
+                                          <use xlink:href="
+                                          /svg/sprite.svg#it-pencil
+                                          "></use>
+                                       </svg>
+                                    </div>
+                                 </div>
+                                 <label id="searchLabel" for="testoRicerca">
+                                    Ricerca semplice
+                                 </label>
+                                 <input type="text" class="form-control autocomplete bg-transparent" data-provide="typeahead" autocomplete="off" aria-labelledby="searchLabel" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" dir="auto" id="testoRicerca" name="testoRicerca" value="">
+                                 <div class="input-group-append">
+                                    <button class="btn btn-primary btn-xs" type="submit" id="button-3" style="z-index: 0;" >
+                                       <span class="sr-only">cerca</span>
+                                       <svg class="icon icon-white">
+                                          <use xlink:href="
+                                          /svg/sprite.svg#it-search
+                                          "></use>
+                                       </svg>
+                                    </button>
+                                 </div>
+                              </div>
+                           </div>
+                           </form>
+                           <!--RICERCA FORM -->
+                        </div>
+                     </div>
+                     <div class="col-12 col-sm-12 col-md-12 col-lg-2 col-xl-2 pt-xl-3 pt-lg-3 ml-auto d-print-none text-right">
+                        <a class="btn btn-primary" href="
+                        /ricerca/avanzata
+                        ">
+                        Ricerca avanzata
+                        </a>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         
+      
+   
+     
+
+
+
+
+
+
+
+
+   
+
+
+
+
+
+
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+<div class="it-datepicker-wrapper d-none">
+	<div class="form-group">
+		<input class="form-control it-date-datepicker" id="date10" type="text" placeholder="inserisci la data in formato gg/mm/aaaa" >
+		<label for="date1">Date label</label>
+	</div>
+</div>
+
+
+
+ 
+
+	<div class="container-fluid ToolbarDettaglio pt-2">
+		<div class="container px-4 py-3" style="background: #EEEEEE;">
+	
+			<div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12">
+				<form id="command" action="/atto/caricaDettaglioAtto" method="POST">
+				<div class="form-row">
+					<div class="col-12 py-1 m-0">
+						<p style="margin-bottom: 0px;">stai visualizzando l'atto</p>
+					</div>
+					<div class="col-12 col-sm-12 col-md-12 col-lg-8 col-xl-8">
+	
+						<div class="py-2 px-1 clearfix" style="background: #fff;border-radius: 8px;">
+	
+<!-- 							<div class="custom-control custom-radio m-0 py-2 d-inline-block"> -->
+<!-- 							  <input type="radio" id="VisualizzaRadio1" name="customRadio" class="custom-control-input focus--mouse" -->
+
+<!-- 							    > -->
+
+<!-- 							</div> -->
+							
+							
+							
+											<a href="#" 
+												style="text-decoration: none;color: #000;" class="check-custom-button"
+												onclick="clickedVigenteAl()"
+											>
+								<span class="check-ico-attivo mr-1 vigenteAl"></span>vigente al
+								</a>
+							
+							
+							
+	
+							<div class="it-datepicker-wrapper d-inline-block">
+								<div class="form-group m-0">
+									<input name="dataVigenza" id="date1" type="text" class="form-control it-date-datepicker" value="10/12/2026" required="true" placeholder = "&nbsp">
+								</div>
+							</div>
+	
+							<button type="submit" class="btn btn-primary ml-1 d-inline-block float-right" style="width: unset;height: unset;padding: 10px 40px;">
+								<svg class="icon icon-white ml-1" style="width: 26px;">
+									<use xlink:href="/svg/sprite.svg#it-search"></use>
+									<span>Cerca</span>
+								</svg>
+							</button>
+	
+						</div>
+	
+					</div>
+	
+					<input type="hidden" name="tabID" />
+					<input type="hidden" name="bloccoAggiornamentoBreadCrumb" />
+					<input type="hidden" name="atto.dataPubblicazioneGazzetta" value="1935-02-21" />
+					<input type="hidden" name="atto.codiceRedazionale" value="034U2312" />
+					<input type="hidden" name="tipoDettaglio" value="singolavigenza" />
+					<input type="hidden" name="qId" value="" />
+	
+					<div class="col-6 col-sm-6 col-md-6 col-lg-2 col-xl-2 col-auto mr-auto mt-lg-0 mt-2">
+						<div class="py-2" style="background: #fff;border-radius: 8px;">
+							<div class="custom-control custom-radio m-0 py-2 text-center">
+
+									
+										
+										
+										 <!-- TODO: rimettere label lbl.dettaglio.atto.mostraAttoOriginario -->
+											<a href="/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=1935-02-21&atto.codiceRedazionale=034U2312&tipoDettaglio=originario&qId=" style="text-decoration: none;color: #000;" class="check-custom-button">
+											 <span class="check-ico mr-1 originario"></span>originario</a>
+										
+									
+
+							</div>
+						</div>
+	
+					</div>
+	
+					<div class="col-6 col-sm-6 col-md-6 col-lg-2 col-xl-2 col-auto ml-auto mt-lg-0 mt-2">
+						<div class="py-2" style="background: #fff;border-radius: 8px;">
+							<div class="custom-control custom-radio m-0 py-2 text-center">
+
+									
+										
+										
+											<a href="/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=1935-02-21&atto.codiceRedazionale=034U2312&tipoDettaglio=multivigenza&qId=" style="text-decoration: none;color: #000;" class="check-custom-button">
+											  <span class="check-ico mr-1 multivigente"></span>multivigente</a>
+										
+									
+							</div>
+						</div>
+					</div>
+	
+	
+	
+				</div>
+				</form>
+			</div>
+	
+	
+		</div>
+	</div>
+
+
+		<div class="container DettaglioPag mb-4">
+
+			<div class="row area_dettaglio">
+
+				
+
+
+
+
+
+
+
+
+<div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 box testa_atto my-3">
+
+	
+
+	<div id="titoloAtto" class="data_info text-center my-1"> <h2 style="font-size: 20px;font-weight: 300;" >
+
+		REGIO DECRETO
+
+		
+
+		 	
+
+			12
+			luglio
+			1934, n. 2312
+
+		
+
+		
+
+
+		<!-- solo preprod spostato su sidebar_tools
+		
+
+			
+				
+				
+				
+				
+				
+			
+
+			
+
+				
+
+				
+					
+						- <span>ultimo aggiornamento all'atto: <a href="/atto/caricaDettaglioAttoUltimoAgg?atto.dataPubblicazioneGazzetta=1935-02-21&amp;atto.codiceRedazionale=034U2312&amp;atto.dataVigenza=1991-08-26" target="_blank">26/08/1991</a></span>
+					
+				
+
+			
+
+		 -->
+
+		</h2 >
+	</div>
+
+    <h3 style="font-size: 18px;font-weight: 300; margin-bottom: 15px;">Approvazione  del  testo   unico   delle   disposizioni   legislative
+sull'ordinamento della Cassa di  previdenza  per  le  pensioni  degli
+ufficiali giudiziari. (034U2312) 
+</h3>
+
+	<div class="note mb-3">
+
+		
+			<small class="text-muted">note:</small>
+			<span class="NoteEvidenza">
+				<mark>Entrata in vigore del provvedimento: 08/03/1935</mark>
+			</span>
+		
+
+		
+			
+			<em>(Ultimo aggiornamento all&#39;atto pubblicato il 26/08/1991)</em>
+		
+	</div>
+
+	<div class="riferimento my-2">
+
+		
+		
+		
+		
+		
+		
+
+		
+			
+
+				
+
+				
+
+				
+					
+					
+					
+						
+						
+					
+					<span class="link_gazzetta">
+
+						
+						
+						
+							
+						
+						
+							
+						
+						
+						<a target="_blank" style="color:#0066cc; text-decoration:none;" href="https://www.gazzettaufficiale.it/eli/gu/1935/02/21/44/so/44/sg/pdf">(GU n.44 del 21-02-1935 - Suppl. Ordinario n. 44)</a>
+					</span>
+				
+
+			
+		
+
+
+ <!-- TODO: rimettere label lbl.dettaglio.atto.mostraAttoCompleto -->
+		<a href="/esporta/attoCompleto?atto.dataPubblicazioneGazzetta=1935-02-21&atto.codiceRedazionale=034U2312" class="float-right" target="blank">
+			visualizza atto intero
+		</a>
+		
+	</div>
+
+</div>
+
+
+				<div id="mySidebarLeft" class="col-12 col-sm-12 col-md-12 col-lg-3 col-xl-3 " style="width: 250px;">
+					<a href="javascript:void(0)" class="closebtn" onclick="closeNavLeft()">
+					  <svg class="icon">
+								<use xlink:href="/svg/sprite.svg#it-chevron-left"></use>
+					  </svg>nascondi
+				  	</a>
+					<div class = "box iframe_sx">
+						<?xml version="1.0" encoding="UTF-8" ?>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		
+		
+			
+
+			<div id="sx_dettaglio my-4">
+				
+					<div id="vigenti" class="mb-4">
+						<small>vigente al</small>
+						<span class="rosso">10/12/2026</span>
+					</div>
+				
+				<div id="albero">
+					
+
+					<!-- AGGIUNGERE TIPO RICERCA	 -->
+					<ul><li class="box_articoli"><span>Articoli</span></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=034U2312&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">1</a></li><li class="chiusura"><img src="/images/albero_atto/chiusura.jpg" title="Elemento grafico"/></li></ul>
+
+            		
+	            		<div class="allegati_lista">
+	            			<ul>
+	            				<li class="box_articoli">
+	            					<span>Allegati</span>
+	            				</li>
+	            			</ul>
+	            			<!-- AGGIUNGERE TIPO RICERCA -->
+	                		<ul><li class="box_allegati"><span>Testo unico sull'ordinamento della Cassa di previdenza per le pensioni degli ufficiali giudiziari</span></li><li class="condiv singolo_risultato_collapse"><div class="collapse-div text-center"><div class="collapse-header"><a class="" data-toggle="collapse" data-target="#coll_1" aria-expanded="true" aria-controls="coll_1">CAPO I. </a></div><span class="snippets"><div id="coll_1" class="collapse show">Amministrazione della Cassa di previdenza.</div></span></div></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=1&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 1</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=1&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=2&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 2</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=1&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 3</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=1&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=4&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 4</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=1&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=5&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 5</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=1&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=6&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 6</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=1&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=7&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 7</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=1&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=8&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 8</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=1&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=9&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 9</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=1&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=10&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 10</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=1&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=11&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 11</a></li><li class="condiv singolo_risultato_collapse"><div class="collapse-div text-center"><div class="collapse-header"><a class="" data-toggle="collapse" data-target="#coll_2" aria-expanded="true" aria-controls="coll_2">CAPO II. </a></div><span class="snippets"><div id="coll_2" class="collapse show">Iscrizione alla Cassa di previdenza; contributi.</div></span></div></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=2&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=12&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 12</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=5&art.idGruppo=2&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=13&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 13</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=2&art.idGruppo=2&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=14&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 14</a></li><li class="condiv singolo_risultato_collapse"><div class="collapse-div text-center"><div class="collapse-header"><a class="" data-toggle="collapse" data-target="#coll_3" aria-expanded="true" aria-controls="coll_3">CAPO III. </a></div><span class="snippets"><div id="coll_3" class="collapse show">Riscossione dei contributi.</div></span></div></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=3&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=15&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 15</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=3&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=16&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 16</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=3&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=17&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 17</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=3&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=18&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 18</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=3&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=19&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 19</a></li><li class="condiv singolo_risultato_collapse"><div class="collapse-div text-center"><div class="collapse-header"><a class="" data-toggle="collapse" data-target="#coll_4" aria-expanded="true" aria-controls="coll_4">CAPO IV. </a></div><span class="snippets"><div id="coll_4" class="collapse show">Indennit&agrave; e pensioni.</div></span></div></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=20&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 20</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=21&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 21</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=22&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 22</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=23&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 23</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=24&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 24</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=5&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=25&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 25</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=2&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=26&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 26</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=4&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=27&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 27</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=28&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 28</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=2&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=29&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 29</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=30&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 30</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=31&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 31</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=32&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 32</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=33&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 33</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=34&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 34</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=35&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 35</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=7&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=36&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 36</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=37&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 37</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=38&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 38</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=3&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=39&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 39</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=2&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=40&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 40</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=41&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 41</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=42&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 42</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=3&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=43&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 43</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=44&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 44</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=2&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=45&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 45</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=46&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 46</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=47&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 47</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=48&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 48</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=2&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=49&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 49</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=50&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 50</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=51&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 51</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=2&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=52&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 52</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=53&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 53</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=54&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 54</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=55&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 55</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=56&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 56</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=4&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=57&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 57</a></li><li class="condiv singolo_risultato_collapse"><div class="collapse-div text-center"><div class="collapse-header"><a class="" data-toggle="collapse" data-target="#coll_5" aria-expanded="true" aria-controls="coll_5">CAPO V. </a></div><span class="snippets"><div id="coll_5" class="collapse show">Disposizioni varie.</div></span></div></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=5&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=58&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 58</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=5&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=59&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 59</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=5&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=60&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 60</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=5&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=61&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 61</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=2&art.idGruppo=5&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=62&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 62</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=5&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=63&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 63</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=5&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=64&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 64</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=5&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=65&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 65</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=5&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=66&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 66</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=5&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=67&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 67</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=5&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=68&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 68</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=5&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=69&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 69</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=5&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=70&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 70</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=5&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=71&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 71</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=5&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=72&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 72</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=5&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=73&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">art. 73</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=6&art.idGruppo=5&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=74&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">Allegato A</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=2&art.idGruppo=5&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=75&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">Allegato B</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=5&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=76&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">Allegato C</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=5&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=77&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">Allegato D</a></li><li><img src="/images/albero_atto/link_v2.png" title="elemento grafico"/><a href="" onclick="return showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=5&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=78&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21&art.progressivo=0&', this);" class="numero_articolo">Allegato E</a></li><li class="chiusura"><img src="/images/albero_atto/chiusura.jpg" title="Elemento grafico"/></li></ul>
+		            	</div>
+	            	
+	            </div>
+	        </div>
+	    
+	
+
+	<!-- Modal -->
+	<div class="modal fade" tabindex="-1" role="dialog" id="modalSearchedWords">
+		<div class="modal-dialog" role="document">
+			<div class="modal-content">
+				<div class="modal-header">
+					<h2 class="modal-title">Parole cercate:
+					</h2>
+				</div>
+				<div class="modal-body">
+					<ul>
+						
+					</ul>
+					<p>Presente nei seguenti articoli</p>
+					<ul>
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+					</ul>
+					
+						<p>Presente nei seguenti allegati</p>
+						<ul>
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+								
+							
+						</ul>
+					
+				</div>
+				<div class="modal-footer">
+					<button class="btn btn-primary btn-sm" data-dismiss="modal" type="button">chiudi</button>
+				</div>
+			</div>
+		</div>
+	</div>
+</html>
+
+					</div>
+				</div>
+
+				<div id = "testo" class="col-12 col-sm-12 col-md-12 col-lg-7 col-xl-7 box iframe_dx">
+					<?xml version="1.0" encoding="UTF-8" ?>
+
+
+
+
+
+
+
+
+
+
+
+<span style = "display : flow-root;">
+	<a id="openBtnLeft" class="openbtn" onclick="openNavLeft()" style="display: none;">
+		<svg class="icon">
+			<use xlink:href="/svg/sprite.svg#it-chevron-left"></use>
+		</svg>
+		Articoli
+	</a>
+	<a id="openBtnRight" class="openbtnRight" onclick="openNavRight()" style="display: none;">
+		Approfondimenti e Funzioni
+		<svg class="icon">
+			<use xlink:href="/svg/sprite.svg#it-chevron-right"></use>
+		</svg>
+	</a>
+</span>
+<div id = "containerTesto" style="overflow:auto;">
+
+	
+
+
+
+		<div id="testoNormalizzato">
+			<div class="d-flex justify-content-between px-5 my-2">
+				
+					
+					
+						<a></a>
+					
+				
+				
+					
+						<a href="javascript:"
+						onclick="showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=1&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21 00:00:00.0&art.progressivo=0&riferimenti=false&qId=&art.imUpdate=false')"
+						class="btn">
+							<u>articolo successivo</u>
+							<svg class="icon">
+								<use xlink:href="/svg/sprite.svg#it-chevron-right"></use>
+							</svg>
+						</a>
+					
+					
+				
+			</div>
+			<div class="vigore my-5">
+				
+					
+						
+							
+							<span>Testo in vigore dal:</span> <span id="artInizio"
+									class="rosso">&nbsp;8-3-1935
+							</span>
+							
+						
+						
+					
+				
+			</div>
+			<div>
+				
+			</div>
+
+						<!--
+
+			<p> flagTipoArticolo: 0</p>
+			<p> descrizione: 1</p>
+			<p> descrizioneConParte: </p>
+			<p> descrizioneCommiParte: </p>
+			<p> progressivo: 0</p>
+			<p> version: 1</p>
+			<p> tipoArticolo: DEFAULT</p>
+
+			 -->
+
+			<div>
+				
+
+				
+			</div>
+
+			
+
+<!-- 	    IN ENTRAMBI I PRE, IL CONTENUTO VIENE MODIFICATO DINAMICAMENTE PER OGNI ARTICOLO TRAMITE AJAX -->
+
+
+
+				<div class="bodyTesto">
+<h2 class="preamble-title-akn">VITTORIO EMANUELE III</h2>
+<div>
+<div class="preamble-text-akn">PER GRAZIA DI DIO E PER VOLONT&Agrave; DELLA NAZIONE</div>
+</div>
+<div>
+<div class="preamble-text-akn">RE D'ITALIA</div>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_1">
+<citation eId="cits_1__cit_1">
+<div class="preamble-citation-akn">Vista la <a href="/uri-res/N2Ls?urn:nir:stato:legge:1907-12-12;754" target="_blank">legge 12 dicembre 1907, n. 754</a>, che istituisce la Cassa di previdenza per le pensioni agli ufficiali giudiziari;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_2">
+<citation eId="cits_2__cit_1">
+<div class="preamble-citation-akn">Visto il <a href="/uri-res/N2Ls?urn:nir:stato:regio.decreto:1907-12-22;795" target="_blank">R. decreto 22 dicembre 1907, n. 795</a>, che approva il regolamento per l'amministrazione della Cassa di previdenza per le pensioni degli ufficiali giudiziari, istituita con la suddetta <a href="/uri-res/N2Ls?urn:nir:stato:legge:1907-12-12;754" target="_blank">legge 12 dicembre 1907, n. 754</a>,</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_3">
+<citation eId="cits_3__cit_1">
+<div class="preamble-citation-akn">Vista la <a href="/uri-res/N2Ls?urn:nir:stato:legge:1910-07-13;431" target="_blank">legge 13 luglio 1910, n. 431</a>, che provvede al riordinamento della Cassa dei depositi e prestiti, delle gestioni annesse, della Sezione autonoma di credito comunale e provinciale e degli Istituti di previdenza amministrati dalla Cassa medesima;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_4">
+<citation eId="cits_4__cit_1">
+<div class="preamble-citation-akn">Vista la <a href="/uri-res/N2Ls?urn:nir:stato:legge:1911-06-18;543" target="_blank">legge 18 giugno 1911, n. 543</a>, recante modificazioni alle leggi sulla Cassa depositi e prestiti ed altre disposizioni;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_5">
+<citation eId="cits_5__cit_1">
+<div class="preamble-citation-akn">Vista la <a href="/uri-res/N2Ls?urn:nir:stato:legge:1912-07-02;675" target="_blank">legge 2 luglio 1912, n. 675</a>, che porta modificazioni alle <a href="/uri-res/N2Ls?urn:nir:stato:legge:1907-12-12;755" target="_blank">leggi 12 dicembre 1907, n. 754 e 755</a>, istitutive delle Casse di previdenza per le pensioni agli ufficiali giudiziari ed agli impiegati degli archivi notarili;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_6">
+<citation eId="cits_6__cit_1">
+<div class="preamble-citation-akn">Visto il <a href="/uri-res/N2Ls?urn:nir:stato:regio.decreto:1913-01-02;453" target="_blank">R. decreto 2 gennaio 1913, n. 453</a>, che approva il testo unico delle leggi riguardanti l'amministrazione della Cassa depositi e prestiti, delle gestioni annesse, della Sezione autonoma di credito comunale e provinciale e degli Istituti di previdenza;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_7">
+<citation eId="cits_7__cit_1">
+<div class="preamble-citation-akn">Visto il <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo.luogotenenziale:1915-08-08;1266" target="_blank">decreto Luogotenenziale 8 agosto 1915, n. 1266</a>, riguardante il trattamento di pensione agli impiegati ed agenti civili ed ai pensionati civili e militari chiamati alle armi ed alle loro famiglie;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_8">
+<citation eId="cits_8__cit_1">
+<div class="preamble-citation-akn">Visto il <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo.luogotenenziale:1916-07-09;877" target="_blank">decreto Luogotenenziale 9 luglio 1916, n. 877</a>, relativo al procedimento contenzioso dinanzi alla Corte dei conti pei ricorsi in materia di pensioni o indennit&agrave;;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_9">
+<citation eId="cits_9__cit_1">
+<div class="preamble-citation-akn">Visto il <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo.luogotenenziale:1917-01-07;295" target="_blank">decreto Luogotenenziale 7 gennaio 1917, n. 295</a>, che approva i regolamenti riguardanti il Monte-pensioni degli insegnanti elementari, le Casse di previdenza per le pensioni dei sanitari, dei segretari ed altri impiegati degli enti locali, degli ufficiali giudiziari e degli impiegati degli archivi notarili;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_10">
+<citation eId="cits_10__cit_1">
+<div class="preamble-citation-akn">Visto il <a href="/uri-res/N2Ls?urn:nir:stato:decreto.legislativo.luogotenenziale:1919-03-23;1058" target="_blank">decreto Luogotenenziale 23 marzo 1919, n. 1058</a>, Che approva il Regolamento per l'esecuzione del libro 1° e della parte 1° del libro 2° del testo unico delle leggi sulla Cassa depositi e prestiti e gestioni annesse, approvato con <a href="/uri-res/N2Ls?urn:nir:stato:regio.decreto:1913-01-02;453" target="_blank">R. decreto 2 gennaio 1913, n. 453</a>;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_11">
+<citation eId="cits_11__cit_1">
+<div class="preamble-citation-akn">Visto il <a href="/uri-res/N2Ls?urn:nir:stato:regio.decreto:1922-12-31;1700" target="_blank">R. decreto 31 dicembre 1922, n. 1700</a>, concernente la fusione del Ministero del tesoro con quello delle finanze;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_12">
+<citation eId="cits_12__cit_1">
+<div class="preamble-citation-akn">Visto il <a href="/uri-res/N2Ls?urn:nir:stato:regio.decreto:1923-09-15;2116" target="_blank">R. decreto 15 settembre 1923, n. 2116</a>, contenente la riforma delle leggi degli Istituti di previdenza;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_13">
+<citation eId="cits_13__cit_1">
+<div class="preamble-citation-akn">Visto il <a href="/uri-res/N2Ls?urn:nir:stato:regio.decreto.legge:1924-05-01;652" target="_blank">R. decreto-legge 1° maggio 1924, n. 652</a>, contenente provvedimenti a favore degli ufficiali giudiziari, convertito nella <a href="/uri-res/N2Ls?urn:nir:stato:legge:1925-04-17;473" target="_blank">legge 17 aprile 1925, n. 473</a>;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_14">
+<citation eId="cits_14__cit_1">
+<div class="preamble-citation-akn">Visto il <a href="/uri-res/N2Ls?urn:nir:stato:regio.decreto.legge:1924-05-23;775" target="_blank">R. decreto-legge 23 maggio 1924, n. 775</a>, contenente disposizioni circa il contributo personale alla Cassa di previdenza per le pensioni degli ufficiali giudiziari, convertito nella predetta <a href="/uri-res/N2Ls?urn:nir:stato:legge:1925-04-17;473" target="_blank">legge 17 aprile 1925, n. 473</a>;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_15">
+<citation eId="cits_15__cit_1">
+<div class="preamble-citation-akn">Visto il <a href="/uri-res/N2Ls?urn:nir:stato:regio.decreto:1924-12-28;2271" target="_blank">R. decreto 28 dicembre 1924, n. 2271</a>, che approva il testo organico dell'ordinamento del personale degli ufficiali giudiziari, del personale degli uscieri giudiziari e del personale addetto agli uffici di conciliazione;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_16">
+<citation eId="cits_16__cit_1">
+<div class="preamble-citation-akn">Visto il <a href="/uri-res/N2Ls?urn:nir:stato:regio.decreto.legge:1925-04-19;561" target="_blank">R. decreto-legge 19 aprile 1925, n. 561</a>, che approva l'ordinamento della Cassa di previdenza per le pensioni degli ufficiali giudiziari, convertito nella <a href="/uri-res/N2Ls?urn:nir:stato:legge:1926-03-21;597" target="_blank">legge 21 marzo 1926, n. 597</a>;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_17">
+<citation eId="cits_17__cit_1">
+<div class="preamble-citation-akn">Visto il <a href="/uri-res/N2Ls?urn:nir:stato:regio.decreto:1926-06-25;1149" target="_blank">R. decreto 25 giugno 1926, n. 1149</a>, contenente disposizioni complementari, integrative e regolamentari per la esecuzione del predetto <a href="/uri-res/N2Ls?urn:nir:stato:regio.decreto.legge:1925-04-19;561" target="_blank">R. decreto-legge 19 aprile 1925, numero 561</a>, concernente l'ordinamento della Cassa di previdenza per le pensioni agli ufficiali giudiziari;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_18">
+<citation eId="cits_18__cit_1">
+<div class="preamble-citation-akn">Visto il <a href="/uri-res/N2Ls?urn:nir:stato:regio.decreto:1926-11-21;1967" target="_blank">R. decreto 21 novembre 1926, n. 1967</a>, concernente il riordinamento del Consiglio di amministrazione della Cassa depositi e prestiti e degli Istituti di previdenza;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_19">
+<citation eId="cits_19__cit_1">
+<div class="preamble-citation-akn">Visto il <a href="/uri-res/N2Ls?urn:nir:stato:regio.decreto:1928-02-26;619" target="_blank">R. decreto 26 febbraio 1928, n. 619</a>, che approva il testo unico delle disposizioni legislative riguardanti l'Opera di previdenza istituita a favore dei personali civile e militare dello Stato e dei loro superstiti;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_20">
+<citation eId="cits_20__cit_1">
+<div class="preamble-citation-akn">Visto il <a href="/uri-res/N2Ls?urn:nir:stato:regio.decreto:1928-06-07;1369" target="_blank">R. decreto 7 giugno 1928, n. 1369</a>, che approva il regolamento per l'esecuzione del suddetto testo unico;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_21">
+<citation eId="cits_21__cit_1">
+<div class="preamble-citation-akn">Vista la <a href="/uri-res/N2Ls?urn:nir:stato:legge:1928-12-13;3114" target="_blank">legge 13 dicembre 1928, n. 3114</a>, contenente agevolazioni per le iscrizioni alla Cassa di previdenza dei sanitari amministrata dalla Cassa depositi e prestiti e disposizioni varie;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_22">
+<citation eId="cits_22__cit_1">
+<div class="preamble-citation-akn">Visto il <a href="/uri-res/N2Ls?urn:nir:stato:regio.decreto.legge:1929-03-28;549" target="_blank">R. decreto-legge 28 marzo 1929, n. 549</a>, concernente la liquidazione di assegni di quiescenza ad onere ripartito tra lo Stato e gli Istituti di previdenza amministrati dalla Direzione generale della Cassa depositi e prestiti e degli Istituti di previdenza, convertito nella <a href="/uri-res/N2Ls?urn:nir:stato:legge:1929-07-08;1368" target="_blank">legge 8 luglio 1929, n. 1368</a>;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_23">
+<citation eId="cits_23__cit_1">
+<div class="preamble-citation-akn">Vista la <a href="/uri-res/N2Ls?urn:nir:stato:legge:1929-06-20;1125" target="_blank">legge 20 giugno 1929, n. 1125</a>, contenente modificazioni all'ordinamento del Consiglio di amministrazione della Cassa depositi e prestiti e degli Istituti di previdenza;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_24">
+<citation eId="cits_24__cit_1">
+<div class="preamble-citation-akn">Visto il <a href="/uri-res/N2Ls?urn:nir:stato:regio.decreto.legge:1930-07-24;1094" target="_blank">R. decreto-legge 24 luglio 1930, n. 1094</a>, concernente la perdita del diritto a pensione in caso di perdita della cittadinanza italiana; convertito nella <a href="/uri-res/N2Ls?urn:nir:stato:legge:1930-12-18;1796" target="_blank">legge 18 dicembre 1930, n. 1796</a>;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_25">
+<citation eId="cits_25__cit_1">
+<div class="preamble-citation-akn">Visto il <a href="/uri-res/N2Ls?urn:nir:stato:regio.decreto.legge:1930-11-06;1559" target="_blank">R. decreto-legge 6 novembre 1930, n. 1559</a>, contenente disposizioni circa la decadenza dal diritto a pensione per perdita della cittadinanza italiana, convertito nella <a href="/uri-res/N2Ls?urn:nir:stato:legge:1931-04-30;591" target="_blank">legge 30 aprile 1931, n. 591</a>;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_26">
+<citation eId="cits_26__cit_1">
+<div class="preamble-citation-akn">Visto il <a href="/uri-res/N2Ls?urn:nir:stato:regio.decreto:1931-03-23;707" target="_blank">R. decreto 23 marzo 1931, n. 707</a>, che approva il testo unico delle leggi sul Monte-pensioni per gli insegnanti elementari;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_27">
+<citation eId="cits_27__cit_1">
+<div class="preamble-citation-akn">Visto il <a href="/uri-res/N2Ls?urn:nir:stato:regio.decreto:1932-07-20;884" target="_blank">R. decreto 20 luglio 1932, n. 884</a>, concernente il trasferimento delle attribuzioni relative agli affari di culto al Ministero dell'interno ed il cambiamento di denominazione del Ministero della giustizia;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_28">
+<citation eId="cits_28__cit_1">
+<div class="preamble-citation-akn">Visto il <a href="/uri-res/N2Ls?urn:nir:stato:regio.decreto.legge:1932-11-10;1467" target="_blank">R. decreto-legge 10 novembre 1932, n. 1467</a>, riguardante la disciplina della facolt&agrave; di revisione dei saggi d'interesse attivi e passivi della Cassa depositi e prestiti e di quelli del risparmio postale a libretti, convertito nella <a href="/uri-res/N2Ls?urn:nir:stato:legge:1933-04-03;442" target="_blank">legge 3 aprile 1933, n. 442</a>.</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_29">
+<citation eId="cits_29__cit_1">
+<div class="preamble-citation-akn">Vista la <a href="/uri-res/N2Ls?urn:nir:stato:legge:1932-12-22;1675" target="_blank">legge 22 dicembre 1932, n. 1675</a>, contenente modificazioni all'ordinamento degli ufficiali giudiziari;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_30">
+<citation eId="cits_30__cit_1">
+<div class="preamble-citation-akn">Visto il <a href="/uri-res/N2Ls?urn:nir:stato:regio.decreto:1933-01-26;241" target="_blank">R. decreto 26 gennaio 1933, n. 241</a>, riguardante i documenti contabili della Cassa depositi e prestiti;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_31">
+<citation eId="cits_31__cit_1">
+<div class="preamble-citation-akn">Vista la <a href="/uri-res/N2Ls?urn:nir:stato:legge:1933-04-03;255" target="_blank">legge 3 aprile 1933, n. 255</a>, contenente modificazioni all'ordinamento della Corte dei conti;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_32">
+<citation eId="cits_32__cit_1">
+<div class="preamble-citation-akn">Visto il <a href="/uri-res/N2Ls?urn:nir:stato:regio.decreto:1933-06-08;621" target="_blank">R. decreto 8 giugno 1933, n. 621</a>, contenente le norme di coordinamento e di attuazione della predetta <a href="/uri-res/N2Ls?urn:nir:stato:legge:1932-12-22;1675" target="_blank">legge 22 dicembre 1932, n. 1675</a>;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_33">
+<citation eId="cits_33__cit_1">
+<div class="preamble-citation-akn">Visto il <a href="/uri-res/N2Ls?urn:nir:stato:regio.decreto:1933-06-27;703" target="_blank">R. decreto 27 giugno 1933, n. 703</a>, contenente le norme per la liquidazione delle pensioni presso l'Amministrazione dello Stato e per il relativo controllo della Corte dei conti;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_34">
+<citation eId="cits_34__cit_1">
+<div class="preamble-citation-akn">Visto il <a href="/uri-res/N2Ls?urn:nir:stato:regio.decreto:1933-06-28;704" target="_blank">R. decreto 28 giugno 1933, n. 704</a>, contenente le norme per il funzionamento presso l'Amministrazione dello Stato dei servizi inerenti alla liquidazione delle pensioni;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_35">
+<citation eId="cits_35__cit_1">
+<div class="preamble-citation-akn">Visto il <a href="/uri-res/N2Ls?urn:nir:stato:regio.decreto:1933-08-13;1038" target="_blank">R. decreto 13 agosto 1933, n. 1038</a>, che approva il regolamento di procedura per i giudizi innanzi alla Corte dei conti;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_36">
+<citation eId="cits_36__cit_1">
+<div class="preamble-citation-akn">Visto il <a href="/uri-res/N2Ls?urn:nir:stato:regio.decreto.legge:1933-09-07;1295" target="_blank">R. decreto-legge 7 settembre 1933, n. 1295</a>, che modifica le disposizioni in materia di decadenza dalla pensione in caso di perdita della cittadinanza italiana, convertito nella <a href="/uri-res/N2Ls?urn:nir:stato:legge:1933-10-27;255" target="_blank">legge 27 ottobre 1933, n. 255</a>;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_37">
+<citation eId="cits_37__cit_1">
+<div class="preamble-citation-akn">Visto l'<a href="/uri-res/N2Ls?urn:nir:stato:legge:1926-01-31;100~art3-num1" target="_blank">art. 3, n. 1, della legge 31 gennaio 1926, n. 100</a>, sulla facolt&agrave; del potere esecutivo di emanare norme giuridiche;</div>
+</citation>
+</citations>
+</div>
+<div class="preamble-citations-akn">
+<citations eId="cits_38">
+<citation eId="cits_38__cit_1">
+<div class="preamble-citation-akn">Visto l'<a href="/uri-res/N2Ls?urn:nir:stato:legge:1931-01-08;50~art8" target="_blank">art. 8 della legge 8 gennaio 1931, n. 50</a>, che autorizza il Nostro Governo ad emanare il testo unico delle disposizioni legislative sull'ordinamento della Cassa di previdenza per le pensioni degli ufficiali giudiziari coordinando fra loro le vigenti disposizioni e quelle altre che fossero emanate prima della pubblicazione del testo unico medesimo, con facolt&agrave; di poterle anche modificare ed integrare in quanto sia necessario ai fini del coordinamento stesso;</div>
+</citation>
+</citations>
+</div>
+<div>
+<div class="preamble-text-akn">Udito il parere del Consiglio di Stato;</div>
+</div>
+<div>
+<div class="preamble-text-akn">Sentito il Consiglio dei Ministri;</div>
+</div>
+<h2 class="preamble-end-akn">Sulla</h2>
+<p class="formula-introduttiva"> proposta del Nostro Ministro, Segretario di Stato per le finanze, di concerto col Ministro Segretario di Stato per la grazia e giustizia: Abbiamo decretato e decretiamo:</p>
+<h2 class="article-num-akn" id="art_1">Articolo unico</h2>
+<span class="art-just-text-akn">
+<br>
+ 
+<br>
+ Sono approvati l'unito testo unico delle disposizioni legislative sull'ordinamento della Cassa di previdenza degli ufficiali giudiziari amministrata dalla Direzione generale della Cassa depositi e prestiti e degli Istituti di previdenza e i cinque allegati A, B, C, D, E firmati l'uno o gli altri, d'ordine Nostro, dai Ministri per le finanze e per la grazia e giustizia. <br>
+ 
+<br>
+ Ordiniamo che il presente decreto, munito del sigillo dello Stato, sia inserto nella raccolta ufficiale delle leggi e dei decreti del Regno d'Italia, mandando a chiunque spetti di osservarlo e di farlo osservare. <br>
+ 
+<br>
+ Dato a San Rossore, add&igrave; 12 luglio 1924 - Anno XII <br>
+ 
+<br>
+ VITTORIO EMANUELE <br>
+ 
+<br>
+ MUSSOLINI - JUNG - DE FRANCISCI <br>
+ 
+<br>
+ Visto, il Guardasigilli: DE FRANCISCI <br>
+ 
+<br>
+ Registrato alla Corte dei conti, add&igrave; 20 dicembre 1934 - Anno XIII <br>
+ 
+<br>
+ Atti del Governo, registro 354, foglio 75. - MANCINI. <br>
+
+</span>
+</div>
+
+			<div class="d-flex justify-content-between px-5 my-2">
+				
+					
+					
+						<a></a>
+					
+				
+				
+					
+						<a href="javascript:"
+						onclick="showArticle('/atto/caricaArticolo?art.versione=1&art.idGruppo=1&art.flagTipoArticolo=1&art.codiceRedazionale=034U2312&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1935-02-21 00:00:00.0&art.progressivo=0&riferimenti=false&qId=&art.imUpdate=false')"
+						class="btn">
+							<u>articolo successivo</u>
+							<svg class="icon">
+								<use xlink:href="/svg/sprite.svg#it-chevron-right"></use>
+							</svg>
+						</a>
+					
+					
+				
+			</div>
+		</div>
+		
+		
+		</div>
+				</div>
+
+				<div id="mySidebarRight" class="col-12 col-sm-12 col-md-12 col-lg-2 col-xl-2" style="width: 250px;">
+					<a href="javascript:void(0)" class="closebtn float-right" onclick="closeNavRight()">
+					nascondi
+						<svg class="icon">
+							<use xlink:href="/svg/sprite.svg#it-chevron-right"></use>
+						</svg>
+					</a>
+					<div class = "box SidebarTools">
+						
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+ 
+
+	
+ 
+<div class="sidebar-wrapper it-line-left-side py-1">
+	<div class="sidebar-linklist-wrapper">
+	
+	
+		<div class="link-list-wrapper">
+			<ul class="link-list">
+		        <li>
+		          <h3 class="no_toc">Approfondimenti</h3>
+		        </li>
+		        
+					
+						
+							
+							
+						
+						<li>
+							<a id="aggiornamenti_atto_button" data-href="/do/atto/vediAggiornamentiAllAtto?atto.dataPubblicazioneGazzetta=1935-02-21&amp;atto.codiceRedazionale=034U2312" data-toggle="modal" data-target="#aggiornamenti_atto" class="list-item medium">
+								aggiornamenti all&#39;atto
+							</a>
+						</li>
+					
+					
+				
+
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								atti aggiornati
+							</a>
+						</li>
+					
+				
+
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								atti correlati
+							</a>
+						</li>
+					
+				
+
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								note atto
+							</a>
+						</li>
+					
+				
+
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								lavori preparatori
+							</a>
+						</li>
+					
+				
+
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								relazioni
+							</a>
+						</li>
+					
+				
+
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								aggiornamenti al titolo
+							</a>
+						</li>
+					
+				
+
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								aggiornamenti alla struttura
+							</a>
+						</li>
+					
+				
+				
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								atti parlamentari
+							</a>
+						</li>
+					
+				
+				
+				
+					
+					
+						<li>
+							<a class="list-item medium d-none">
+								atti attuativi
+							</a>
+						</li>
+					
+				
+				
+			</ul>
+		</div>
+	</div>
+</div>
+
+
+
+<div class="sidebar-wrapper it-line-left-side py-1">
+	<div class="sidebar-linklist-wrapper">
+		<div class="link-list-wrapper">
+			<ul class="link-list">
+		        <li>
+		          <h3 class="no_toc">Funzioni </h3>
+		        </li>
+				<!--<li>
+					
+						
+						
+						
+					
+					<a href="/atto/vediMenuHTML?atto.dataPubblicazioneGazzetta=1935-02-21&amp;atto.codiceRedazionale=034U2312&amp;currentSearch=ricerca_avanzata_aggiornamenti" target="_blank" class="list-item medium">
+						atto completo
+					</a>
+				</li> -->
+
+				<li>
+					
+						
+						
+						
+					
+					<a href="/atto/vediMenuExport?atto.dataPubblicazioneGazzetta=1935-02-21&amp;atto.codiceRedazionale=034U2312&amp;currentSearch=" target="_blank" class="list-item medium">
+						esporta
+					</a>
+				</li>
+
+
+				<!-- AKN -->
+
+				<li>
+					
+						
+							
+							
+							
+
+							
+								 <!-- not empty -->
+									
+									
+								
+								
+							
+
+							<!-- 20261210 -->
+							
+						
+						<a href="/do/atto/caricaAKN?dataGU=19350221&amp;codiceRedaz=034U2312&amp;dataVigenza=20261210" target="_blank" class="list-item medium">
+							esporta in Akoma ntoso
+							<!--esporta-->
+						</a>
+						
+						
+					
+				</li>
+
+
+				
+					
+						
+						
+					
+					<li>
+						<a data-href="/do/atto/vediPermalink?atto.dataPubblicazioneGazzetta=1935-02-21&amp;atto.codiceRedazionale=034U2312" data-toggle="modal" data-target="#collegamento_permanente" id="collegamento_permanente_button" class="list-item medium">
+							collegamento permanente
+						</a>
+					</li>
+					<!-- <li>
+						<a href="/staticPage/guidaInLinea.html"Guida in linea id="guida_linea_button" class="list-item medium">
+							guida in linea
+						</a>
+					</li> -->
+				
+				
+					
+						
+							
+							
+						
+						<li>
+							<a id="rubriche_button" data-href="/atto/vediRubriche?atto.dataPubblicazioneGazzetta=1935-02-21&amp;atto.codiceRedazionale=034U2312" data-toggle="modal" data-target="#rubriche" class="list-item medium">
+								indice dell&#39;atto
+							</a>
+						</li>
+					
+					
+				
+				<!-- 
+				
+					<li>
+					
+						
+							
+							<a href="/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=1935-02-21&atto.codiceRedazionale=034U2312&tipoDettaglio=singolavigenza&qId=&classica=true" class="list-item medium">
+								visualizzazione classica
+							</a>
+						
+						
+					
+					</li>
+				
+				 -->
+			</ul>
+		</div>
+	</div>
+</div>
+
+					</div>
+				</div>
+
+			</div>
+
+		</div>
+
+		
+
+
+
+<footer class="it-footer">
+<div class="it-footer-main">
+  <div class="container-fluid it-footer-small-prints text-white">
+    <div class="container">
+      <div class="row align-items-center py-2">
+
+        <!-- Left Side: Logo and Text -->
+        <div class="col-lg-6 col-md-12 d-flex align-items-center">
+<!--           <div class="logo-container pt-2 pr-4"> -->
+
+<!--           </div> -->
+          <div class="text-container">
+               <span>Realizzazione e gestione</span>
+               <a class="list-item" href="https://www.ipzs.it" title="vai al link ISTITUTO POLIGRAFICO E ZECCA DELLO STATO" style="text-decoration: none; border-bottom: 0;">
+                <span class="fs-3"><strong> Istituto Poligrafico e Zecca dello Stato </strong></span>
+              </a>
+              </div>
+        </div>
+
+        <!-- Right Side: Contact Link -->
+        <div class="col-lg-6 col-md-12 d-flex justify-content-end align-items-center mt-3 mt-lg-0">
+          <a href="/staticPage/contatti" title="Vai alla pagina: Contatti" class="d-flex align-items-center" style="text-decoration: none; border-bottom: 0;">
+            <svg class="icon icon-white mr-2 icon-large">
+              <use xlink:href="/svg/sprite.svg#it-mail"></use>
+            </svg>
+            <div>
+              <strong><span class="fs-4 large-text">Contattaci</span></strong>
+            </div>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+  <!-- Linea tricolore italiana -->
+  <div class="tricolore-bar"></div>
+
+  <div class="container-fluid it-footer-main pt-3">
+    <div class="container">
+      <div class="row">
+
+        <!-- Sezione Normattiva -->
+
+        <div class="col-lg-3 col-md-6">
+          <h6 class="text-white pb-2 d-none d-md-block">Normattiva</h4>
+            <div class="border-bottom border-white d-md-none pt-4 mb-2">
+            <button class="btn btn-link text-white d-md-none w-100 text-left d-flex justify-content-between p-0"  style="text-decoration:none" type="button" data-toggle="collapse" data-target="#quickLinksNormattiva" aria-expanded="false" aria-controls="quickLinks">
+              <h6 class="text-white pb-2">Normattiva</h6>
+                  <svg class="icon" style="fill:white">
+                    <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                 </svg>
+            </button>
+            </div>
+            <div class="collapse d-md-block" id="quickLinksNormattiva">
+          <ul class="footer-list list-unstyled">
+            <li><a href="/showArchivioNews">Archivio news</a></li>
+            <li><a href="/staticPage/progetto">Il progetto</a></li>
+            <li><a href="/staticPage/guidaAllUso">Guida all&#39;uso</a></li>
+            <li><a href="/staticPage/ricercaNeiDocumenti">Collegamenti veloci</a></li>
+            <li><a href="/ricerca/avanzata">Ricerca avanzata</a></li>
+          </ul>
+        </div>
+        </div>
+
+        <!-- Sezione Collegamenti veloci -->
+        <div class="col-lg-3 col-md-6">
+                    <h6 class="text-white pb-2 d-none d-md-block">Collegamenti veloci</h6>
+                    <div class="border-bottom border-white d-md-none  pt-4 mb-2">
+                    <button class="btn btn-link text-white  w-100 text-left d-flex justify-content-between p-0"  style="text-decoration:none" type="button" data-toggle="collapse" data-target="#quickLinks" aria-expanded="false" aria-controls="quickLinks">
+                         <h6 class="text-white pb-2">Collegamenti veloci</h6>
+                        <svg class="icon" style="fill:white">
+                            <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                        </svg>
+                    </button>
+                   </div>
+                    <div class="collapse d-md-block" id="quickLinks">
+                        <ul class="footer-list list-unstyled">
+                            <li><a href="/staticPage/codici">Costituzione e Codici</a></li>
+                            <li><a href="/ricerca/elencoPerData">Elenco atti per data di emanazione</a></li>
+                            <li><a href="/staticPage/gazzetta">Gazzetta Ufficiale</a></li>
+                            <li><a href="/legislazioneRegionale">Motore federato regionale</a></li>
+                            <li><a href="/staticPage/leggi_approvate">Leggi approvate in attesa di pubblicazione</a></li>
+                            <li><a href="/staticPage/utilita">Utilità</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+        <!-- Sezione Con il contributo di -->
+        <div class="col-lg-3 col-md-6">
+         <h6 class="text-white pb-2 d-none d-md-block">Con il contributo di</h6>
+        <div class="border-bottom border-white d-md-none  pt-4 mb-2">
+             <button class="btn btn-link text-white  w-100 text-left d-flex justify-content-between p-0"  style="text-decoration:none" type="button" data-toggle="collapse" data-target="#quickLinksContributo" aria-expanded="false" aria-controls="quickLinks">
+                <h6 class="text-white pb-2">Con il contributo di</h6>
+                <svg class="icon" style="fill:white">
+                                            <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                        </svg>
+             </button>
+         </div>
+         <div class="collapse d-md-block" id="quickLinksContributo">
+              <ul class="footer-list list-unstyled">
+                <li><a href="https://www.governo.it/" target="_blank" class="text-white">Presidenza del Consiglio dei Ministri</a></li>
+                <li><a href="https://www.camera.it/" target="_blank" class="text-white">Camera dei Deputati</a></li>
+                <li><a href="https://www.senato.it/home" target="_blank" class="text-white">Senato della Repubblica</a></li>
+              </ul>
+          </div>
+        </div>
+
+        <!-- Sezione In collaborazione con -->
+        <div class="col-lg-3 col-md-6">
+         <h6 class="text-white pb-2 d-none d-md-block">In collaborazione con</h6>
+        <div class="border-bottom border-white d-md-none  pt-4 mb-2">
+            <button class="btn btn-link text-white  w-100 text-left d-flex justify-content-between p-0"  style="text-decoration:none" type="button" data-toggle="collapse" data-target="#quickLinksCollaborazione" aria-expanded="false" aria-controls="quickLinks">
+                <h6 class="text-white pb-2">In collaborazione con</h6>
+                <svg class="icon" style="fill:white">
+                                            <use xlink:href="/svg/sprite.svg#it-expand"></use>
+                                        </svg>
+            </button>
+        </div>
+            <div class="collapse d-md-block" id="quickLinksCollaborazione">
+                  <ul class="footer-list list-unstyled">
+                    <li><a href="https://www.cortedicassazione.it" class="text-white">Corte Suprema di Cassazione</a></li>
+                    <li><a href="https://www.agid.gov.it/" class="text-white">Agenzia per l’Italia digitale e Presidenza del Consiglio dei Ministri</a></li>
+                  </ul>
+            </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container-fluid it-footer-small-prints  text-white pt-3">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-8 ">
+          <ul class="footer-list list-inline">
+<!--                <li class="list-inline-item d-block d-md-inline"> -->
+
+
+<!--                                       </a> -->
+<!--                                   </li> -->
+                                  <li class="list-inline-item d-block d-md-inline">
+                                      <a href="/staticPage/privacy_policy" class="text-white bold-text">
+                                          Privacy e Cookie policy
+                                      </a>
+                                  </li>
+                                  <li class="list-inline-item d-block d-md-inline">
+                                      <a href="/staticPage/legal" class="text-white bold-text">
+                                          Note legali
+                                      </a>
+                                  </li>
+                                  <li class="list-inline-item d-block d-md-inline">
+                                      <a href="/mappa" class="text-white bold-text">
+                                          Mappa del sito
+                                      </a>
+                                  </li>
+                                  <li class="list-inline-item d-block d-md-inline">
+                                      <a href="/staticPage/faq" class="text-white bold-text">
+                                          FAQ
+                                      </a>
+                                  </li>
+                                  <li class="list-inline-item d-block d-md-inline">
+                                      <a href="https://form.agid.gov.it/view/a2fb2081-2963-4daf-8044-03950a7e2fd0/" target="_blank" class="text-white bold-text">
+                                          Dichiarazione di accessibilità
+                                      </a>
+                                  </li>
+                                  <li class="list-inline-item d-block d-md-inline">
+         								<a href="https://dati.normattiva.it/" target="_blank" class="text-white bold-text">dati.normattiva.it</a>
+                                  </li>
+               </ul>
+          </ul>
+        </div>
+        <div class="col-md-4 text-right">
+          <small class="text-white">Portale Normattiva, Versione 2.4.5</small>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <div class="d-flex align-items-center">
+  	<a href="#" aria-hidden="true" data-attribute="back-to-top" class="back-to-top shadow">
+      <span class="sr-only text-white">torna su</span>
+      <svg class="icon icon-light"><use xlink:href="/svg/sprite.svg#it-arrow-up"></use></svg>
+  	</a>
+  </div>
+</footer>
+
+		
+
+
+
+
+
+
+
+
+
+
+		<div class="modal" tabindex="-1" role="dialog" id="lavori_preparatori" >
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+				
+				<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_lavoriPreparatori');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_lavoriPreparatori">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">lavori preparatori</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="aggiornamenti_atto">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+				
+				<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_aggiornamentiAtto');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_aggiornamentiAtto">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">aggiornamenti all&#39;atto</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				 </div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="atti_aggiornati">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+				
+				<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_attiAggiornati');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_attiAggiornati">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">atti aggiornati</h4>
+	     			</div>
+
+				    <div class="modal-body">
+					
+				   	</div>
+				   	
+				</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="circolari">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_circolari');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_circolari">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">atti correlati</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				</div>
+			
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="rubriche">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+			     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+						<a  target="_blank" onclick="printModal('rubrichePrint');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+								<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+						</a>
+					</div>
+					
+					<div id="rubrichePrint">
+			     		<div class="modal-header">
+			       			<h4 class="modal-title">indice dell&#39;atto</h4>
+		     			</div>
+	
+					    <div class="modal-body">
+	
+					   	</div>
+	
+					    <div class="modal-footer">
+						    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+					    </div>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="aggiornamenti_struttura">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_aggiornamentiStruttura');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_aggiornamentiStruttura">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">aggiornamenti alla struttura</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="aggiornamenti_titolo">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+				
+				<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_aggiornamentiTitolo');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_aggiornamentiTitolo">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">aggiornamenti al titolo</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				  </div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="relazioni">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_relazioni');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_relazioni">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">relazioni</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="note_atto">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_noteAtto');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_noteAtto">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">note atto</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				 </div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="collegamento_permanente">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     		<div class="modal-header">
+		       			<h4 class="modal-title">collegamento permanente</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="guida_linea">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     		<div class="modal-header">
+		       			<h2 class="modal-title">guida in linea</h2>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="modal" tabindex="-1" role="dialog" id="aggiornamenti_articolo">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     		<div class="modal-header">
+		       			<h4 class="modal-title">Aggiornamenti all'articolo</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+		
+		<div class="modal" tabindex="-1" role="dialog" id="atti_parlamentari">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_attiParlamentari');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_attiParlamentari">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">atti parlamentari</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+		
+
+		<div class="modal" tabindex="-1" role="dialog" id="decreti_legislativi">
+
+			<div class="modal-dialog" role="document">
+
+				<div class="modal-content">
+
+		     	<div class="col-12 text-right pr-3 SpaceTopCol pt-3 pb-0">
+					<a  target="_blank" onclick="printModal('modalContent_decretiLegislativi');" class="btn btn-primary btn-sm btn-icon p-1"> <svg class="icon icon-white IconCustom">
+							<use xlink:href="/svg/sprite.svg#it-print "></use></svg>
+					</a>
+				</div>
+				
+				<div id="modalContent_decretiLegislativi">
+
+		     		<div class="modal-header pt-1">
+		       			<h4 class="modal-title">atti attuativi</h4>
+	     			</div>
+
+				    <div class="modal-body">
+
+				   	</div>
+				   	
+				</div>
+
+				    <div class="modal-footer">
+					    <button type="button" class="btn btn-outline-primary btn-sm" data-dismiss="modal">chiudi</button>
+				    </div>
+
+				</div>
+
+			</div>
+
+		</div>
+		
+
+
+		
+
+
+ 	<form action="#" id="formConTabID" method="GET"><input type="hidden" name="tabID" id="tabID" /><input type="hidden" name="title" /></form>
+	
+
+<script src="/js/init.js" ></script>
+<script src="/js/bootstrap-italia.bundle.min.js" ></script>
+<script src="/js/bootstrap3-typeahead.min.js"></script>
+
+<script src="/js/properties.js"></script>
+
+<script  src="/js/printThis.js"></script>
+
+<script  src="/js/normattiva_v20.js"></script>
+<script  src="/tempJs/functions.js"></script>
+<script  src="/tempJs/main.js"></script>
+
+
+<script  src="/js/d3.v7.min.js"></script>
+<script  src="/js/widget_aree_tematiche.js"></script>
+
+<!-- MappaItalia -->
+<script  src="/js/plugins/raphael/raphael-min.js"></script>
+
+<!-- Adobe Analytics -->
+<!-- https://assets.adobedtm.com/1aaba0661858/5a4e0f1d65ae/launch-5b3caf828063.min.js -->
+<!-- <script src="https://assets.adobedtm.com/1aaba0661858/5a4e0f1d65ae/launch-5b3caf828063.min.js" async></script> -->
+<script src="/js/breadcrumb.js" ></script>
+
+<script>
+  // Configurazione GA4 con Modalità Debug
+  window.GA4_CONFIG = {
+    'www.collaudo7.beta.normattiva.it': {
+      enabled: true,
+      trackingId: 'G-6WN36CFJ0Z'
+    },
+    'www2.collaudo7.beta.normattiva.it': {
+      enabled: true,
+      trackingId: 'G-6WN36CFJ0Z'
+    },
+    'www.normattiva.it': {
+        enabled: true,
+        trackingId: 'G-4B9PBGH0DJ'
+     },
+     debug: true // Impostare a true per abilitare i messaggi di debug
+  };
+  
+  // Caricamento differito di GA4
+  window.addEventListener('load', function() {
+    const domain = window.location.hostname;
+    const config = window.GA4_CONFIG[domain];
+    const debug = window.GA4_CONFIG.debug;
+    
+    if (config && config.enabled) {
+      if (debug) {
+        console.log('GA4 inizializzato per il dominio: '+ domain +' con ID di tracciamento: '+ config.trackingId);
+      }
+      
+      // Crea script GTM
+      const gtagScript = document.createElement('script');
+      gtagScript.async = true;
+	  gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=' + config.trackingId;
+      
+      // Crea script di configurazione
+      const configScript = document.createElement('script');
+		configScript.text = '' + 
+			'window.dataLayer = window.dataLayer || [];' +
+			'function gtag(){dataLayer.push(arguments);}' +
+			'gtag("js", new Date());' +
+			'gtag("config", "' + config.trackingId + '");';
+      
+      // Aggiunge gli script all'head del documento
+      document.head.appendChild(gtagScript);
+      document.head.appendChild(configScript);
+    } else {
+      // Mostra sempre un messaggio se non viene trovato un dominio corrispondente
+      console.warn('GA4 non inizializzato: Nessuna configurazione trovata per il dominio: ' + domain);
+    }
+  });
+</script>
+
+
+	</body>
+
+</html>
